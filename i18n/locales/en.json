@@ -1,0 +1,9 @@
+{
+  "site": {
+    "name": "Clair",
+    "description": "Native web browser for macOS."
+  },
+  "home": {
+    "source": "Source on GitHub"
+  }
+}
