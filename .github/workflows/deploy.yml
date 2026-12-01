@@ -47,9 +47,20 @@ jobs:
       #
       # While the site is in progress it is published under /prototype/, and a
       # Cloudflare redirect rule sends every other path on clairbrowser.com to
-      # the GitHub repository. To launch: delete NUXT_APP_BASE_URL and the
-      # "Place the site under /prototype" step, upload .output/public again,
-      # and remove the redirect rule in Cloudflare.
+      # the GitHub repository.
+      #
+      # To launch, in this order:
+      #   1. Delete NUXT_APP_BASE_URL and the "Place the site under /prototype"
+      #      step, upload .output/public again, and merge.
+      #   2. Wait for this workflow to finish, then check the root as GitHub
+      #      Pages serves it, past Cloudflare:
+      #        curl -sI --resolve clairbrowser.com:443:185.199.108.153 https://clairbrowser.com/
+      #      It must answer 200 before the next step.
+      #   3. Turn the redirect rule off in Cloudflare. Disable it, don't delete
+      #      it, until the launch has held.
+      #
+      # To go back: turn the redirect rule on first, then revert the commit
+      # from step 1. Reverting alone leaves the root without its redirect.
       - name: Build
         run: pnpm generate
         env:

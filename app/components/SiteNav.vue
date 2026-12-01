@@ -23,7 +23,12 @@ function placeMarker() {
   const overflow = list.value.scrollWidth - list.value.clientWidth;
   if (overflow > 0) {
     const centred = link.offsetLeft - (list.value.clientWidth - link.offsetWidth) / 2;
-    list.value.scrollTo({ left: Math.max(0, Math.min(overflow, centred)), behavior: "smooth" });
+    // The stylesheet's reduced-motion rule doesn't reach a scroll asked for here.
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    list.value.scrollTo({
+      left: Math.max(0, Math.min(overflow, centred)),
+      behavior: calm ? "instant" : "smooth",
+    });
   }
 }
 
