@@ -11,6 +11,15 @@ Read `PRODUCT.md` before writing copy or designing a page. It records who the si
 - Every string a visitor reads comes from `i18n/locales/<code>.json`, never from a template. English is the only language for now, served at `/`. To add a language, add its file and an entry under `i18n.locales` in `nuxt.config.ts`; it is then served under its own prefix, such as `/ko/`.
 - The site loads no analytics and no tracking, and sets no cookies. Don't add a dependency, module or embed that contacts a third party when a visitor loads a page. Fonts are the one agreed exception, and serving them from the site itself is preferred.
 - The custom domain is set in the repository's Pages settings, so there is no `CNAME` file.
+- While the site is in progress, the deploy workflow builds it with `NUXT_APP_BASE_URL=/prototype/` and publishes it at `clairbrowser.com/prototype/`, with a `noindex` tag. A Cloudflare redirect rule sends every other path on the domain to the GitHub repository. The steps to launch are in `.github/workflows/deploy.yml`.
+
+## The landing page
+
+- The page is `app/pages/index.vue`. Its design is recorded in `DESIGN.md`.
+- The version, size and download link come from `app/utils/release.ts`. Update that file when Clair ships a release, and recheck the "Coming next" list and the table of network contacts against the clair repo.
+- Pictures never sit side by side, and nothing scrolls sideways. A run of pictured items goes in a `PictureTour`, which keeps one picture on screen and changes it as the visitor scrolls.
+- Picture areas are `PictureSlot` components. A slot without `src` shows an empty pane that names the capture it waits for. To fill one, add the capture under `public/captures/` and pass `src` and `alt`. Never draw a stand-in for a screenshot.
+- Fonts are in `app/assets/fonts/` with their licences, and the mark and wordmark in `app/assets/brand/` are copies of the files in the clair repo's `resources/icon/`. Copy them again when the icon changes; `public/favicon.svg` is the same mark.
 
 ## Commands
 

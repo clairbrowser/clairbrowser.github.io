@@ -73,6 +73,10 @@ The "no tracking" claim has a binding condition: wherever the site makes it, the
 - The mark and wordmark already exist and are the owner's: a disc holding a letter C open to the right, with a small sun in the C's counter; the wordmark sets "Clair" beside the mark. They are generated from one geometry, so use the shipped files rather than redrawing them.
 - The Clair Browser name, app icon and logo artwork are All Rights Reserved and are not covered by the GPLv3 that licenses the code.
 - No voice or tone has been confirmed.
+- The look the owner chose (2026-12-01), after turning down bolder directions: clean and modern, led by large pictures, in the feel of Apple's product pages without selling; a floating nav bar; serif headlines mixed with sans text; calm colours taken from Clair's mark. It must not read as a copy of The Browser Company's sites.
+- Pictures are shown one at a time and never side by side; a run of them is revealed by scrolling down the page. Nothing scrolls sideways.
+- The last section is called "Questions", not "FAQ".
+- The app icon is still being explored. The site uses the mark as a file that can be swapped, and no layout depends on its geometry.
 
 ## Evidence on Hand
 
@@ -83,12 +87,15 @@ All paths are in the sibling clair repository (`../clair`).
 - Releases: GitHub releases of `clairbrowser/clair` (`v0.2.0` is the latest).
 - Licence terms: `LICENSE` (GPLv3), `resources/icon/LICENSE` (artwork), `CREDITS.md`.
 
+- Development practice the site may cite: the OpenSpec specifications in `openspec/specs/` (30 specifications, 464 requirements and 1,231 scenarios on `main` on 2026-12-01), and the quality checks in `.github/workflows/quality.yml`, which run the runtime suite in `tests/runtime/` against the packaged app after every merge; no release ships without them passing.
+- Work merged but not yet released: the fragments in `.changes/unreleased/`.
+
 Absent, and not to be fabricated: screenshots or recordings of Clair (none are in this repository; they must be captured from the real app), testimonials, user or download counts, benchmarks, press coverage, and any comparison data against other browsers.
 
 ## Product Principles
 
 1. **Every claim is checkable.** The visitor is skeptical by disposition. A privacy claim appears with its disclosure, and a feature claim matches something in the changelog.
-2. **Say only what has shipped.** Clair is pre-1.0. The site describes the current release, not the roadmap, and states the system requirements before the download.
+2. **Say only what has shipped, and mark what hasn't.** Clair is pre-1.0. The site describes the current release and states the system requirements before the download. The one exception the owner asked for is a "Coming next" section: it lists only work already merged on the clair repo's `main` branch, and says it is not in the current release.
 3. **The Arc comparison is a fact, not a pitch.** Name Arc plainly where it tells the visitor what to expect, and let Clair's own behaviour carry the rest.
 4. **Two jobs, done well.** Explaining Clair and downloading it come first; anything else waits until the owner asks for it.
 5. **The site holds itself to the product's promise.** A browser that promises no tracking has a site with no analytics and no tracking.

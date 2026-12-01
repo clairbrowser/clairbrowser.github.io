@@ -1,5 +1,5 @@
 # Builds the site with Nuxt and publishes it to GitHub Pages, at
-# clairbrowser.com. The custom domain is set in the repository's Pages
+# clairbrowser.com/prototype/ for now. The custom domain is set in the repository's Pages
 # settings; a workflow deployment ignores a CNAME file.
 name: Deploy to Pages
 
@@ -43,14 +43,29 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v6
 
-      # Prerenders every page to static files in .output/public
+      # Prerenders every page to static files in .output/public.
+      #
+      # While the site is in progress it is published under /prototype/, and a
+      # Cloudflare redirect rule sends every other path on clairbrowser.com to
+      # the GitHub repository. To launch: delete NUXT_APP_BASE_URL and the
+      # "Place the site under /prototype" step, upload .output/public again,
+      # and remove the redirect rule in Cloudflare.
       - name: Build
         run: pnpm generate
+        env:
+          NUXT_APP_BASE_URL: /prototype/
+
+      # The 404 page is copied to the root because Pages only looks for it there.
+      - name: Place the site under /prototype
+        run: |
+          mkdir _site
+          mv .output/public _site/prototype
+          cp _site/prototype/404.html _site/404.html
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: .output/public
+          path: _site
 
   deploy:
     name: Deploy

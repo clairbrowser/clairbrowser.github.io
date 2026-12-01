@@ -1,0 +1,855 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "title": "Design System: Clair",
+  "extensions": {
+    "colorMeta": {
+      "action": {
+        "role": "primary",
+        "displayName": "Twilight Indigo",
+        "canonical": "oklch(50.3% 0.168 273)",
+        "tonalRamp": [
+          "oklch(15% 0.034 273)",
+          "oklch(27% 0.057 273)",
+          "oklch(39% 0.092 273)",
+          "oklch(51% 0.141 273)",
+          "oklch(63% 0.123 273)",
+          "oklch(75% 0.079 273)",
+          "oklch(86% 0.050 273)",
+          "oklch(95% 0.034 273)"
+        ]
+      },
+      "action-hover": {
+        "role": "primary",
+        "displayName": "Twilight Indigo, Hover",
+        "canonical": "oklch(43.8% 0.142 273)",
+        "tonalRamp": [
+          "oklch(15% 0.034 273)",
+          "oklch(27% 0.057 273)",
+          "oklch(39% 0.092 273)",
+          "oklch(51% 0.141 273)",
+          "oklch(63% 0.123 273)",
+          "oklch(75% 0.079 273)",
+          "oklch(86% 0.050 273)",
+          "oklch(95% 0.034 273)"
+        ]
+      },
+      "on-action": {
+        "role": "primary",
+        "displayName": "On Action",
+        "canonical": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "oklch(15% 0.007 90)",
+          "oklch(27% 0.008 90)",
+          "oklch(39% 0.010 90)",
+          "oklch(51% 0.011 90)",
+          "oklch(63% 0.011 90)",
+          "oklch(75% 0.009 90)",
+          "oklch(86% 0.008 90)",
+          "oklch(95% 0.007 90)"
+        ]
+      },
+      "marker": {
+        "role": "primary",
+        "displayName": "Marker Wash",
+        "canonical": "oklch(92.6% 0.030 280)",
+        "tonalRamp": [
+          "oklch(15% 0.017 280)",
+          "oklch(27% 0.021 280)",
+          "oklch(39% 0.025 280)",
+          "oklch(51% 0.029 280)",
+          "oklch(63% 0.027 280)",
+          "oklch(75% 0.023 280)",
+          "oklch(86% 0.020 280)",
+          "oklch(95% 0.017 280)"
+        ]
+      },
+      "on-marker": {
+        "role": "primary",
+        "displayName": "Marker Ink",
+        "canonical": "oklch(38.5% 0.145 272)",
+        "tonalRamp": [
+          "oklch(15% 0.034 272)",
+          "oklch(27% 0.057 272)",
+          "oklch(39% 0.092 272)",
+          "oklch(51% 0.141 272)",
+          "oklch(63% 0.123 272)",
+          "oklch(75% 0.079 272)",
+          "oklch(86% 0.050 272)",
+          "oklch(95% 0.034 272)"
+        ]
+      },
+      "field-sky": {
+        "role": "secondary",
+        "displayName": "Periwinkle Field",
+        "canonical": "oklch(90.5% 0.039 278)",
+        "tonalRamp": [
+          "oklch(15% 0.013 278)",
+          "oklch(27% 0.022 278)",
+          "oklch(39% 0.036 278)",
+          "oklch(51% 0.054 278)",
+          "oklch(63% 0.048 278)",
+          "oklch(75% 0.031 278)",
+          "oklch(86% 0.019 278)",
+          "oklch(95% 0.013 278)"
+        ]
+      },
+      "field-lilac": {
+        "role": "secondary",
+        "displayName": "Lilac Field",
+        "canonical": "oklch(91.2% 0.035 302)",
+        "tonalRamp": [
+          "oklch(15% 0.012 302)",
+          "oklch(27% 0.020 302)",
+          "oklch(39% 0.032 302)",
+          "oklch(51% 0.049 302)",
+          "oklch(63% 0.043 302)",
+          "oklch(75% 0.028 302)",
+          "oklch(86% 0.017 302)",
+          "oklch(95% 0.012 302)"
+        ]
+      },
+      "field-rose": {
+        "role": "secondary",
+        "displayName": "Rose Field",
+        "canonical": "oklch(92.3% 0.026 356)",
+        "tonalRamp": [
+          "oklch(15% 0.015 356)",
+          "oklch(27% 0.018 356)",
+          "oklch(39% 0.021 356)",
+          "oklch(51% 0.025 356)",
+          "oklch(63% 0.024 356)",
+          "oklch(75% 0.020 356)",
+          "oklch(86% 0.017 356)",
+          "oklch(95% 0.015 356)"
+        ]
+      },
+      "field-peach": {
+        "role": "secondary",
+        "displayName": "Peach Field",
+        "canonical": "oklch(93.6% 0.030 53)",
+        "tonalRamp": [
+          "oklch(15% 0.017 53)",
+          "oklch(27% 0.021 53)",
+          "oklch(39% 0.025 53)",
+          "oklch(51% 0.029 53)",
+          "oklch(63% 0.027 53)",
+          "oklch(75% 0.023 53)",
+          "oklch(86% 0.020 53)",
+          "oklch(95% 0.017 53)"
+        ]
+      },
+      "field-sun": {
+        "role": "secondary",
+        "displayName": "Sun Field",
+        "canonical": "oklch(95.1% 0.057 91)",
+        "tonalRamp": [
+          "oklch(15% 0.019 91)",
+          "oklch(27% 0.032 91)",
+          "oklch(39% 0.052 91)",
+          "oklch(51% 0.080 91)",
+          "oklch(63% 0.070 91)",
+          "oklch(75% 0.045 91)",
+          "oklch(86% 0.028 91)",
+          "oklch(95% 0.019 91)"
+        ]
+      },
+      "on-field": {
+        "role": "secondary",
+        "displayName": "Field Ink",
+        "canonical": "oklch(30.6% 0.054 280)",
+        "tonalRamp": [
+          "oklch(15% 0.018 280)",
+          "oklch(27% 0.031 280)",
+          "oklch(39% 0.050 280)",
+          "oklch(51% 0.076 280)",
+          "oklch(63% 0.066 280)",
+          "oklch(75% 0.043 280)",
+          "oklch(86% 0.027 280)",
+          "oklch(95% 0.018 280)"
+        ]
+      },
+      "pane": {
+        "role": "secondary",
+        "displayName": "Pane",
+        "canonical": "oklch(100.0% 0.000 90 / 0.62)",
+        "tonalRamp": [
+          "oklch(15% 0.007 90)",
+          "oklch(27% 0.008 90)",
+          "oklch(39% 0.010 90)",
+          "oklch(51% 0.011 90)",
+          "oklch(63% 0.011 90)",
+          "oklch(75% 0.009 90)",
+          "oklch(86% 0.008 90)",
+          "oklch(95% 0.007 90)"
+        ]
+      },
+      "pane-line": {
+        "role": "secondary",
+        "displayName": "Pane Line",
+        "canonical": "oklch(100.0% 0.000 90 / 0.9)",
+        "tonalRamp": [
+          "oklch(15% 0.007 90)",
+          "oklch(27% 0.008 90)",
+          "oklch(39% 0.010 90)",
+          "oklch(51% 0.011 90)",
+          "oklch(63% 0.011 90)",
+          "oklch(75% 0.009 90)",
+          "oklch(86% 0.008 90)",
+          "oklch(95% 0.007 90)"
+        ]
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Clear Ground",
+        "canonical": "oklch(99.2% 0.003 286)",
+        "tonalRamp": [
+          "oklch(15% 0.007 286)",
+          "oklch(27% 0.008 286)",
+          "oklch(39% 0.010 286)",
+          "oklch(51% 0.011 286)",
+          "oklch(63% 0.011 286)",
+          "oklch(75% 0.009 286)",
+          "oklch(86% 0.008 286)",
+          "oklch(95% 0.007 286)"
+        ]
+      },
+      "bg-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ground",
+        "canonical": "oklch(96.5% 0.009 280)",
+        "tonalRamp": [
+          "oklch(15% 0.007 280)",
+          "oklch(27% 0.008 280)",
+          "oklch(39% 0.010 280)",
+          "oklch(51% 0.011 280)",
+          "oklch(63% 0.011 280)",
+          "oklch(75% 0.009 280)",
+          "oklch(86% 0.008 280)",
+          "oklch(95% 0.007 280)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Indigo Ink",
+        "canonical": "oklch(23.1% 0.037 281)",
+        "tonalRamp": [
+          "oklch(15% 0.012 281)",
+          "oklch(27% 0.021 281)",
+          "oklch(39% 0.034 281)",
+          "oklch(51% 0.052 281)",
+          "oklch(63% 0.045 281)",
+          "oklch(75% 0.029 281)",
+          "oklch(86% 0.018 281)",
+          "oklch(95% 0.012 281)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "oklch(47.2% 0.055 280)",
+        "tonalRamp": [
+          "oklch(15% 0.019 280)",
+          "oklch(27% 0.031 280)",
+          "oklch(39% 0.051 280)",
+          "oklch(51% 0.078 280)",
+          "oklch(63% 0.068 280)",
+          "oklch(75% 0.043 280)",
+          "oklch(86% 0.027 280)",
+          "oklch(95% 0.019 280)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(91.2% 0.018 279)",
+        "tonalRamp": [
+          "oklch(15% 0.010 279)",
+          "oklch(27% 0.012 279)",
+          "oklch(39% 0.015 279)",
+          "oklch(51% 0.017 279)",
+          "oklch(63% 0.016 279)",
+          "oklch(75% 0.014 279)",
+          "oklch(86% 0.012 279)",
+          "oklch(95% 0.010 279)"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline",
+        "canonical": "oklch(80.1% 0.037 280)",
+        "tonalRamp": [
+          "oklch(15% 0.013 280)",
+          "oklch(27% 0.021 280)",
+          "oklch(39% 0.034 280)",
+          "oklch(51% 0.052 280)",
+          "oklch(63% 0.045 280)",
+          "oklch(75% 0.029 280)",
+          "oklch(86% 0.018 280)",
+          "oklch(95% 0.013 280)"
+        ]
+      },
+      "bar": {
+        "role": "neutral",
+        "displayName": "Bar Glass",
+        "canonical": "oklch(99.2% 0.003 286 / 0.78)",
+        "tonalRamp": [
+          "oklch(15% 0.007 286)",
+          "oklch(27% 0.008 286)",
+          "oklch(39% 0.010 286)",
+          "oklch(51% 0.011 286)",
+          "oklch(63% 0.011 286)",
+          "oklch(75% 0.009 286)",
+          "oklch(86% 0.008 286)",
+          "oklch(95% 0.007 286)"
+        ]
+      },
+      "action-dark": {
+        "role": "primary",
+        "displayName": "Twilight Indigo (dark scheme)",
+        "canonical": "oklch(74.0% 0.114 277)",
+        "tonalRamp": [
+          "oklch(15% 0.034 277)",
+          "oklch(27% 0.057 277)",
+          "oklch(39% 0.092 277)",
+          "oklch(51% 0.141 277)",
+          "oklch(63% 0.123 277)",
+          "oklch(75% 0.079 277)",
+          "oklch(86% 0.050 277)",
+          "oklch(95% 0.034 277)"
+        ]
+      },
+      "action-hover-dark": {
+        "role": "primary",
+        "displayName": "Twilight Indigo, Hover (dark scheme)",
+        "canonical": "oklch(80.9% 0.084 278)",
+        "tonalRamp": [
+          "oklch(15% 0.029 278)",
+          "oklch(27% 0.048 278)",
+          "oklch(39% 0.078 278)",
+          "oklch(51% 0.118 278)",
+          "oklch(63% 0.104 278)",
+          "oklch(75% 0.066 278)",
+          "oklch(86% 0.042 278)",
+          "oklch(95% 0.029 278)"
+        ]
+      },
+      "on-action-dark": {
+        "role": "primary",
+        "displayName": "On Action (dark scheme)",
+        "canonical": "oklch(19.5% 0.048 277)",
+        "tonalRamp": [
+          "oklch(15% 0.016 277)",
+          "oklch(27% 0.027 277)",
+          "oklch(39% 0.044 277)",
+          "oklch(51% 0.067 277)",
+          "oklch(63% 0.059 277)",
+          "oklch(75% 0.038 277)",
+          "oklch(86% 0.024 277)",
+          "oklch(95% 0.016 277)"
+        ]
+      },
+      "marker-dark": {
+        "role": "primary",
+        "displayName": "Marker Wash (dark scheme)",
+        "canonical": "oklch(34.3% 0.109 275)",
+        "tonalRamp": [
+          "oklch(15% 0.034 275)",
+          "oklch(27% 0.057 275)",
+          "oklch(39% 0.092 275)",
+          "oklch(51% 0.141 275)",
+          "oklch(63% 0.123 275)",
+          "oklch(75% 0.079 275)",
+          "oklch(86% 0.050 275)",
+          "oklch(95% 0.034 275)"
+        ]
+      },
+      "on-marker-dark": {
+        "role": "primary",
+        "displayName": "Marker Ink (dark scheme)",
+        "canonical": "oklch(92.1% 0.038 279)",
+        "tonalRamp": [
+          "oklch(15% 0.013 279)",
+          "oklch(27% 0.022 279)",
+          "oklch(39% 0.035 279)",
+          "oklch(51% 0.054 279)",
+          "oklch(63% 0.047 279)",
+          "oklch(75% 0.030 279)",
+          "oklch(86% 0.019 279)",
+          "oklch(95% 0.013 279)"
+        ]
+      },
+      "field-sky-dark": {
+        "role": "secondary",
+        "displayName": "Periwinkle Field (dark scheme)",
+        "canonical": "oklch(32.0% 0.095 275)",
+        "tonalRamp": [
+          "oklch(15% 0.032 275)",
+          "oklch(27% 0.054 275)",
+          "oklch(39% 0.087 275)",
+          "oklch(51% 0.133 275)",
+          "oklch(63% 0.117 275)",
+          "oklch(75% 0.075 275)",
+          "oklch(86% 0.047 275)",
+          "oklch(95% 0.032 275)"
+        ]
+      },
+      "field-lilac-dark": {
+        "role": "secondary",
+        "displayName": "Lilac Field (dark scheme)",
+        "canonical": "oklch(33.7% 0.081 288)",
+        "tonalRamp": [
+          "oklch(15% 0.027 288)",
+          "oklch(27% 0.046 288)",
+          "oklch(39% 0.074 288)",
+          "oklch(51% 0.114 288)",
+          "oklch(63% 0.099 288)",
+          "oklch(75% 0.064 288)",
+          "oklch(86% 0.040 288)",
+          "oklch(95% 0.027 288)"
+        ]
+      },
+      "field-rose-dark": {
+        "role": "secondary",
+        "displayName": "Rose Field (dark scheme)",
+        "canonical": "oklch(35.4% 0.082 301)",
+        "tonalRamp": [
+          "oklch(15% 0.028 301)",
+          "oklch(27% 0.046 301)",
+          "oklch(39% 0.075 301)",
+          "oklch(51% 0.115 301)",
+          "oklch(63% 0.101 301)",
+          "oklch(75% 0.064 301)",
+          "oklch(86% 0.041 301)",
+          "oklch(95% 0.028 301)"
+        ]
+      },
+      "field-peach-dark": {
+        "role": "secondary",
+        "displayName": "Peach Field (dark scheme)",
+        "canonical": "oklch(38.0% 0.075 322)",
+        "tonalRamp": [
+          "oklch(15% 0.026 322)",
+          "oklch(27% 0.043 322)",
+          "oklch(39% 0.069 322)",
+          "oklch(51% 0.106 322)",
+          "oklch(63% 0.093 322)",
+          "oklch(75% 0.059 322)",
+          "oklch(86% 0.037 322)",
+          "oklch(95% 0.026 322)"
+        ]
+      },
+      "field-sun-dark": {
+        "role": "secondary",
+        "displayName": "Sun Field (dark scheme)",
+        "canonical": "oklch(42.8% 0.071 342)",
+        "tonalRamp": [
+          "oklch(15% 0.024 342)",
+          "oklch(27% 0.040 342)",
+          "oklch(39% 0.066 342)",
+          "oklch(51% 0.100 342)",
+          "oklch(63% 0.088 342)",
+          "oklch(75% 0.056 342)",
+          "oklch(86% 0.035 342)",
+          "oklch(95% 0.024 342)"
+        ]
+      },
+      "on-field-dark": {
+        "role": "secondary",
+        "displayName": "Field Ink (dark scheme)",
+        "canonical": "oklch(95.5% 0.015 282)",
+        "tonalRamp": [
+          "oklch(15% 0.008 282)",
+          "oklch(27% 0.010 282)",
+          "oklch(39% 0.012 282)",
+          "oklch(51% 0.014 282)",
+          "oklch(63% 0.013 282)",
+          "oklch(75% 0.012 282)",
+          "oklch(86% 0.010 282)",
+          "oklch(95% 0.008 282)"
+        ]
+      },
+      "pane-dark": {
+        "role": "secondary",
+        "displayName": "Pane (dark scheme)",
+        "canonical": "oklch(100.0% 0.000 90 / 0.07)",
+        "tonalRamp": [
+          "oklch(15% 0.007 90)",
+          "oklch(27% 0.008 90)",
+          "oklch(39% 0.010 90)",
+          "oklch(51% 0.011 90)",
+          "oklch(63% 0.011 90)",
+          "oklch(75% 0.009 90)",
+          "oklch(86% 0.008 90)",
+          "oklch(95% 0.007 90)"
+        ]
+      },
+      "pane-line-dark": {
+        "role": "secondary",
+        "displayName": "Pane Line (dark scheme)",
+        "canonical": "oklch(100.0% 0.000 90 / 0.16)",
+        "tonalRamp": [
+          "oklch(15% 0.007 90)",
+          "oklch(27% 0.008 90)",
+          "oklch(39% 0.010 90)",
+          "oklch(51% 0.011 90)",
+          "oklch(63% 0.011 90)",
+          "oklch(75% 0.009 90)",
+          "oklch(86% 0.008 90)",
+          "oklch(95% 0.007 90)"
+        ]
+      },
+      "bg-dark": {
+        "role": "neutral",
+        "displayName": "Clear Ground (dark scheme)",
+        "canonical": "oklch(18.1% 0.033 280)",
+        "tonalRamp": [
+          "oklch(15% 0.011 280)",
+          "oklch(27% 0.019 280)",
+          "oklch(39% 0.030 280)",
+          "oklch(51% 0.046 280)",
+          "oklch(63% 0.040 280)",
+          "oklch(75% 0.026 280)",
+          "oklch(86% 0.016 280)",
+          "oklch(95% 0.011 280)"
+        ]
+      },
+      "bg-soft-dark": {
+        "role": "neutral",
+        "displayName": "Soft Ground (dark scheme)",
+        "canonical": "oklch(22.8% 0.043 278)",
+        "tonalRamp": [
+          "oklch(15% 0.015 278)",
+          "oklch(27% 0.024 278)",
+          "oklch(39% 0.039 278)",
+          "oklch(51% 0.060 278)",
+          "oklch(63% 0.052 278)",
+          "oklch(75% 0.034 278)",
+          "oklch(86% 0.021 278)",
+          "oklch(95% 0.015 278)"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Indigo Ink (dark scheme)",
+        "canonical": "oklch(95.5% 0.015 282)",
+        "tonalRamp": [
+          "oklch(15% 0.008 282)",
+          "oklch(27% 0.010 282)",
+          "oklch(39% 0.012 282)",
+          "oklch(51% 0.014 282)",
+          "oklch(63% 0.013 282)",
+          "oklch(75% 0.012 282)",
+          "oklch(86% 0.010 282)",
+          "oklch(95% 0.008 282)"
+        ]
+      },
+      "ink-soft-dark": {
+        "role": "neutral",
+        "displayName": "Soft Ink (dark scheme)",
+        "canonical": "oklch(75.2% 0.043 281)",
+        "tonalRamp": [
+          "oklch(15% 0.015 281)",
+          "oklch(27% 0.024 281)",
+          "oklch(39% 0.040 281)",
+          "oklch(51% 0.061 281)",
+          "oklch(63% 0.053 281)",
+          "oklch(75% 0.034 281)",
+          "oklch(86% 0.021 281)",
+          "oklch(95% 0.015 281)"
+        ]
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Hairline (dark scheme)",
+        "canonical": "oklch(30.9% 0.052 278)",
+        "tonalRamp": [
+          "oklch(15% 0.018 278)",
+          "oklch(27% 0.030 278)",
+          "oklch(39% 0.048 278)",
+          "oklch(51% 0.074 278)",
+          "oklch(63% 0.064 278)",
+          "oklch(75% 0.041 278)",
+          "oklch(86% 0.026 278)",
+          "oklch(95% 0.018 278)"
+        ]
+      },
+      "line-strong-dark": {
+        "role": "neutral",
+        "displayName": "Strong Hairline (dark scheme)",
+        "canonical": "oklch(43.9% 0.068 279)",
+        "tonalRamp": [
+          "oklch(15% 0.023 279)",
+          "oklch(27% 0.038 279)",
+          "oklch(39% 0.062 279)",
+          "oklch(51% 0.095 279)",
+          "oklch(63% 0.083 279)",
+          "oklch(75% 0.053 279)",
+          "oklch(86% 0.034 279)",
+          "oklch(95% 0.023 279)"
+        ]
+      },
+      "bar-dark": {
+        "role": "neutral",
+        "displayName": "Bar Glass (dark scheme)",
+        "canonical": "oklch(22.8% 0.043 278 / 0.78)",
+        "tonalRamp": [
+          "oklch(15% 0.015 278)",
+          "oklch(27% 0.024 278)",
+          "oklch(39% 0.039 278)",
+          "oklch(51% 0.060 278)",
+          "oklch(63% 0.052 278)",
+          "oklch(75% 0.034 278)",
+          "oklch(86% 0.021 278)",
+          "oklch(95% 0.015 278)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The page's one h1."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "One per section."
+      },
+      "subhead": {
+        "displayName": "Subhead",
+        "purpose": "Opens a part within a section."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Item titles: a stance, a feature, a list row, a question."
+      },
+      "prose": {
+        "displayName": "Prose",
+        "purpose": "Long first-person reading text; its italic marks an aside."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The sentence under a headline, in Soft Ink, at most 34em wide."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraphs, with measures capped at 30em to 34em."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Requirements, sources and the colophon, in Soft Ink."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav links; weight 600 on the nav's Download pill."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "The primary button."
+      }
+    },
+    "shadows": [
+      {
+        "name": "float",
+        "value": "0 1px 2px rgb(26 27 46 / 0.06), 0 12px 32px -12px rgb(26 27 46 / 0.18)",
+        "purpose": "The nav bar and a filled picture pane, light scheme. Token --shadow."
+      },
+      {
+        "name": "float-dark",
+        "value": "0 1px 2px rgb(0 0 0 / 0.4), 0 12px 32px -12px rgb(0 0 0 / 0.6)",
+        "purpose": "The same lift in the dark scheme."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one easing for every transition. Token --ease."
+      },
+      {
+        "name": "duration-state",
+        "value": "0.2s",
+        "purpose": "Fill changes on buttons and pills; 0.25s for nav link colour."
+      },
+      {
+        "name": "duration-move",
+        "value": "0.5s",
+        "purpose": "The nav marker's slide; 0.4s for the question's plus sign, 0.45s for an answer's height."
+      },
+      {
+        "name": "rise",
+        "value": "1.1s",
+        "purpose": "The opening picture rising once on load, from 2.5rem below at 0.98 scale and 35% opacity."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "pairs-stack",
+        "value": "40rem"
+      },
+      {
+        "name": "nav-full-width",
+        "value": "47.5rem"
+      },
+      {
+        "name": "splits-stack",
+        "value": "53.75rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one filled action in a group: a Twilight Indigo pill with an optional stroke icon.",
+      "html": "<a class=\"ds-button\" href=\"#\"><svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"M10 3v10m0 0 4-4m-4 4-4-4M4 16.5h12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>Download Clair</a>",
+      "css": ".ds-button { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.85em 1.5em; border-radius: 999px; background: var(--action); color: var(--on-action); font-family: var(--sans); font-weight: 600; font-size: 1.125rem; line-height: 1.2; text-decoration: none; transition: background-color 0.2s var(--ease), transform 0.2s var(--ease); } .ds-button:hover { background: var(--action-hover); } .ds-button:active { transform: scale(0.98); } .ds-button:focus-visible { outline: 2px solid var(--action); outline-offset: 3px; } .ds-button svg { width: 1.1em; height: 1.1em; flex: none; }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "The companion to a primary button and the link style in running text: indigo, weight 500, underlined on hover.",
+      "html": "<a class=\"ds-text-link\" href=\"#\">View the source</a>",
+      "css": ".ds-text-link { color: var(--action); font-family: var(--sans); font-size: 1.0625rem; font-weight: 500; text-decoration: none; text-decoration-thickness: 0.07em; text-underline-offset: 0.2em; } .ds-text-link:hover { color: var(--action-hover); text-decoration: underline; } .ds-text-link:focus-visible { outline: 2px solid var(--action); outline-offset: 3px; border-radius: 6px; }"
+    },
+    {
+      "name": "Floating Navigation",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "The floating pill bar: section links with a marker behind the current one, and a small Download pill.",
+      "html": "<div class=\"ds-bar\"><ul class=\"ds-bar__list\"><li><a class=\"ds-bar__link ds-bar__link--current\" href=\"#\" aria-current=\"location\">Welcome</a></li><li><a class=\"ds-bar__link\" href=\"#\">Privacy</a></li><li><a class=\"ds-bar__link\" href=\"#\">Native</a></li><li><a class=\"ds-bar__link\" href=\"#\">Questions</a></li></ul><a class=\"ds-bar__download\" href=\"#\">Download</a></div>",
+      "css": ".ds-bar { display: inline-flex; align-items: center; gap: 0.25rem; padding: 0.375rem; border: 1px solid var(--line); border-radius: 999px; background: var(--bar); backdrop-filter: blur(18px) saturate(1.5); box-shadow: var(--shadow); font-family: var(--sans); } .ds-bar__list { display: flex; margin: 0; padding: 0; list-style: none; } .ds-bar__link { display: block; padding: 0.5rem 0.95rem; border-radius: 999px; color: var(--ink-soft); font-size: 0.9375rem; font-weight: 500; line-height: 1.5rem; white-space: nowrap; text-decoration: none; transition: color 0.25s var(--ease); } .ds-bar__link:hover, .ds-bar__link--current { color: var(--on-marker); } .ds-bar__link--current { background: var(--marker); } .ds-bar__download { margin-left: 0.25rem; padding: 0.5rem 1.1rem; border-radius: 999px; background: var(--action); color: var(--on-action); font-size: 0.9375rem; font-weight: 600; line-height: 1.5rem; text-decoration: none; transition: background-color 0.2s var(--ease); } .ds-bar__download:hover { background: var(--action-hover); } .ds-bar__link:focus-visible, .ds-bar__download:focus-visible { outline: 2px solid var(--action); outline-offset: 3px; }"
+    },
+    {
+      "name": "Picture Slot, window (empty)",
+      "kind": "custom",
+      "refersTo": "picture-field",
+      "description": "A sky field holding a window pane that runs off the lower edge. Empty, it names the capture it waits for.",
+      "html": "<figure class=\"ds-slot ds-slot--lilac\"><div class=\"ds-slot__pane\" aria-hidden=\"true\"></div><figcaption class=\"ds-slot__label\"><span class=\"ds-slot__state\">Capture to come</span><span class=\"ds-slot__what\">Switching between two Spaces</span></figcaption></figure>",
+      "css": ".ds-slot { position: relative; overflow: hidden; margin: 0; aspect-ratio: 4 / 3; border-radius: clamp(1.25rem, 0.9rem + 1.4vw, 2rem); background: var(--field-sky); color: var(--on-field); font-family: var(--sans); } .ds-slot--lilac { background: var(--field-lilac); } .ds-slot--rose { background: var(--field-rose); } .ds-slot--dusk { aspect-ratio: 16 / 9; background: linear-gradient(180deg, var(--field-sky) 0%, var(--field-lilac) 42%, var(--field-rose) 72%, var(--field-peach) 100%); } .ds-slot__pane { position: absolute; inset: 11% 9% -1px 9%; border: 1px solid var(--pane-line); border-bottom: 0; border-radius: clamp(0.6rem, 0.4rem + 0.8vw, 1rem) clamp(0.6rem, 0.4rem + 0.8vw, 1rem) 0 0; background: var(--pane); } .ds-slot--sheet .ds-slot__pane { inset-block: 13% auto; inset-inline: 23%; aspect-ratio: 4 / 3; border-bottom: 1px solid var(--pane-line); border-radius: clamp(0.6rem, 0.4rem + 0.8vw, 1rem); } .ds-slot--bar .ds-slot__pane { inset-block: 24% auto; inset-inline: 12%; aspect-ratio: 5 / 2; border-bottom: 1px solid var(--pane-line); border-radius: clamp(0.6rem, 0.4rem + 0.8vw, 1rem); } .ds-slot__label { position: absolute; inset: auto 9% 0 9%; display: grid; gap: 0.2rem; padding: 0 clamp(0.9rem, 2.2%, 1.5rem) clamp(0.9rem, 5%, 1.5rem); } .ds-slot--sheet .ds-slot__label, .ds-slot--bar .ds-slot__label { padding-inline: 0; } .ds-slot__state { font-size: 0.8125rem; font-weight: 600; line-height: 1.4; } .ds-slot__what { font-family: var(--serif); font-size: clamp(1.0625rem, 0.95rem + 0.5vw, 1.3125rem); font-weight: 400; line-height: 1.25; text-wrap: balance; }"
+    },
+    {
+      "name": "Picture Slot, sheet (empty)",
+      "kind": "custom",
+      "refersTo": "picture-pane",
+      "description": "The floating pane kinds (bar, sheet, card) sit whole in the upper part of the field, above the caption.",
+      "html": "<figure class=\"ds-slot ds-slot--rose ds-slot--sheet\"><div class=\"ds-slot__pane\" aria-hidden=\"true\"></div><figcaption class=\"ds-slot__label\"><span class=\"ds-slot__state\">Capture to come</span><span class=\"ds-slot__what\">A link opened in a Peek</span></figcaption></figure>",
+      "css": ".ds-slot { position: relative; overflow: hidden; margin: 0; aspect-ratio: 4 / 3; border-radius: clamp(1.25rem, 0.9rem + 1.4vw, 2rem); background: var(--field-sky); color: var(--on-field); font-family: var(--sans); } .ds-slot--lilac { background: var(--field-lilac); } .ds-slot--rose { background: var(--field-rose); } .ds-slot--dusk { aspect-ratio: 16 / 9; background: linear-gradient(180deg, var(--field-sky) 0%, var(--field-lilac) 42%, var(--field-rose) 72%, var(--field-peach) 100%); } .ds-slot__pane { position: absolute; inset: 11% 9% -1px 9%; border: 1px solid var(--pane-line); border-bottom: 0; border-radius: clamp(0.6rem, 0.4rem + 0.8vw, 1rem) clamp(0.6rem, 0.4rem + 0.8vw, 1rem) 0 0; background: var(--pane); } .ds-slot--sheet .ds-slot__pane { inset-block: 13% auto; inset-inline: 23%; aspect-ratio: 4 / 3; border-bottom: 1px solid var(--pane-line); border-radius: clamp(0.6rem, 0.4rem + 0.8vw, 1rem); } .ds-slot--bar .ds-slot__pane { inset-block: 24% auto; inset-inline: 12%; aspect-ratio: 5 / 2; border-bottom: 1px solid var(--pane-line); border-radius: clamp(0.6rem, 0.4rem + 0.8vw, 1rem); } .ds-slot__label { position: absolute; inset: auto 9% 0 9%; display: grid; gap: 0.2rem; padding: 0 clamp(0.9rem, 2.2%, 1.5rem) clamp(0.9rem, 5%, 1.5rem); } .ds-slot--sheet .ds-slot__label, .ds-slot--bar .ds-slot__label { padding-inline: 0; } .ds-slot__state { font-size: 0.8125rem; font-weight: 600; line-height: 1.4; } .ds-slot__what { font-family: var(--serif); font-size: clamp(1.0625rem, 0.95rem + 0.5vw, 1.3125rem); font-weight: 400; line-height: 1.25; text-wrap: balance; }"
+    },
+    {
+      "name": "Picture Slot, whole sky",
+      "kind": "custom",
+      "refersTo": "picture-field",
+      "description": "The dusk tone: the mark's sky from periwinkle to peach, used once for the picture that opens the page.",
+      "html": "<figure class=\"ds-slot ds-slot--dusk\"><div class=\"ds-slot__pane\" aria-hidden=\"true\"></div><figcaption class=\"ds-slot__label\"><span class=\"ds-slot__state\">Capture to come</span><span class=\"ds-slot__what\">Clair’s whole window, with the sidebar open</span></figcaption></figure>",
+      "css": ".ds-slot { position: relative; overflow: hidden; margin: 0; aspect-ratio: 4 / 3; border-radius: clamp(1.25rem, 0.9rem + 1.4vw, 2rem); background: var(--field-sky); color: var(--on-field); font-family: var(--sans); } .ds-slot--lilac { background: var(--field-lilac); } .ds-slot--rose { background: var(--field-rose); } .ds-slot--dusk { aspect-ratio: 16 / 9; background: linear-gradient(180deg, var(--field-sky) 0%, var(--field-lilac) 42%, var(--field-rose) 72%, var(--field-peach) 100%); } .ds-slot__pane { position: absolute; inset: 11% 9% -1px 9%; border: 1px solid var(--pane-line); border-bottom: 0; border-radius: clamp(0.6rem, 0.4rem + 0.8vw, 1rem) clamp(0.6rem, 0.4rem + 0.8vw, 1rem) 0 0; background: var(--pane); } .ds-slot--sheet .ds-slot__pane { inset-block: 13% auto; inset-inline: 23%; aspect-ratio: 4 / 3; border-bottom: 1px solid var(--pane-line); border-radius: clamp(0.6rem, 0.4rem + 0.8vw, 1rem); } .ds-slot--bar .ds-slot__pane { inset-block: 24% auto; inset-inline: 12%; aspect-ratio: 5 / 2; border-bottom: 1px solid var(--pane-line); border-radius: clamp(0.6rem, 0.4rem + 0.8vw, 1rem); } .ds-slot__label { position: absolute; inset: auto 9% 0 9%; display: grid; gap: 0.2rem; padding: 0 clamp(0.9rem, 2.2%, 1.5rem) clamp(0.9rem, 5%, 1.5rem); } .ds-slot--sheet .ds-slot__label, .ds-slot--bar .ds-slot__label { padding-inline: 0; } .ds-slot__state { font-size: 0.8125rem; font-weight: 600; line-height: 1.4; } .ds-slot__what { font-family: var(--serif); font-size: clamp(1.0625rem, 0.95rem + 0.5vw, 1.3125rem); font-weight: 400; line-height: 1.25; text-wrap: balance; }"
+    },
+    {
+      "name": "Soft Panel with Table",
+      "kind": "card",
+      "refersTo": "panel-soft",
+      "description": "The recessed panel for reference material, holding a ruled table with no box.",
+      "html": "<div class=\"ds-panel\"><table class=\"ds-table\"><thead><tr><th scope=\"col\">What</th><th scope=\"col\">Where</th><th scope=\"col\">What is sent</th></tr></thead><tbody><tr><th scope=\"row\">Updates</th><td>GitHub</td><td class=\"ds-table__muted\">A request for the appcast</td></tr><tr><th scope=\"row\">Extensions</th><td>Google</td><td class=\"ds-table__muted\">Extension IDs and versions</td></tr></tbody></table></div>",
+      "css": ".ds-panel { padding: clamp(1.5rem, 0.8rem + 3vw, 3.5rem); border-radius: clamp(1.25rem, 0.9rem + 1.4vw, 2rem); background: var(--bg-soft); color: var(--ink); font-family: var(--sans); } .ds-table { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.5; text-align: left; font-variant-numeric: tabular-nums; } .ds-table th, .ds-table td { padding: 1.1rem 1.5rem 1.1rem 0; border-top: 1px solid var(--line-strong); vertical-align: top; } .ds-table thead th { padding-block: 0 0.6rem; border-top: 0; color: var(--ink-soft); font-size: 0.875rem; font-weight: 500; } .ds-table tbody th { font-weight: 600; } .ds-table__muted { color: var(--ink-soft); }"
+    },
+    {
+      "name": "Closing Panel",
+      "kind": "card",
+      "refersTo": "panel-source",
+      "description": "The foot of the sky: a peach-to-sun panel with a headline, a lead and a button with its companion link.",
+      "html": "<div class=\"ds-source\"><h2 class=\"ds-source__title\">Clair is open source.</h2><p class=\"ds-source__lead\">Read the code, report what’s broken, or build it yourself.</p><div class=\"ds-source__actions\"><a class=\"ds-button\" href=\"#\">Clair on GitHub<svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"M7 13 13.5 6.5M8 6h6v6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a><a class=\"ds-source__link\" href=\"#\">Download Clair</a></div></div>",
+      "css": ".ds-source { display: grid; justify-items: start; gap: 1.25rem; padding: clamp(2rem, 1rem + 5vw, 5rem); border-radius: clamp(1.25rem, 0.9rem + 1.4vw, 2rem); background: linear-gradient(180deg, var(--field-peach), var(--field-sun)); color: var(--on-field); font-family: var(--sans); } .ds-source__title { margin: 0; font-family: var(--serif); font-size: clamp(2.25rem, 1.4rem + 3.4vw, 3.75rem); font-weight: 300; line-height: 1.06; letter-spacing: -0.025em; } .ds-source__lead { margin: 0; font-size: clamp(1.125rem, 1rem + 0.6vw, 1.375rem); line-height: 1.5; } .ds-source__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 1rem; } .ds-source__link { color: inherit; font-weight: 500; text-decoration: underline; text-decoration-thickness: 0.07em; text-underline-offset: 0.2em; } .ds-source__link:focus-visible { outline: 2px solid var(--action); outline-offset: 3px; border-radius: 6px; } .ds-button { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.85em 1.5em; border-radius: 999px; background: var(--action); color: var(--on-action); font-family: var(--sans); font-weight: 600; font-size: 1.125rem; line-height: 1.2; text-decoration: none; transition: background-color 0.2s var(--ease), transform 0.2s var(--ease); } .ds-button:hover { background: var(--action-hover); } .ds-button:active { transform: scale(0.98); } .ds-button:focus-visible { outline: 2px solid var(--action); outline-offset: 3px; } .ds-button svg { width: 1.1em; height: 1.1em; flex: none; }"
+    },
+    {
+      "name": "Question Row",
+      "kind": "custom",
+      "refersTo": "list-row",
+      "description": "A ruled row holding a native disclosure: a serif title, a plus sign that turns to a cross, and a Soft Ink answer.",
+      "html": "<div class=\"ds-rows\"><details class=\"ds-question\" open><summary><h3>Is Clair free?</h3><svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"M10 4v12M4 10h12\" stroke-linecap=\"round\"/></svg></summary><p>Yes. Clair is free and its code is open.</p></details><details class=\"ds-question\"><summary><h3>Which Macs does it run on?</h3><svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"M10 4v12M4 10h12\" stroke-linecap=\"round\"/></svg></summary><p>Apple Silicon Macs on macOS 15.6 or later.</p></details></div>",
+      "css": ".ds-rows { border-bottom: 1px solid var(--line); color: var(--ink); font-family: var(--sans); } .ds-question { border-top: 1px solid var(--line); } .ds-question summary { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding-block: 1.4rem; cursor: pointer; list-style: none; } .ds-question summary::-webkit-details-marker { display: none; } .ds-question h3 { margin: 0; font-family: var(--serif); font-size: clamp(1.5rem, 1.25rem + 1vw, 1.875rem); font-weight: 400; line-height: 1.15; letter-spacing: -0.015em; } .ds-question summary svg { flex: none; width: 1.25rem; height: 1.25rem; color: var(--ink-soft); transition: transform 0.4s var(--ease); } .ds-question summary:hover svg { color: var(--action); } .ds-question[open] summary svg { transform: rotate(45deg); } .ds-question summary:focus-visible { outline: 2px solid var(--action); outline-offset: 3px; border-radius: 6px; } .ds-question p { margin: 0; padding-bottom: 1.6rem; max-width: 34em; color: var(--ink-soft); font-size: 1.0625rem; line-height: 1.6; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Sky in the Mark",
+    "overview": "Clair's mark is a disc of evening sky: periwinkle at the top, then lilac, rose and peach, with a small sun in the counter of the C. The site takes its light from that disc. The ground is a white tinted toward periwinkle, the text is an indigo-black, one twilight indigo carries every action, and large rounded fields in the mark's sky colours run down the page in the order they appear in the mark. The page starts blue and ends in peach and sun.\n\nThe system is calm and picture-led. Pictures are big, type is light, and there is room between things: a section starts 5rem to 9.5rem below the last. Headlines are set in a light serif (Spectral 300) and everything a visitor reads at length or acts on is in Albert Sans, the face of Clair's wordmark. A floating pill bar stays at the top and slides a soft marker to the section being read. Colour is flat within a section; the only blends are vertical ones between neighbouring sky colours.\n\nEvery colour is a token with a light and a dark value, switched by `prefers-color-scheme`. In the dark scheme the same sky is seen later in the evening: the ground is near-black indigo, the fields are deep indigo through plum, and the action colour lightens to stay legible. The mark is a file (`app/assets/brand/logo.svg`) that may be replaced, so nothing in the layout is built on its geometry.",
+    "keyCharacteristics": [
+      "One action colour; the sky colours are surfaces, never controls.",
+      "Sky fields in the mark's order down the page: periwinkle, lilac, rose, peach, sun.",
+      "Light serif headlines over a sans text face; no uppercase, no letterspaced labels.",
+      "Large rounded picture fields holding a pane shaped like the thing pictured.",
+      "Pill-shaped controls; a floating pill nav with a sliding marker.",
+      "Flat surfaces; only the floating bar and a filled capture cast a shadow.",
+      "Light and dark schemes from the same token names."
+    ],
+    "rules": [
+      {
+        "name": "The Sky Order Rule",
+        "body": "Fields follow the mark from top to bottom: periwinkle, lilac, rose, peach, sun. A section lower on the page never takes a colour from higher in the sky than the section above it. Neighbouring colours may alternate inside one section, as lilac and rose do among the features.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Indigo Rule",
+        "body": "Anything a visitor can press or follow is Twilight Indigo or sits on it. Sky colours are never used for a button, a link or a state.",
+        "section": "colors"
+      },
+      {
+        "name": "The Neighbours Only Rule",
+        "body": "A gradient is vertical and runs between sky colours that are adjacent in the mark, in sky order. The build has two: the opening picture's whole sky (periwinkle 0%, lilac 42%, rose 72%, peach 100%) and the closing panel (peach to sun). Everything else is a flat fill.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Schemes Rule",
+        "body": "A colour is used through its token, never as a literal, so both schemes hold. A new colour gets a light and a dark value in `app/assets/css/main.css` before it is used.",
+        "section": "colors"
+      },
+      {
+        "name": "The Serif Speaks, the Sans Works Rule",
+        "body": "Spectral sets headings, the definition line, picture captions and first-person prose. Albert Sans sets everything a visitor scans or operates: leads, body, tables, nav, buttons, links, fine print.",
+        "section": "typography"
+      },
+      {
+        "name": "The Light Serif Rule",
+        "body": "Spectral is used at weight 300 from Subhead upward and at 400 only at Title size and below. Tracking is always negative on serif headings, tightening as size grows. Nothing is set in capitals and nothing is letterspaced wider than normal.",
+        "section": "typography"
+      },
+      {
+        "name": "The Three Sans Weights Rule",
+        "body": "Albert Sans appears at 400 for reading, 500 for links and labels, and 600 for buttons and row headings in a table.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two Lifts Rule",
+        "body": "Only the nav bar and a filled picture pane carry the Float shadow. An empty pane has none; it is a pale surface with a 1px Pane Line.",
+        "section": "elevation"
+      },
+      {
+        "name": "The One Glass Rule",
+        "body": "The nav bar is the only blurred, translucent surface (`blur(18px) saturate(1.5)` under Bar Glass). Panes are translucent white with no blur.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use the tokens in `app/assets/css/main.css` for every colour, and give any new colour a light and a dark value there.",
+      "Do keep the sky in order down the page: periwinkle, lilac, rose, peach, sun.",
+      "Do set headings in Spectral at weight 300 (400 at Title size and below) and working text in Albert Sans.",
+      "Do make controls full pills and large surfaces `clamp(1.25rem, 0.9rem + 1.4vw, 2rem)` round, with a nested pane at about half that radius.",
+      "Do show a picture in a Picture Slot, with the pane kind that matches what is pictured.",
+      "Do leave a slot empty, with its caption naming the capture it waits for, until a real capture of Clair exists.",
+      "Do keep one filled button per group of actions, with a text link as its companion.",
+      "Do cap reading measures: 30em to 34em for sans text, 36rem for serif prose.",
+      "Do load the mark and wordmark from `app/assets/brand/` as files, and swap the wordmark for its white version in the dark scheme.",
+      "Do honour `prefers-reduced-motion` for every transition and for video."
+    ],
+    "donts": [
+      "Don't draw, mock or generate a stand-in for a screenshot, a recording or the member card. An empty pane is the only placeholder.",
+      "Don't use a sky colour for a button, a link or a state, or add a second action colour.",
+      "Don't blend colours that are not neighbours in the mark, or run a gradient in any direction but top to bottom.",
+      "Don't add shadows to fields, panels or empty panes, or blur anything but the nav bar.",
+      "Don't set text in capitals or widen its letterspacing.",
+      "Don't use pure white or pure black for a ground, or pure black for text; the neutrals are tinted toward indigo. Pure white appears only as text on the indigo button and as the pane's veil.",
+      "Don't redraw the mark, crop it, or build a layout that depends on its shape. The icon is still being explored and the file will change.",
+      "Don't make the page read as a copy of The Browser Company's sites."
+    ]
+  }
+}

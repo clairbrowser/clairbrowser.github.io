@@ -4,6 +4,8 @@ export default defineNuxtConfig({
 
   devtools: { enabled: true },
 
+  css: ["~/assets/css/main.css"],
+
   compatibilityDate: "2026-12-01",
 
   // Static files for GitHub Pages. Naming the target here, and not only by
