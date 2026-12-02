@@ -74,6 +74,7 @@ The "no tracking" claim has a binding condition: wherever the site makes it, the
 - The Clair Browser name, app icon and logo artwork are All Rights Reserved and are not covered by the GPLv3 that licenses the code.
 - No voice or tone has been confirmed.
 - The look the owner chose (2026-12-01), after turning down bolder directions: clean and modern, led by large pictures, in the feel of Apple's product pages without selling; a floating nav bar; serif headlines mixed with sans text; calm colours taken from Clair's mark. It must not read as a copy of The Browser Company's sites.
+- The page stands on the dawn sky of the mark: the top section runs through its colours, and the rest of the page takes the last of them as its ground. The headline is "Welcome Home".
 - Pictures are shown one at a time and never side by side; a run of them is revealed by scrolling down the page. Nothing scrolls sideways.
 - The last section is called "Questions", not "FAQ".
 - The app icon is still being explored. The site uses the mark as a file that can be swapped, and no layout depends on its geometry.

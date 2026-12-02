@@ -72,35 +72,37 @@ const downloadUrl = release.downloadUrl;
     <SiteNav :sections="sections" />
 
     <main>
-      <section id="welcome" class="welcome wrap">
-        <h1>{{ $t("welcome.title") }}</h1>
-        <p class="definition">
-          <i lang="fr">{{ $t("welcome.word") }}</i>
-          <span class="definition__note">{{ $t("welcome.ipa") }}</span>
-          <span class="definition__note">{{ $t("welcome.origin") }}</span>
-          <span>{{ $t("welcome.meaning") }}</span>
-        </p>
-        <p class="lead welcome__lead">{{ $t("welcome.lead") }}</p>
+      <section id="welcome" class="welcome">
+        <div class="wrap">
+          <h1>{{ $t("welcome.title") }}</h1>
+          <p class="definition">
+            <i lang="fr">{{ $t("welcome.word") }}</i>
+            <span class="definition__note">{{ $t("welcome.ipa") }}</span>
+            <span class="definition__note">{{ $t("welcome.origin") }}</span>
+            <span>{{ $t("welcome.meaning") }}</span>
+          </p>
+          <p class="lead welcome__lead">{{ $t("welcome.lead") }}</p>
 
-        <div class="welcome__actions">
-          <a class="button" :href="downloadUrl">
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-              <path d="M10 3v10m0 0 4-4m-4 4-4-4M4 16.5h12" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-            {{ $t("welcome.download") }}
-          </a>
-          <a class="text-link" :href="links.repo">{{ $t("welcome.source") }}</a>
-        </div>
-        <ul class="welcome__requirements">
-          <li>{{ $t("welcome.requirements.version", { version }) }}</li>
-          <li>{{ $t("welcome.requirements.chip") }}</li>
-          <li>{{ $t("welcome.requirements.system") }}</li>
-          <li>{{ release.size }}</li>
-        </ul>
-        <p class="welcome__signed">{{ $t("welcome.signed") }}</p>
+          <div class="welcome__actions">
+            <a class="button" :href="downloadUrl">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M10 3v10m0 0 4-4m-4 4-4-4M4 16.5h12" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              {{ $t("welcome.download") }}
+            </a>
+            <a class="text-link" :href="links.repo">{{ $t("welcome.source") }}</a>
+          </div>
+          <ul class="welcome__requirements">
+            <li>{{ $t("welcome.requirements.version", { version }) }}</li>
+            <li>{{ $t("welcome.requirements.chip") }}</li>
+            <li>{{ $t("welcome.requirements.system") }}</li>
+            <li>{{ release.size }}</li>
+          </ul>
+          <p class="welcome__signed">{{ $t("welcome.signed") }}</p>
 
-        <div class="welcome__picture">
-          <PictureSlot tone="dusk" ratio="16 / 9" :what="$t('slot.hero')" mark />
+          <div class="welcome__picture">
+            <PictureSlot tone="clear" ratio="16 / 9" :what="$t('slot.hero')" mark />
+          </div>
         </div>
       </section>
 
@@ -185,7 +187,7 @@ const downloadUrl = release.downloadUrl;
 
       <section id="about" class="section wrap about">
         <div class="about__card">
-          <PictureSlot tone="peach" kind="card" ratio="4 / 5" :what="$t('slot.card')" />
+          <PictureSlot tone="sun" kind="card" ratio="4 / 5" :what="$t('slot.card')" />
         </div>
         <div class="about__story">
           <h2>{{ $t("about.title") }}</h2>
@@ -249,8 +251,11 @@ const downloadUrl = release.downloadUrl;
 
 <style scoped>
 /* Welcome */
+/* Dawn: the sky of the mark runs down this section and ends in the colour the
+   rest of the page stands on. */
 .welcome {
-  padding-top: clamp(7.5rem, 5rem + 9vw, 10.5rem);
+  padding-block: clamp(7.5rem, 5rem + 9vw, 10.5rem) clamp(1.5rem, 1rem + 3vw, 3.5rem);
+  background: linear-gradient(180deg, var(--dawn-1) 0%, var(--dawn-2) 38%, var(--dawn-3) 70%, var(--dawn-4) 100%);
   text-align: center;
 }
 
@@ -571,7 +576,7 @@ summary:hover svg {
   gap: 1.25rem;
   padding: clamp(2rem, 1rem + 5vw, 5rem);
   border-radius: clamp(1.25rem, 0.9rem + 1.4vw, 2rem);
-  background: linear-gradient(180deg, var(--field-peach), var(--field-sun));
+  background: var(--field-sun);
   color: var(--on-field);
 }
 

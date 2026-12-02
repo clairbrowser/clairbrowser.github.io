@@ -7,7 +7,7 @@
 <script setup lang="ts">
 type Item = {
   id: string;
-  tone: "sky" | "lilac" | "rose" | "peach" | "sun" | "dusk";
+  tone: "sky" | "lilac" | "rose" | "sun";
   kind?: "window" | "bar" | "sheet" | "card";
   /** What the item's capture will show. */
   what: string;

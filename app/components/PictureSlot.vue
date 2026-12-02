@@ -14,13 +14,14 @@
 import logoUrl from "~/assets/brand/logo.svg";
 
 defineProps<{
-  /** Which of the mark's sky colours the field takes. */
-  tone: "sky" | "lilac" | "rose" | "peach" | "sun" | "dusk";
+  /** Which of the mark's sky colours the field takes. `clear` has no field:
+      the pane sits whole on the page, for the picture that opens it. */
+  tone: "sky" | "lilac" | "rose" | "sun" | "clear";
   /** What the capture will show; the label of an empty slot. */
   what: string;
   /** The shape of the thing captured. Defaults to a window. */
   kind?: "window" | "bar" | "sheet" | "card";
-  /** CSS aspect-ratio of the area, such as "16 / 10". */
+  /** CSS aspect-ratio of the area, such as "16 / 9". */
   ratio?: string;
   src?: string;
   video?: string;
@@ -92,23 +93,29 @@ onMounted(() => {
   background: var(--field-rose);
 }
 
-.slot--peach {
-  background: var(--field-peach);
-}
-
 .slot--sun {
   background: var(--field-sun);
 }
 
-/* The whole sky of the mark, for the picture that opens the page. */
-.slot--dusk {
-  background: linear-gradient(
-    180deg,
-    var(--field-sky) 0%,
-    var(--field-lilac) 42%,
-    var(--field-rose) 72%,
-    var(--field-peach) 100%
-  );
+/* No field: the page's own sky is behind the pane, which is shown whole. */
+.slot--clear {
+  --pane-radius: clamp(0.9rem, 0.6rem + 1vw, 1.5rem);
+
+  overflow: visible;
+  border-radius: 0;
+  background: none;
+}
+
+.slot--clear .slot__pane {
+  inset: 0;
+  border-bottom: 1px solid var(--pane-line);
+  border-radius: var(--pane-radius);
+}
+
+.slot--clear .slot__label {
+  inset-inline: 0;
+  padding-inline: clamp(1.1rem, 3%, 2.25rem);
+  padding-bottom: clamp(1rem, 3%, 2rem);
 }
 
 /* A window: it runs off the field's lower edge. */

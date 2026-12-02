@@ -82,20 +82,27 @@
     U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-/* Colour. The fields come from the sky in Clair's mark, top to bottom:
-   periwinkle, lilac, rose, peach, and the sun. Change the mark's colours here
-   and the page follows. */
+/* Colour. Everything comes from the sky in Clair's mark. The page itself is
+   that sky at dawn: the top section runs through the four dawn colours, and
+   the last of them is the ground for the rest of the page. The fields are the
+   same sky, used for picture areas. Change the mark's colours here and the
+   page follows. */
 :root {
   color-scheme: light dark;
 
-  --bg: #fcfcfe;
-  --bg-soft: #f2f3fa;
+  --dawn-1: #d3d9fb;
+  --dawn-2: #e3dbf7;
+  --dawn-3: #f6dfe6;
+  --dawn-4: #fbe7db;
+
+  --bg: var(--dawn-4);
+  --bg-soft: rgb(255 255 255 / 0.55);
   --ink: #1a1b2e;
   --ink-soft: #55587a;
-  --line: #dfe1ee;
-  --line-strong: #b9bcd6;
+  --line: rgb(26 27 46 / 0.13);
+  --line-strong: rgb(26 27 46 / 0.3);
 
-  --action: #4756c2;
+  --action: #4352bf;
   --action-hover: #3a479f;
   --on-action: #ffffff;
   --marker: #e2e5fb;
@@ -103,14 +110,13 @@
 
   --field-sky: #d9defa;
   --field-lilac: #e6ddf6;
-  --field-rose: #f5dfe6;
-  --field-peach: #fbe5d8;
+  --field-rose: #f2d2de;
   --field-sun: #fdeec4;
   --pane: rgb(255 255 255 / 0.62);
   --pane-line: rgb(255 255 255 / 0.9);
   --on-field: #2a2c4a;
 
-  --bar: rgb(252 252 254 / 0.78);
+  --bar: rgb(255 255 255 / 0.74);
   --shadow: 0 1px 2px rgb(26 27 46 / 0.06), 0 12px 32px -12px rgb(26 27 46 / 0.18);
 
   --serif: "Spectral", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
@@ -123,12 +129,17 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0f1020;
-    --bg-soft: #181a30;
+    --dawn-1: #151a45;
+    --dawn-2: #221d4a;
+    --dawn-3: #2e1f47;
+    --dawn-4: #33213f;
+
+    --bg: var(--dawn-4);
+    --bg-soft: rgb(255 255 255 / 0.06);
     --ink: #eeeffa;
     --ink-soft: #a9acca;
-    --line: #2a2d4a;
-    --line-strong: #4a4e77;
+    --line: rgb(255 255 255 / 0.13);
+    --line-strong: rgb(255 255 255 / 0.3);
 
     --action: #98a4f2;
     --action-hover: #b3bcf7;
@@ -136,16 +147,15 @@
     --marker: #2a3070;
     --on-marker: #dfe3ff;
 
-    --field-sky: #262c62;
-    --field-lilac: #362f5e;
-    --field-rose: #43305f;
-    --field-peach: #55345a;
+    --field-sky: #2b3272;
+    --field-lilac: #3d3573;
+    --field-rose: #54366c;
     --field-sun: #6a3f5a;
     --pane: rgb(255 255 255 / 0.07);
     --pane-line: rgb(255 255 255 / 0.16);
     --on-field: #eeeffa;
 
-    --bar: rgb(24 26 48 / 0.78);
+    --bar: rgb(34 26 56 / 0.78);
     --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 12px 32px -12px rgb(0 0 0 / 0.6);
   }
 }
