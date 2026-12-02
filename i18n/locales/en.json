@@ -1,9 +1,237 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Native web browser for macOS."
+    "title": "Clair, a native web browser for macOS",
+    "description": "Clair is a native web browser for macOS, built in AppKit and Swift on ungoogled-chromium. No AI, no tracking, and the sidebar workflow you know from Arc."
   },
-  "home": {
-    "source": "Source on GitHub"
+  "nav": {
+    "label": "Sections of this page",
+    "home": "Clair, back to the top",
+    "welcome": "Welcome",
+    "privacy": "Privacy",
+    "native": "Native",
+    "coming": "Coming next",
+    "about": "About",
+    "questions": "Questions",
+    "download": "Download"
+  },
+  "slot": {
+    "pending": "Capture to come",
+    "hero": "Clair’s whole window, with the sidebar open",
+    "ai": "The command bar, with nothing but your own results",
+    "passwords": "A password manager’s extension in the sidebar",
+    "tracking": "The privacy page of Settings",
+    "native": "The Settings window beside the sidebar",
+    "spaces": "Switching between two Spaces",
+    "pinned": "Pinned tabs and the favorites grid",
+    "peek": "A link opened in a Peek",
+    "command": "The command bar",
+    "rules": "Link rules in Settings",
+    "extensions": "The sheet that asks before adding an extension",
+    "card": "My Arc member card"
+  },
+  "welcome": {
+    "title": "Welcome Home",
+    "word": "clair",
+    "ipa": "/klɛʁ/",
+    "origin": "French, adjective",
+    "meaning": "clear; light.",
+    "lead": "A native web browser for the Mac. No AI, no tracking, and the sidebar you already know from Arc.",
+    "download": "Download Clair",
+    "source": "View the source",
+    "requirements": {
+      "version": "Version {version}",
+      "chip": "Apple Silicon",
+      "system": "macOS 15.6 or later"
+    },
+    "signed": "A signed and notarized disk image, downloaded from GitHub."
+  },
+  "privacy": {
+    "title": "Your browser sees everything you do. Clair collects none of it.",
+    "lead": "No telemetry, no analytics and no account to sign in to. Clair is built on ungoogled-chromium, which takes Google’s services out of Chromium, and this page lists the few that Clair puts back.",
+    "items": {
+      "ai": {
+        "title": "No AI",
+        "body": "A browser holds your mail, your bank and every search you make. Clair has no assistant, no summaries and no model reading along, so nothing you open is sent to one."
+      },
+      "passwords": {
+        "title": "No built-in password manager",
+        "body": "Clair doesn’t save or fill passwords. Keep them in a dedicated password manager such as 1Password or Bitwarden, where they belong."
+      },
+      "tracking": {
+        "title": "No tracking",
+        "body": "Clair itself collects nothing about you or what you browse. That is a promise about Clair and not about the web, so below is everything Clair still contacts."
+      }
+    },
+    "contacts": {
+      "title": "What Clair still contacts",
+      "lead": "Checked against version {version}.",
+      "what": "What",
+      "where": "Where it goes",
+      "sent": "What happens",
+      "rows": {
+        "extensions": {
+          "what": "Chrome Web Store extensions",
+          "where": "Google, at update.googleapis.com",
+          "sent": "Extensions install and update from Google. Update checks send the IDs and versions of the store extensions you have installed."
+        },
+        "certificates": {
+          "what": "Certificate checks",
+          "where": "Google, at update.googleapis.com",
+          "sent": "About a minute after launch and every five hours, Clair fetches Chromium’s lists of revoked certificates, Certificate Transparency logs, key pins and trusted roots. Each check sends the list’s version, the browser version and the platform, with no language and no identifiers."
+        },
+        "search": {
+          "what": "Search",
+          "where": "Google, unless you change it",
+          "sent": "New profiles search with Google and show its suggestions as you type. You can choose another search engine and turn suggestions off in settings."
+        },
+        "updates": {
+          "what": "Clair’s own updates",
+          "where": "GitHub",
+          "sent": "Clair checks a file on GitHub for a new version soon after its first launch and every 24 hours after that, and downloads updates from there."
+        }
+      },
+      "sources": "Sources:",
+      "changelog": "the changelog",
+      "updates": "how updates work"
+    }
+  },
+  "native": {
+    "title": "Native, to the edge of the window.",
+    "lead": "Clair’s window, sidebar, Settings and dialogs are written in AppKit and Swift. They are not web pages inside a Chromium shell, so Clair has a real Settings window, native sheets and a menu bar that holds every command.",
+    "workflow": {
+      "title": "The workflow you had in Arc",
+      "lead": "Everything here is in version {version} and behaves as it does in Arc."
+    },
+    "features": {
+      "spaces": {
+        "title": "Spaces, each with its own profile",
+        "body": "Keep work, personal and project tabs apart. Every Space has a name, an emoji and a profile with its own cookies, logins, history and extensions."
+      },
+      "pinned": {
+        "title": "Pinned tabs and favorites",
+        "body": "Each Space keeps the sites you return to above today’s tabs, and a grid of favorites sits at the top of the sidebar."
+      },
+      "peek": {
+        "title": "Peek",
+        "body": "Shift-click a link to open it over the page you’re on. Close it when you’re done, or expand it into a tab."
+      },
+      "command": {
+        "title": "The command bar",
+        "body": "⌘T or ⌘L opens one field for searching, typing an address or switching to a tab that’s already open."
+      },
+      "rules": {
+        "title": "Link rules",
+        "body": "Links you click in other apps open in the Space you choose, matched by their address."
+      },
+      "extensions": {
+        "title": "Chrome Web Store extensions",
+        "body": "Install extensions from the store. Clair asks in a native sheet before adding or removing one, and pins new ones to the sidebar."
+      }
+    },
+    "craft": {
+      "title": "Specified before it’s built, tested before it ships.",
+      "lead": "Clair is developed in the open, and so is the way it is checked.",
+      "specs": {
+        "title": "Every behaviour is written down first",
+        "body": "Clair is planned with OpenSpec. A feature starts as a written specification of what it must do, scenario by scenario, before any code exists. There are 30 specifications covering more than 1,200 scenarios, so you can read exactly how Peek or a Space is meant to behave, and tell a bug from a decision.",
+        "link": "Read the specifications"
+      },
+      "tests": {
+        "title": "Every merge is tested in the real app",
+        "body": "After each change is merged, a suite launches the packaged app and drives its real window and pages. No release ships unless the suite passes, so what worked in the last version is checked again before the next one reaches you.",
+        "link": "See the quality checks"
+      }
+    }
+  },
+  "coming": {
+    "title": "Coming next",
+    "lead": "These are merged into Clair’s source and ship with the next release. They are not in version {version}.",
+    "items": {
+      "folders": {
+        "title": "Folders",
+        "body": "Group pinned tabs into folders, open and close them, or turn one into a Space."
+      },
+      "split": {
+        "title": "Split view",
+        "body": "Two tabs side by side in one window, kept as a single row in the sidebar."
+      },
+      "switcher": {
+        "title": "The Control-Tab switcher",
+        "body": "Hold Control to see your five most recent tabs across Spaces, with previews of their pages."
+      },
+      "import": {
+        "title": "Import from Arc, Dia, Chrome or Safari",
+        "body": "Bring your Spaces, favorites, pinned tabs, bookmarks, history and store extensions with you."
+      },
+      "autoclose": {
+        "title": "Tabs that tidy themselves",
+        "body": "Unpinned tabs you haven’t looked at for a while close on their own. You choose how long, or turn it off."
+      }
+    },
+    "source": "See the unreleased changes on GitHub"
+  },
+  "about": {
+    "title": "Why I made Clair",
+    "paragraphs": {
+      "one": "I used Arc every day for more than four years. Somewhere along the way it stopped being an app I had chosen and became a tool I worked with, the way you stop noticing a good knife.",
+      "two": "Then its makers moved on to a different browser.",
+      "three": "How does a chef cook when the knife is gone, or a plumber work without the wrench? With difficulty, or not at all.",
+      "four": "I can’t promise that Clair brings back everything, because everyone used Arc differently. What I made sure to bring back is the tool itself: the sidebar, Spaces, pinned tabs, Peek and the command bar, in a browser that is still being built.",
+      "five": "It’s open source. If your part of the tool is missing, you can say so, or add it."
+    }
+  },
+  "questions": {
+    "title": "Questions",
+    "items": {
+      "free": {
+        "q": "Is Clair free?",
+        "a": "Yes. Clair is open source under the GPLv3, and the download costs nothing."
+      },
+      "macs": {
+        "q": "Which Macs does it run on?",
+        "a": "Macs with Apple Silicon, running macOS 15.6 or later. There is no Intel build."
+      },
+      "daily": {
+        "q": "Is it ready to be my daily browser?",
+        "a": "Clair is at version {version}, before 1.0, and it is missing things you may rely on: password saving and autofill, tab groups, reading mode, tab search, translation and Cast. Try it beside your current browser first."
+      },
+      "extensions": {
+        "q": "Do my Chrome extensions work?",
+        "a": "Clair installs and updates extensions from the Chrome Web Store. Doing so contacts Google, as listed under Privacy."
+      },
+      "google": {
+        "q": "Does Clair ever talk to Google?",
+        "a": "Yes, in the ways listed under Privacy: for store extensions, for certificate checks, and for search while Google is your search engine. Clair sends no telemetry of its own."
+      },
+      "passwords": {
+        "q": "Where do my passwords go?",
+        "a": "Not in Clair, which doesn’t save or fill them. Use a password manager such as 1Password or Bitwarden."
+      },
+      "import": {
+        "q": "Can I bring my tabs and Spaces from Arc?",
+        "a": "Not in version {version}. An importer for Arc, Dia, Chrome and Safari is merged and ships with the next release."
+      },
+      "updates": {
+        "q": "How does Clair update?",
+        "a": "On its own. Clair checks GitHub for a new version every 24 hours, verifies the update’s signature, and installs it when you quit or restart."
+      },
+      "company": {
+        "q": "Is Clair made by The Browser Company?",
+        "a": "No. Clair is an independent open-source project with no connection to The Browser Company, which makes Arc and Dia."
+      }
+    }
+  },
+  "source": {
+    "title": "Clair is open source.",
+    "lead": "Read the code, report what’s broken, or build it yourself.",
+    "repo": "Clair on GitHub"
+  },
+  "colophon": {
+    "licence": "Clair’s code is licensed under the GPLv3. The Clair name, icon and logo are all rights reserved.",
+    "credits": "Built on Chromium and ungoogled-chromium.",
+    "creditsLink": "Full credits",
+    "site": "This site sets no cookies and loads no analytics or trackers.",
+    "arc": "Arc and Dia are products of The Browser Company, which is not affiliated with Clair."
   }
 }

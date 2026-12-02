@@ -1,0 +1,341 @@
+/* Fonts are served from the site itself. Albert Sans is the face of Clair's
+   wordmark; Spectral sets the headlines. Both are under the SIL Open Font
+   License (see app/assets/fonts). */
+@font-face {
+  font-family: "Albert Sans";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/albert-sans-latin-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Albert Sans";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/albert-sans-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC,
+    U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Spectral";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/spectral-300-latin-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Spectral";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/spectral-300-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC,
+    U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Spectral";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/spectral-300-italic-latin-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Spectral";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/spectral-300-italic-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC,
+    U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Spectral";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/spectral-400-latin-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Spectral";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/spectral-400-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC,
+    U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Colour. Everything comes from the sky in Clair's mark. The page itself is
+   that sky at dawn: the top section runs through the four dawn colours, and
+   the last of them is the ground for the rest of the page. The fields are the
+   same sky, used for picture areas. Change the mark's colours here and the
+   page follows. */
+:root {
+  color-scheme: light dark;
+
+  --dawn-1: #d3d9fb;
+  --dawn-2: #e3dbf7;
+  --dawn-3: #f6dfe6;
+  --dawn-4: #fbe7db;
+
+  --bg: var(--dawn-4);
+  --bg-soft: rgb(255 255 255 / 0.55);
+  --ink: #1a1b2e;
+  --ink-soft: #55587a;
+  --line: rgb(26 27 46 / 0.13);
+  --line-strong: rgb(26 27 46 / 0.3);
+
+  --action: #4352bf;
+  --action-hover: #3a479f;
+  --on-action: #ffffff;
+  --marker: #e2e5fb;
+  --on-marker: #2c378f;
+
+  --field-sky: #d9defa;
+  --field-lilac: #e6ddf6;
+  --field-rose: #f2d2de;
+  --field-sun: #fdeec4;
+  --pane: rgb(255 255 255 / 0.62);
+  --pane-line: rgb(255 255 255 / 0.9);
+  --on-field: #2a2c4a;
+
+  --bar: rgb(255 255 255 / 0.74);
+  --shadow: 0 1px 2px rgb(26 27 46 / 0.06), 0 12px 32px -12px rgb(26 27 46 / 0.18);
+
+  --serif: "Spectral", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --sans: "Albert Sans", system-ui, -apple-system, "Helvetica Neue", sans-serif;
+
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+  --width: 75rem;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --dawn-1: #151a45;
+    --dawn-2: #221d4a;
+    --dawn-3: #2e1f47;
+    --dawn-4: #33213f;
+
+    --bg: var(--dawn-4);
+    --bg-soft: rgb(255 255 255 / 0.06);
+    --ink: #eeeffa;
+    --ink-soft: #a9acca;
+    --line: rgb(255 255 255 / 0.13);
+    --line-strong: rgb(255 255 255 / 0.3);
+
+    --action: #98a4f2;
+    --action-hover: #b3bcf7;
+    --on-action: #10122a;
+    --marker: #2a3070;
+    --on-marker: #dfe3ff;
+
+    --field-sky: #2b3272;
+    --field-lilac: #3d3573;
+    --field-rose: #54366c;
+    --field-sun: #6a3f5a;
+    --pane: rgb(255 255 255 / 0.07);
+    --pane-line: rgb(255 255 255 / 0.16);
+    --on-field: #eeeffa;
+
+    --bar: rgb(34 26 56 / 0.78);
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 12px 32px -12px rgb(0 0 0 / 0.6);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 100%;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  interpolate-size: allow-keywords;
+  scrollbar-color: var(--line-strong) transparent;
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  font-size: 1.0625rem;
+  overflow-wrap: break-word;
+}
+
+::selection {
+  background: var(--marker);
+  color: var(--on-marker);
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+table {
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 300;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(2.25rem, 1.4rem + 3.4vw, 3.75rem);
+}
+
+h3 {
+  font-size: clamp(1.5rem, 1.25rem + 1vw, 1.875rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 0.07em;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--action);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+img,
+video,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Shared pieces */
+.wrap {
+  width: min(100% - 2 * var(--gutter), var(--width));
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: clamp(5rem, 3rem + 8vw, 9.5rem) 0;
+}
+
+.lead {
+  color: var(--ink-soft);
+  font-size: clamp(1.125rem, 1rem + 0.6vw, 1.375rem);
+  line-height: 1.5;
+  max-width: 34em;
+}
+
+.muted {
+  color: var(--ink-soft);
+}
+
+.text-link {
+  color: var(--action);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.text-link:hover {
+  color: var(--action-hover);
+  text-decoration: underline;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  padding: 0.85em 1.5em;
+  border-radius: 999px;
+  background: var(--action);
+  color: var(--on-action);
+  font-weight: 600;
+  font-size: 1.125rem;
+  line-height: 1.2;
+  text-decoration: none;
+  transition:
+    background-color 0.2s var(--ease),
+    transform 0.2s var(--ease);
+}
+
+.button:hover {
+  background: var(--action-hover);
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+.button svg {
+  width: 1.1em;
+  height: 1.1em;
+  flex: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
