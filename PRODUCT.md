@@ -70,7 +70,7 @@ The FAQs add that Clair does not collect or transfer personal information off th
 
 All paths are in the sibling clair repository (`../clair`).
 
-- Logos: `resources/icon/logo.svg` and its `logo-large`, `logo-mid`, `logo-small` and `logo-tiny` drawings, `logo-mono.svg`, `logo-mono-white.svg`; the app icon's images are in `resources/icon/AppIcon.appiconset`. The site's copies are in `public/`.
+- Logos: `resources/icon/logo.svg` and its `logo-large`, `logo-mid`, `logo-small` and `logo-tiny` drawings, `logo-mono.svg`, `logo-mono-white.svg`; the app icon's images are in `resources/icon/AppIcon.appiconset`. The site's copies are the favicons in `public/`, and `logo-large.svg` as `app/assets/images/logo.svg`, which is drawn inline.
 - Feature and behaviour record: `CHANGELOG.md`, and the capability specs in `openspec/specs/`.
 - Releases: GitHub releases of `clairbrowser/clair`.
 - Licence terms: `LICENSE` (GPLv3), `resources/icon/LICENSE` (artwork), `CREDITS.md`.
