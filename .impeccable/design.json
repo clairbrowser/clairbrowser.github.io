@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T21:17:59Z",
+  "generatedAt": "2026-12-05T22:12:10Z",
   "title": "Design System: Clair",
   "extensions": {
     "colorMeta": {
@@ -300,7 +300,12 @@
       {
         "name": "ease-out-expo",
         "value": "cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "The one easing curve: load animations, page transitions, icon motion, button hover and press, the FAQ marker and opening."
+        "purpose": "The site's main easing curve: load animations, page transitions, icon motion, and button hover and press."
+      },
+      {
+        "name": "ease-standard",
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "The FAQ answers opening and closing, after tryklack.com/faqs."
       },
       {
         "name": "rise",
@@ -339,18 +344,18 @@
       },
       {
         "name": "faq-marker",
-        "value": "transform 0.5s ease-out-expo, vertical stroke rotate(90deg) about the centre; color 0.3s",
-        "purpose": "The FAQ marker's plus becoming a minus, and darkening to the ink, as its item opens. Hover moves nothing."
+        "value": "transform 300ms; horizontal stroke rotate(180deg), vertical stroke scale(0) rotate(80deg), about the centre; color 300ms",
+        "purpose": "The FAQ marker's plus becoming a minus, and darkening to the ink, as its item opens; closing reverses it. Hover moves nothing."
       },
       {
         "name": "faq-open",
-        "value": "block-size 0.4s ease-out-expo, opacity 0.3s",
-        "purpose": "An FAQ answer opening, where the browser supports interpolate-size."
+        "value": "height 300ms ease-standard; opening, opacity 0 to 1 over 300ms after 150ms; closing, opacity to 0 over 200ms",
+        "purpose": "An FAQ answer opening and closing, animated by the item's script in every browser. A reopened item turns back from where it is."
       },
       {
         "name": "reduced-motion",
         "value": "animation-duration and transition-duration 0.01ms on everything",
-        "purpose": "The global rule under prefers-reduced-motion: reduce. The load animations are also behind the no-preference check."
+        "purpose": "The global rule under prefers-reduced-motion: reduce. The load animations are also behind the no-preference check, and the FAQ script skips its animation."
       }
     ],
     "breakpoints": [
@@ -425,9 +430,9 @@
     {
       "name": "FAQ Item",
       "kind": "custom",
-      "description": "A native details element, one open at a time: a question beside a two-stroke marker whose plus becomes a minus when the item opens, and an indented answer. Hover moves nothing.",
-      "html": "<details class=\"ds-faq\" name=\"ds-faq\"><summary><span class=\"ds-faq-toggle\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path class=\"ds-faq-stroke\" d=\"M12 5v14\"/></svg></span><span class=\"ds-faq-question\">How is Clair developed?</span></summary><div class=\"ds-faq-answer\">Every feature starts as a detailed <a class=\"ds-text-link\" href=\"#\">OpenSpec</a> requirement.</div></details>",
-      "css": ".ds-faq { border-bottom: 2px solid color-mix(in oklab, var(--ink) 8%, transparent); font-family: system-ui, -apple-system, sans-serif; color: var(--ink); } .ds-faq:last-child { border-bottom: 0; } .ds-faq summary { display: flex; align-items: flex-start; gap: 1rem; padding: 1.5rem 0 1.75rem; border-radius: 0.75rem; cursor: pointer; list-style: none; user-select: none; } .ds-faq summary::-webkit-details-marker { display: none; } .ds-faq summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; } .ds-faq-toggle { display: flex; flex-shrink: 0; align-items: center; height: 2rem; color: var(--ink-faint); transition: color 0.3s; } .ds-faq[open] .ds-faq-toggle { color: var(--ink); } .ds-faq-toggle svg { width: 1.5rem; height: 1.5rem; } .ds-faq-stroke { transform-origin: center; transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1); } .ds-faq[open] .ds-faq-stroke { transform: rotate(90deg); } .ds-faq-question { font-size: 1.5rem; font-weight: 700; line-height: 1.333; } .ds-faq-answer { max-width: 44.5rem; padding: 0 0 2rem 2.5rem; font-size: 1.25rem; line-height: 1.5; color: var(--ink-soft); } .ds-text-link { color: inherit; font-weight: 600; text-decoration: underline; text-decoration-thickness: 0.1em; text-underline-offset: 0.2em; text-decoration-color: color-mix(in oklab, var(--ink) 30%, transparent); border-radius: 0.25rem; transition: text-decoration-color 0.2s; } .ds-text-link:hover { text-decoration-color: var(--ink); } .ds-text-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-faq-toggle, .ds-faq-stroke { transition-duration: 0.01ms; } }"
+      "description": "A native details element, one open at a time: a question beside a two-stroke marker whose plus becomes a minus when the item opens, and an indented answer whose height eases open and shut while it fades. Hover moves nothing.",
+      "html": "<details class=\"ds-faq\" name=\"ds-faq\"><summary><span class=\"ds-faq-toggle\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" aria-hidden=\"true\"><path class=\"ds-faq-bar\" d=\"M5 12h14\"/><path class=\"ds-faq-stroke\" d=\"M12 5v14\"/></svg></span><span class=\"ds-faq-question\">How is Clair developed?</span></summary><div class=\"ds-faq-body\"><div class=\"ds-faq-answer\">Every feature starts as a detailed <a class=\"ds-text-link\" href=\"#\">OpenSpec</a> requirement.</div></div></details>",
+      "css": ".ds-faq { border-bottom: 2px solid color-mix(in oklab, var(--ink) 8%, transparent); font-family: system-ui, -apple-system, sans-serif; color: var(--ink); } .ds-faq:last-child { border-bottom: 0; } .ds-faq summary { display: flex; align-items: flex-start; gap: 1rem; padding: 1.5rem 0 1.75rem; border-radius: 0.75rem; cursor: pointer; list-style: none; user-select: none; } .ds-faq summary::-webkit-details-marker { display: none; } .ds-faq summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; } .ds-faq-toggle { display: flex; flex-shrink: 0; align-items: center; height: 2rem; color: var(--ink-faint); transition: color 0.3s; } .ds-faq[open] .ds-faq-toggle { color: var(--ink); } .ds-faq-toggle svg { width: 1.5rem; height: 1.5rem; } .ds-faq-bar, .ds-faq-stroke { transform-origin: center; transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1); } .ds-faq[open] .ds-faq-bar { transform: rotate(180deg); } .ds-faq[open] .ds-faq-stroke { transform: scale(0) rotate(80deg); } .ds-faq::details-content { block-size: 0; overflow: clip; transition: block-size 0.3s cubic-bezier(0.4, 0, 0.2, 1), content-visibility 0.3s allow-discrete; interpolate-size: allow-keywords; } .ds-faq[open]::details-content { block-size: auto; } .ds-faq-answer { opacity: 0; transition: opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1); } .ds-faq[open] .ds-faq-answer { opacity: 1; transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1) 0.15s; } .ds-faq-question { font-size: 1.5rem; font-weight: 700; line-height: 1.333; } .ds-faq-answer { max-width: 44.5rem; padding: 0 0 2rem 2.5rem; font-size: 1.25rem; line-height: 1.5; color: var(--ink-soft); } .ds-text-link { color: inherit; font-weight: 600; text-decoration: underline; text-decoration-thickness: 0.1em; text-underline-offset: 0.2em; text-decoration-color: color-mix(in oklab, var(--ink) 30%, transparent); border-radius: 0.25rem; transition: text-decoration-color 0.2s; } .ds-text-link:hover { text-decoration-color: var(--ink); } .ds-text-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-faq-toggle, .ds-faq-bar, .ds-faq-stroke, .ds-faq-answer, .ds-faq::details-content { transition-duration: 0.01ms; transition-delay: 0s; } }"
     },
     {
       "name": "Ghost Wordmark",
