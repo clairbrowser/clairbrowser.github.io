@@ -29,6 +29,8 @@ const expanded = ref(false);
 const enhanced = ref(false);
 
 let animations: Animation[] = [];
+// True while the answer is animating shut. `open` stays true until it ends.
+let closing = false;
 
 // Stops a running animation, leaving the answer where it was.
 function stop() {
@@ -36,6 +38,7 @@ function stop() {
   const opacity = getComputedStyle(answer.value!).opacity;
   for (const animation of animations) animation.cancel();
   animations = [];
+  closing = false;
   return { height, opacity };
 }
 
@@ -80,6 +83,7 @@ function close() {
   }
 
   const from = stop();
+  closing = true;
   const height = body.value!.animate(
     [
       { height: `${from.height}px`, overflow: "hidden" },
@@ -113,10 +117,12 @@ function onClick(event: MouseEvent) {
 
 // The browser can open it too, as find-in-page does, and then the open one
 // closes as it would on a click. open() and close() set `expanded` before
-// they change `open`, so a toggle they cause never gets this far.
+// they change `open`, so a toggle they cause never gets this far. The browser
+// fires toggles later, so one from opening can arrive after the item has
+// started to close; while it is closing, toggles are ignored.
 function onToggle() {
   const isOpen = details.value!.open;
-  if (isOpen === expanded.value) return;
+  if (closing || isOpen === expanded.value) return;
   expanded.value = isOpen;
   if (isOpen) for (const other of items) if (other !== close) other();
 }
