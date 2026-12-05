@@ -1,0 +1,239 @@
+@import "tailwindcss";
+
+/* The palette comes from Clair's icon: the cabbit's lilac fur is the ground,
+   the plum of its eyes is the ink, and the tile's orange is the highlighter. */
+:root {
+  color-scheme: light dark;
+
+  --ground: oklch(0.962 0.022 315);
+  --raised: oklch(0.992 0.006 315);
+  --ink: oklch(0.27 0.065 322);
+  --ink-soft: oklch(0.43 0.055 322);
+  --ink-faint: oklch(0.5 0.05 322);
+  --mark: oklch(0.86 0.125 78);
+  --focus: oklch(0.64 0.24 352);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: oklch(0.175 0.028 318);
+    --raised: oklch(0.235 0.032 318);
+    --ink: oklch(0.948 0.02 315);
+    --ink-soft: oklch(0.82 0.032 315);
+    --ink-faint: oklch(0.72 0.04 315);
+    --mark: oklch(0.52 0.135 52);
+    --focus: oklch(0.78 0.16 352);
+  }
+}
+
+@theme inline {
+  /* The system font: San Francisco on a Mac. */
+  --font-sans: system-ui, -apple-system, sans-serif;
+
+  --color-ground: var(--ground);
+  --color-raised: var(--raised);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-mark: var(--mark);
+  --color-focus: var(--focus);
+
+  --radius-5xl: 2.5rem;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --animate-rise: rise 0.8s var(--ease-out-expo) both;
+  --animate-swipe: swipe 0.7s var(--ease-out-expo) 0.55s both;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(0.75rem);
+      filter: blur(6px);
+    }
+  }
+
+  --animate-strike: strike 0.6s var(--ease-out-expo) both;
+  --animate-turn: turn 0.9s var(--ease-out-expo) both;
+
+  @keyframes strike {
+    from {
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  @keyframes turn {
+    50% {
+      scale: 0.08 1;
+    }
+  }
+
+  @keyframes swipe {
+    from {
+      clip-path: inset(0 100% 0 0 round 0.06em);
+    }
+    to {
+      clip-path: inset(0 0 0 0 round 0.06em);
+    }
+  }
+}
+
+@layer base {
+  html {
+    background-color: var(--ground);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    scrollbar-color: color-mix(in oklab, var(--ink) 28%, transparent) transparent;
+    -webkit-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--mark);
+    color: var(--ink);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p,
+  li {
+    text-wrap: pretty;
+  }
+}
+
+/* The highlighter behind one word of a headline. The word itself is never
+   hidden: only the bar behind it swipes in. */
+@utility highlight {
+  position: relative;
+  isolation: isolate;
+  background: none;
+  color: inherit;
+
+  &::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 46% -0.07em 3% -0.07em;
+    border-radius: 0.06em;
+    background-color: var(--mark);
+
+    @media (prefers-reduced-motion: no-preference) {
+      animation: var(--animate-swipe);
+    }
+  }
+}
+
+/* A text link inside running copy. */
+@utility text-link {
+  font-weight: 600;
+  text-decoration-line: underline;
+  text-decoration-thickness: 0.1em;
+  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in oklab, var(--ink) 30%, transparent);
+  border-radius: 0.25rem;
+  transition: text-decoration-color 0.2s;
+
+  &:hover {
+    text-decoration-color: var(--ink);
+  }
+}
+
+/* The stage's wallpaper is the colour field of Clair's icon tile, stretched to
+   the stage: a diagonal base under seven soft blobs. The positions and colours
+   are BASE and BLOBS in clair's resources/icon/make_icon.py. */
+@utility wallpaper {
+  background-color: #7b52f2;
+  background-image:
+    radial-gradient(ellipse 48.5% 48.5% at 92.2% 97%, #1fb2f0, #1fb2f000),
+    radial-gradient(ellipse 53.4% 53.4% at 8.5% 98.3%, #4338c4, #4338c400),
+    radial-gradient(ellipse 63% 63% at 85% 13.3%, #ffae12, #ff8a1cd9 45%, #ff7a2a00),
+    radial-gradient(ellipse 52% 52% at 98.3% 61.9%, #a44bff, #a44bff00),
+    radial-gradient(ellipse 52% 52% at 13.3% 10.9%, #ff2c9c, #ff2c9c00),
+    radial-gradient(ellipse 43.7% 43.7% at 1.2% 51%, #ff3048, #ff304800),
+    radial-gradient(ellipse 40% 40% at 50% 53.4%, #e23ad2bf, #e23ad200), linear-gradient(135deg, #ff4a8d, #7b52f2);
+}
+
+/* The page's closing wordmark: the name, enormous, fading into the ground. */
+@utility ghost {
+  color: color-mix(in oklab, var(--ink) 9%, transparent);
+  mask-image: linear-gradient(to bottom, #000 10%, #0000 100%);
+}
+
+/* An answer in the FAQs opens and closes smoothly where the browser can
+   animate to an element's own height, and simply opens elsewhere. */
+@supports (interpolate-size: allow-keywords) {
+  @media (prefers-reduced-motion: no-preference) {
+    details.faq {
+      interpolate-size: allow-keywords;
+
+      &::details-content {
+        block-size: 0;
+        overflow-y: clip;
+        opacity: 0;
+        transition:
+          block-size 0.4s var(--ease-out-expo),
+          opacity 0.3s,
+          content-visibility 0.4s allow-discrete;
+      }
+
+      &[open]::details-content {
+        block-size: auto;
+        opacity: 1;
+      }
+    }
+  }
+}
+
+/* One page leaves upward and the next rises in. */
+.page-enter-active,
+.page-leave-active {
+  transition:
+    opacity 0.3s var(--ease-out-expo),
+    transform 0.3s var(--ease-out-expo),
+    filter 0.3s var(--ease-out-expo);
+}
+
+.page-enter-from {
+  opacity: 0;
+  transform: translateY(0.75rem);
+  filter: blur(6px);
+}
+
+.page-leave-to {
+  opacity: 0;
+  transform: translateY(-0.5rem);
+  filter: blur(6px);
+}
+
+/* Parts of an icon turn and scale about their own centre. */
+@utility icon-part {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    transform 0.5s var(--ease-out-expo),
+    translate 0.5s var(--ease-out-expo),
+    scale 0.5s var(--ease-out-expo),
+    rotate 0.5s var(--ease-out-expo);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

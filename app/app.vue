@@ -2,11 +2,12 @@
 const { t } = useI18n();
 const localeHead = useLocaleHead();
 
+// A page sets its own title and description; these are the defaults.
 useHead(() => ({
   htmlAttrs: localeHead.value.htmlAttrs,
   link: localeHead.value.link,
   meta: localeHead.value.meta,
-  title: t("site.name"),
+  title: t("site.title"),
 }));
 
 useSeoMeta({
@@ -15,8 +16,8 @@ useSeoMeta({
 </script>
 
 <template>
-  <div>
+  <NuxtLayout>
     <NuxtRouteAnnouncer />
     <NuxtPage />
-  </div>
+  </NuxtLayout>
 </template>
