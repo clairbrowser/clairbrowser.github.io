@@ -1,9 +1,119 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Native web browser for macOS."
+    "description": "Clair is a free and open source web browser for Mac, with Spaces, Peek and split tabs, and with no AI and no tracking.",
+    "title": "Clair Browser"
+  },
+  "nav": {
+    "label": "Site",
+    "home": "Clair home",
+    "faqs": "FAQs",
+    "source": "Source",
+    "download": "Download for Mac",
+    "back": "Back to Clair's home page"
   },
   "home": {
-    "source": "Source on GitHub"
+    "headline": "Welcome to your{break}new {mark}.",
+    "headlineMark": "home",
+    "lede": "Clair is a free and open source web browser for Mac.",
+    "source": "View source",
+    "license": "GPLv3",
+    "requirements": "macOS 15.6 or later (Apple Silicon)",
+    "stageAlt": "Clair's window, with tabs in a sidebar beside the page.",
+    "featuresHeading": "Features",
+    "features": {
+      "native": {
+        "title": "Native",
+        "body": "Built for macOS using Swift and AppKit."
+      },
+      "fast": {
+        "title": "Fast",
+        "body": "Launches quickly and stays out of your way."
+      },
+      "private": {
+        "title": "Private",
+        "body": "No AI and no tracking."
+      },
+      "languages": {
+        "title": "Multilingual",
+        "body": "Available in 12 languages, with more coming."
+      },
+      "verticalTabs": {
+        "title": "Vertical tabs",
+        "body": "Tabs sit in a sidebar that hides when you want the whole page."
+      },
+      "spaces": {
+        "title": "Spaces",
+        "body": "Keep work, personal, and projects apart, each with its own tabs and logins."
+      },
+      "peek": {
+        "title": "Peek",
+        "body": "Shift-click a link to preview it over the page you're on."
+      },
+      "splitTabs": {
+        "title": "Split tabs",
+        "body": "Put two tabs side by side in one window."
+      }
+    }
+  },
+  "faqs": {
+    "title": "FAQs",
+    "description": "Answers about Clair: what is planned, how to report a bug or a vulnerability, what Clair collects and how it is developed.",
+    "updated": "Updated December 2026",
+    "planned": {
+      "question": "What other features are planned?",
+      "items": {
+        "sync": "Tab sync over iCloud",
+        "theme": "A custom theme color for each Space",
+        "groups": "Automatic tab groups",
+        "sendTo": "A Send to Clair app for your phone",
+        "widevine": "Widevine DRM support",
+        "languages": "More languages"
+      }
+    },
+    "bug": {
+      "question": "What should I do if I encounter a bug?",
+      "answer": "Please report any issue you run into with Clair by {email}.",
+      "email": "emailing us"
+    },
+    "security": {
+      "question": "How can I report a security vulnerability?",
+      "answer": "If you are a security researcher and have found a vulnerability in Clair, please {advisory} instead of opening a public issue, and we will work with you to resolve it. The {policy} has the details.",
+      "advisory": "open a private advisory on GitHub",
+      "policy": "security policy"
+    },
+    "developed": {
+      "question": "How is Clair developed?",
+      "answer": "Every feature starts as a detailed {openspec} requirement. Clair is built from those requirements and tested against them, with unit tests and with tests that drive the running browser. Major architectural decisions are recorded in {adrs}.",
+      "openspec": "OpenSpec",
+      "adrs": "ADRs"
+    },
+    "mascot": {
+      "question": "What animal is Clair's mascot?",
+      "answer": "Clair is a {cabbit}, a mythical creature that is half cat and half rabbit.",
+      "cabbit": "cabbit"
+    },
+    "data": {
+      "question": "Does Clair collect any data?",
+      "answer": "No. Clair does not collect or transfer your personal information off your Mac. See the {policy}.",
+      "policy": "privacy policy"
+    },
+    "more": {
+      "question": "Have more questions?",
+      "answer": "If you have any other questions, do not hesitate to {contact}.",
+      "contact": "contact us"
+    }
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "description": "Clair collects no data and no personal information.",
+    "updated": "Updated December 2026",
+    "lead": "Clair collects no data and no personal information.",
+    "detail": "Clair has no telemetry, no analytics, no accounts and no AI features. Nothing about you or your browsing is sent to us.",
+    "questions": {
+      "heading": "Have questions?",
+      "body": "If you have any questions or suggestions regarding this privacy policy, do not hesitate to {contact}.",
+      "contact": "contact us"
+    }
   }
 }

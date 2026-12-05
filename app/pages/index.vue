@@ -1,10 +1,80 @@
-<!-- Placeholder until the first page is designed. Every string comes from i18n/locales/. -->
+<script setup lang="ts">
+import type { FeatureName } from "~/components/FeatureIcon.vue";
+
+// What Clair is, then how you browse with it: one row each on a wide screen.
+const features: FeatureName[] = [
+  "native",
+  "fast",
+  "private",
+  "languages",
+  "verticalTabs",
+  "spaces",
+  "peek",
+  "splitTabs",
+];
+</script>
+
 <template>
-  <main>
-    <h1>{{ $t("site.name") }}</h1>
-    <p>{{ $t("site.description") }}</p>
-    <p>
-      <a href="https://github.com/clairbrowser/clair">{{ $t("home.source") }}</a>
-    </p>
+  <main class="flex flex-1 flex-col items-center px-6 pt-8 pb-20 sm:px-8 sm:pt-12 sm:pb-28 xl:px-36">
+    <section class="w-full max-w-5xl text-center">
+      <h1
+        class="text-[clamp(2.25rem,11.2vw,6rem)] leading-[1.05] font-bold tracking-tight motion-safe:animate-rise sm:leading-none sm:tracking-[-0.035em]"
+      >
+        <i18n-t keypath="home.headline" scope="global">
+          <template #break><br /></template>
+          <template #mark>
+            <mark class="highlight">{{ $t("home.headlineMark") }}</mark>
+          </template>
+        </i18n-t>
+      </h1>
+      <p
+        class="mt-6 text-xl font-medium text-ink-soft motion-safe:animate-rise motion-safe:[animation-delay:120ms] sm:mt-8 sm:text-2xl"
+      >
+        {{ $t("home.lede") }}
+      </p>
+      <div class="mt-9 flex flex-col items-center motion-safe:animate-rise motion-safe:[animation-delay:240ms] sm:mt-9">
+        <div class="flex items-center gap-7">
+          <DownloadButton id="download" />
+          <a
+            :href="clair.repo"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex h-15 items-center gap-3 rounded-2xl bg-ink/6 pr-4 pl-5 text-lg font-bold transition duration-300 ease-out-expo hover:bg-ink/10 motion-safe:active:scale-[0.98] max-sm:hidden"
+          >
+            <UiIcon name="code" class="size-6" />
+            {{ $t("home.source") }}
+            <span class="ml-0.5 rounded-lg bg-ink px-2 py-1 text-sm tracking-wide text-ground">
+              {{ $t("home.license") }}
+            </span>
+          </a>
+        </div>
+        <SystemRequirements class="mt-5" />
+      </div>
+    </section>
+
+    <section
+      id="stage"
+      class="mt-12 w-full max-w-7xl motion-safe:animate-rise motion-safe:[animation-delay:360ms] sm:mt-12 lg:px-8"
+    >
+      <HeroStage />
+    </section>
+
+    <section aria-labelledby="features-heading" class="mt-20 w-full max-w-6xl sm:mt-24">
+      <h2 id="features-heading" class="sr-only">{{ $t("home.featuresHeading") }}</h2>
+      <ul class="grid gap-x-8 gap-y-12 sm:grid-cols-2 sm:gap-y-16 lg:grid-cols-4">
+        <li v-for="feature in features" :key="feature" class="group flex flex-col items-center text-center">
+          <FeatureIcon :name="feature" class="size-14 sm:size-16" />
+          <h3 class="mt-5 text-3xl font-bold tracking-tight">{{ $t(`home.features.${feature}.title`) }}</h3>
+          <p class="mt-2 max-w-64 text-lg leading-snug font-medium text-ink-soft">
+            {{ $t(`home.features.${feature}.body`) }}
+          </p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="mt-24 flex flex-col items-center sm:mt-28">
+      <DownloadButton />
+      <SystemRequirements class="mt-7" />
+    </section>
   </main>
 </template>

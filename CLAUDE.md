@@ -11,6 +11,10 @@ Read `PRODUCT.md` before writing copy or designing a page. It records who the si
 - Every string a visitor reads comes from `i18n/locales/<code>.json`, never from a template. English is the only language for now, served at `/`. To add a language, add its file and an entry under `i18n.locales` in `nuxt.config.ts`; it is then served under its own prefix, such as `/ko/`.
 - The site loads no analytics and no tracking, and sets no cookies. Don't add a dependency, module or embed that contacts a third party when a visitor loads a page. Fonts are the one agreed exception, and serving them from the site itself is preferred.
 - The custom domain is set in the repository's Pages settings, so there is no `CNAME` file.
+- Styling is Tailwind, through its Vite plugin. The palette, the type and the few custom utilities are in `app/assets/css/main.css`; a page or component uses Tailwind classes and has no `<style>` block.
+- Every link to Clair's repository is in `app/utils/clair.ts`. The site names no version: the download button asks GitHub for the latest release when it is clicked, and never before, so a new release needs no change here.
+- The window on the home page shows `app/assets/screenshots/window.png` (or `.jpg`, `.webp`, `.avif`) when that file exists, and a plain pane holding the app icon until then. It must be a real capture of Clair, never a drawing of its interface.
+- The icon and logos in `public/` are copies from `resources/icon/` in the clair repository. Copy them again when the icon changes.
 
 ## Commands
 

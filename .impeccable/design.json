@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T21:17:59Z",
+  "title": "Design System: Clair",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Plum Ink",
+        "canonical": "oklch(0.27 0.065 322)",
+        "tonalRamp": [
+          "oklch(0.175 0.028 318)",
+          "oklch(0.235 0.032 318)",
+          "oklch(0.27 0.065 322)",
+          "oklch(0.43 0.055 322)",
+          "oklch(0.5 0.05 322)",
+          "oklch(0.72 0.04 315)",
+          "oklch(0.82 0.032 315)",
+          "oklch(0.948 0.02 315)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "oklch(0.43 0.055 322)",
+        "tonalRamp": [
+          "oklch(0.175 0.028 318)",
+          "oklch(0.235 0.032 318)",
+          "oklch(0.27 0.065 322)",
+          "oklch(0.43 0.055 322)",
+          "oklch(0.5 0.05 322)",
+          "oklch(0.72 0.04 315)",
+          "oklch(0.82 0.032 315)",
+          "oklch(0.948 0.02 315)"
+        ]
+      },
+      "ink-faint": {
+        "role": "neutral",
+        "displayName": "Faint Ink",
+        "canonical": "oklch(0.5 0.05 322)",
+        "tonalRamp": [
+          "oklch(0.175 0.028 318)",
+          "oklch(0.235 0.032 318)",
+          "oklch(0.27 0.065 322)",
+          "oklch(0.43 0.055 322)",
+          "oklch(0.5 0.05 322)",
+          "oklch(0.72 0.04 315)",
+          "oklch(0.82 0.032 315)",
+          "oklch(0.948 0.02 315)"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Lilac Ground",
+        "canonical": "oklch(0.962 0.022 315)",
+        "tonalRamp": [
+          "oklch(0.175 0.028 318)",
+          "oklch(0.235 0.032 318)",
+          "oklch(0.27 0.065 322)",
+          "oklch(0.43 0.055 322)",
+          "oklch(0.5 0.05 322)",
+          "oklch(0.72 0.04 315)",
+          "oklch(0.82 0.032 315)",
+          "oklch(0.962 0.022 315)"
+        ]
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "Raised Lilac",
+        "canonical": "oklch(0.992 0.006 315)",
+        "tonalRamp": [
+          "oklch(0.175 0.028 318)",
+          "oklch(0.235 0.032 318)",
+          "oklch(0.27 0.065 322)",
+          "oklch(0.43 0.055 322)",
+          "oklch(0.5 0.05 322)",
+          "oklch(0.72 0.04 315)",
+          "oklch(0.962 0.022 315)",
+          "oklch(0.992 0.006 315)"
+        ]
+      },
+      "mark": {
+        "role": "secondary",
+        "displayName": "Apricot Highlighter",
+        "canonical": "oklch(0.86 0.125 78)",
+        "tonalRamp": [
+          "oklch(0.18 0.04 52)",
+          "oklch(0.3 0.08 52)",
+          "oklch(0.42 0.115 52)",
+          "oklch(0.52 0.135 52)",
+          "oklch(0.66 0.14 64)",
+          "oklch(0.78 0.135 74)",
+          "oklch(0.86 0.125 78)",
+          "oklch(0.95 0.05 82)"
+        ]
+      },
+      "focus": {
+        "role": "tertiary",
+        "displayName": "Focus Pink",
+        "canonical": "oklch(0.64 0.24 352)",
+        "tonalRamp": [
+          "oklch(0.18 0.07 352)",
+          "oklch(0.3 0.13 352)",
+          "oklch(0.42 0.19 352)",
+          "oklch(0.53 0.23 352)",
+          "oklch(0.64 0.24 352)",
+          "oklch(0.78 0.16 352)",
+          "oklch(0.88 0.08 352)",
+          "oklch(0.95 0.035 352)"
+        ]
+      },
+      "ink-dark": {
+        "role": "primary",
+        "displayName": "Plum Ink (dark appearance)",
+        "canonical": "oklch(0.948 0.02 315)",
+        "tonalRamp": [
+          "oklch(0.175 0.028 318)",
+          "oklch(0.235 0.032 318)",
+          "oklch(0.27 0.065 322)",
+          "oklch(0.43 0.055 322)",
+          "oklch(0.5 0.05 322)",
+          "oklch(0.72 0.04 315)",
+          "oklch(0.82 0.032 315)",
+          "oklch(0.948 0.02 315)"
+        ]
+      },
+      "ink-soft-dark": {
+        "role": "neutral",
+        "displayName": "Soft Ink (dark appearance)",
+        "canonical": "oklch(0.82 0.032 315)",
+        "tonalRamp": [
+          "oklch(0.175 0.028 318)",
+          "oklch(0.235 0.032 318)",
+          "oklch(0.27 0.065 322)",
+          "oklch(0.43 0.055 322)",
+          "oklch(0.5 0.05 322)",
+          "oklch(0.72 0.04 315)",
+          "oklch(0.82 0.032 315)",
+          "oklch(0.948 0.02 315)"
+        ]
+      },
+      "ink-faint-dark": {
+        "role": "neutral",
+        "displayName": "Faint Ink (dark appearance)",
+        "canonical": "oklch(0.72 0.04 315)",
+        "tonalRamp": [
+          "oklch(0.175 0.028 318)",
+          "oklch(0.235 0.032 318)",
+          "oklch(0.27 0.065 322)",
+          "oklch(0.43 0.055 322)",
+          "oklch(0.5 0.05 322)",
+          "oklch(0.72 0.04 315)",
+          "oklch(0.82 0.032 315)",
+          "oklch(0.948 0.02 315)"
+        ]
+      },
+      "ground-dark": {
+        "role": "neutral",
+        "displayName": "Lilac Ground (dark appearance)",
+        "canonical": "oklch(0.175 0.028 318)",
+        "tonalRamp": [
+          "oklch(0.175 0.028 318)",
+          "oklch(0.235 0.032 318)",
+          "oklch(0.27 0.065 322)",
+          "oklch(0.43 0.055 322)",
+          "oklch(0.5 0.05 322)",
+          "oklch(0.72 0.04 315)",
+          "oklch(0.82 0.032 315)",
+          "oklch(0.948 0.02 315)"
+        ]
+      },
+      "raised-dark": {
+        "role": "neutral",
+        "displayName": "Raised Lilac (dark appearance)",
+        "canonical": "oklch(0.235 0.032 318)",
+        "tonalRamp": [
+          "oklch(0.175 0.028 318)",
+          "oklch(0.235 0.032 318)",
+          "oklch(0.27 0.065 322)",
+          "oklch(0.43 0.055 322)",
+          "oklch(0.5 0.05 322)",
+          "oklch(0.72 0.04 315)",
+          "oklch(0.82 0.032 315)",
+          "oklch(0.948 0.02 315)"
+        ]
+      },
+      "mark-dark": {
+        "role": "secondary",
+        "displayName": "Apricot Highlighter (dark appearance)",
+        "canonical": "oklch(0.52 0.135 52)",
+        "tonalRamp": [
+          "oklch(0.18 0.04 52)",
+          "oklch(0.3 0.08 52)",
+          "oklch(0.42 0.115 52)",
+          "oklch(0.52 0.135 52)",
+          "oklch(0.66 0.14 64)",
+          "oklch(0.78 0.135 74)",
+          "oklch(0.86 0.125 78)",
+          "oklch(0.95 0.05 82)"
+        ]
+      },
+      "focus-dark": {
+        "role": "tertiary",
+        "displayName": "Focus Pink (dark appearance)",
+        "canonical": "oklch(0.78 0.16 352)",
+        "tonalRamp": [
+          "oklch(0.18 0.07 352)",
+          "oklch(0.3 0.13 352)",
+          "oklch(0.42 0.19 352)",
+          "oklch(0.53 0.23 352)",
+          "oklch(0.64 0.24 352)",
+          "oklch(0.78 0.16 352)",
+          "oklch(0.88 0.08 352)",
+          "oklch(0.95 0.035 352)"
+        ]
+      },
+      "wallpaper-rose": {
+        "role": "tertiary",
+        "displayName": "Wallpaper Rose",
+        "canonical": "#ff4a8d",
+        "tonalRamp": [
+          "oklch(0.18 0.06 3)",
+          "oklch(0.3 0.12 3)",
+          "oklch(0.42 0.17 3)",
+          "oklch(0.54 0.21 3)",
+          "oklch(0.67 0.22 3)",
+          "oklch(0.78 0.15 3)",
+          "oklch(0.88 0.08 3)",
+          "oklch(0.95 0.035 3)"
+        ]
+      },
+      "wallpaper-violet": {
+        "role": "tertiary",
+        "displayName": "Wallpaper Violet",
+        "canonical": "#7b52f2",
+        "tonalRamp": [
+          "oklch(0.18 0.08 288)",
+          "oklch(0.3 0.14 288)",
+          "oklch(0.42 0.2 288)",
+          "oklch(0.54 0.22 288)",
+          "oklch(0.66 0.18 288)",
+          "oklch(0.77 0.13 288)",
+          "oklch(0.88 0.07 288)",
+          "oklch(0.95 0.03 288)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The landing headline, and at 6rem the page titles of the FAQs and the privacy policy."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Feature titles and the privacy policy's lead sentence."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "FAQ questions, the section heading on the privacy policy, and the name in the header."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "The one line under the landing headline, in Soft Ink."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running copy on the reading pages, in Soft Ink, held to 42rem."
+      },
+      "body-compact": {
+        "displayName": "Body compact",
+        "purpose": "Feature descriptions on the landing page, held to 16rem."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons and header links."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "The requirements line and the licence badge."
+      }
+    },
+    "shadows": [
+      {
+        "name": "solid-button",
+        "value": "0 20px 25px -5px color-mix(in oklab, var(--ink) 25%, transparent), 0 8px 10px -6px color-mix(in oklab, var(--ink) 25%, transparent)",
+        "purpose": "Under the solid download button at rest. Black at 40% in dark appearance."
+      },
+      {
+        "name": "solid-button-hover",
+        "value": "0 25px 50px -12px color-mix(in oklab, var(--ink) 30%, transparent)",
+        "purpose": "Under the solid download button on hover. Black at 50% in dark appearance."
+      },
+      {
+        "name": "stage-window",
+        "value": "0 2rem 4rem -1rem rgb(38 10 58 / 0.55)",
+        "purpose": "Under the window on the stage's wallpaper."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one easing curve: load animations, page transitions, icon motion, button hover and press, the FAQ marker and opening."
+      },
+      {
+        "name": "rise",
+        "value": "0.8s ease-out-expo, from opacity 0, translateY(0.75rem), blur(6px); staggered 120ms",
+        "purpose": "The landing headline, lede, buttons and stage on load, once."
+      },
+      {
+        "name": "swipe",
+        "value": "0.7s ease-out-expo after 0.55s, clip-path inset from the right",
+        "purpose": "The highlighter bar arriving behind its word."
+      },
+      {
+        "name": "control-transition",
+        "value": "300ms",
+        "purpose": "Hover and press transitions on buttons and links, the header taking its backdrop, and the logo swapping to the back arrow."
+      },
+      {
+        "name": "page-transition",
+        "value": "opacity, transform and filter 0.3s ease-out-expo; leave to translateY(-0.5rem) blur(6px), enter from translateY(0.75rem) blur(6px); out-in",
+        "purpose": "One page leaving upward and the next rising in."
+      },
+      {
+        "name": "icon-part",
+        "value": "transform, translate, scale and rotate 0.5s ease-out-expo, about the part's own centre",
+        "purpose": "The moving parts of a feature icon while its item is hovered."
+      },
+      {
+        "name": "strike",
+        "value": "0.6s ease-out-expo, stroke-dashoffset 1 to 0",
+        "purpose": "The line through the privacy icon's eye drawing again on hover."
+      },
+      {
+        "name": "turn",
+        "value": "0.9s ease-out-expo, scale 0.08 1 at 50%",
+        "purpose": "The languages icon's globe turning once on hover."
+      },
+      {
+        "name": "faq-marker",
+        "value": "transform 0.5s ease-out-expo, vertical stroke rotate(90deg) about the centre; color 0.3s",
+        "purpose": "The FAQ marker's plus becoming a minus, and darkening to the ink, as its item opens. Hover moves nothing."
+      },
+      {
+        "name": "faq-open",
+        "value": "block-size 0.4s ease-out-expo, opacity 0.3s",
+        "purpose": "An FAQ answer opening, where the browser supports interpolate-size."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation-duration and transition-duration 0.01ms on everything",
+        "purpose": "The global rule under prefers-reduced-motion: reduce. The load animations are also behind the no-preference check."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Solid Button",
+      "kind": "button",
+      "refersTo": "button-solid",
+      "description": "The page's primary action, the download. One per view.",
+      "html": "<a class=\"ds-btn ds-btn-solid\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"ds-btn-arrow\" d=\"M12 4v10m0 0-4-4m4 4 4-4\"/><path d=\"M5 16v1.5A2.5 2.5 0 0 0 7.5 20h9a2.5 2.5 0 0 0 2.5-2.5V16\"/></svg>Download for Mac</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 0.75rem; height: 3.75rem; padding: 0 1.5rem 0 1.25rem; border-radius: 1rem; font-family: system-ui, -apple-system, sans-serif; font-size: 1.125rem; font-weight: 700; white-space: nowrap; text-decoration: none; transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn svg { width: 1.5rem; height: 1.5rem; } .ds-btn:active { transform: scale(0.98); } .ds-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; } .ds-btn-arrow { transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn:hover .ds-btn-arrow { transform: translateY(0.125rem); } .ds-btn-solid { background: var(--ink); color: var(--ground); box-shadow: 0 20px 25px -5px color-mix(in oklab, var(--ink) 25%, transparent), 0 8px 10px -6px color-mix(in oklab, var(--ink) 25%, transparent); } .ds-btn-solid:hover { transform: translateY(-0.125rem); box-shadow: 0 25px 50px -12px color-mix(in oklab, var(--ink) 30%, transparent); } .ds-btn-solid:active { transform: scale(0.98); } @media (prefers-color-scheme: dark) { .ds-btn-solid { box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.4), 0 8px 10px -6px rgb(0 0 0 / 0.4); } .ds-btn-solid:hover { box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.5); } }"
+    },
+    {
+      "name": "Tinted Button",
+      "kind": "button",
+      "refersTo": "button-tinted",
+      "description": "The quieter button: the header's download and View source, which carries the licence badge.",
+      "html": "<a class=\"ds-tint\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14\"/></svg>View source<span class=\"ds-tint-badge\">GPLv3</span></a>",
+      "css": ".ds-tint { display: inline-flex; align-items: center; gap: 0.75rem; height: 3.75rem; padding: 0 1rem 0 1.25rem; border-radius: 1rem; background: color-mix(in oklab, var(--ink) 6%, transparent); color: var(--ink); font-family: system-ui, -apple-system, sans-serif; font-size: 1.125rem; font-weight: 700; text-decoration: none; transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-tint svg { width: 1.5rem; height: 1.5rem; } .ds-tint:hover { background: color-mix(in oklab, var(--ink) 10%, transparent); } .ds-tint:active { transform: scale(0.98); } .ds-tint:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; } .ds-tint-badge { margin-left: 0.125rem; padding: 0.25rem 0.5rem; border-radius: 0.5rem; background: var(--ink); color: var(--ground); font-size: 0.875rem; letter-spacing: 0.025em; }"
+    },
+    {
+      "name": "Header",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "The name and header links that fill with a tint on hover. Sticky; once the page scrolls it takes a frosted ground backdrop and a hairline.",
+      "html": "<div class=\"ds-header ds-header-scrolled\"><span class=\"ds-header-name\">Clair</span><a class=\"ds-header-link\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6.5 4h11A3.5 3.5 0 0 1 21 7.5v6a3.5 3.5 0 0 1-3.5 3.5H12l-4.6 3.6V17h-.9A3.5 3.5 0 0 1 3 13.5v-6A3.5 3.5 0 0 1 6.5 4Z\" fill=\"currentColor\"/><path d=\"M8 9h8M8 12.5h5\" stroke=\"var(--ground)\" stroke-width=\"1.75\"/></svg>FAQs</a></div>",
+      "css": ".ds-header { display: flex; align-items: center; justify-content: space-between; padding: 1rem 2rem; font-family: system-ui, -apple-system, sans-serif; color: var(--ink); transition: all 0.3s; } .ds-header-scrolled { background: color-mix(in oklab, var(--ground) 80%, transparent); backdrop-filter: blur(24px); box-shadow: 0 1px 0 0 rgb(0 0 0 / 0.06); } @media (prefers-color-scheme: dark) { .ds-header-scrolled { box-shadow: 0 1px 0 0 rgb(255 255 255 / 0.08); } } .ds-header-name { font-size: 1.5rem; font-weight: 700; } .ds-header-link { display: inline-flex; align-items: center; gap: 0.625rem; height: 3.75rem; padding: 0 1.25rem; border-radius: 1rem; color: var(--ink); font-size: 1.125rem; font-weight: 700; text-decoration: none; transition: all 0.3s; } .ds-header-link svg { width: 1.5rem; height: 1.5rem; } .ds-header-link:hover { background: color-mix(in oklab, var(--ink) 6%, transparent); } .ds-header-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }"
+    },
+    {
+      "name": "Highlighter",
+      "kind": "custom",
+      "description": "A bar of the mark colour behind one word of the landing headline.",
+      "html": "<p class=\"ds-headline\">new <mark class=\"ds-highlight\">home</mark>.</p>",
+      "css": ".ds-headline { margin: 0; font-family: system-ui, -apple-system, sans-serif; font-size: 4rem; font-weight: 700; line-height: 1; letter-spacing: -0.035em; color: var(--ink); } .ds-highlight { position: relative; isolation: isolate; background: none; color: inherit; } .ds-highlight::before { content: \"\"; position: absolute; z-index: -1; inset: 46% -0.07em 3% -0.07em; border-radius: 0.06em; background-color: var(--mark); } @media (prefers-reduced-motion: no-preference) { .ds-highlight::before { animation: ds-swipe 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.55s both; } } @keyframes ds-swipe { from { clip-path: inset(0 100% 0 0 round 0.06em); } to { clip-path: inset(0 0 0 0 round 0.06em); } }"
+    },
+    {
+      "name": "Stage",
+      "kind": "custom",
+      "refersTo": "stage",
+      "description": "The icon's colour field as a wallpaper, holding the window: a real screenshot, or a frosted pane until one exists.",
+      "html": "<div class=\"ds-stage\"><div class=\"ds-stage-window\"><div class=\"ds-stage-pane\"></div></div></div>",
+      "css": ".ds-stage { position: relative; aspect-ratio: 2 / 1; width: 100%; overflow: hidden; border-radius: 2.5rem; background-color: #7b52f2; background-image: radial-gradient(ellipse 48.5% 48.5% at 92.2% 97%, #1fb2f0, #1fb2f000), radial-gradient(ellipse 53.4% 53.4% at 8.5% 98.3%, #4338c4, #4338c400), radial-gradient(ellipse 63% 63% at 85% 13.3%, #ffae12, #ff8a1cd9 45%, #ff7a2a00), radial-gradient(ellipse 52% 52% at 98.3% 61.9%, #a44bff, #a44bff00), radial-gradient(ellipse 52% 52% at 13.3% 10.9%, #ff2c9c, #ff2c9c00), radial-gradient(ellipse 43.7% 43.7% at 1.2% 51%, #ff3048, #ff304800), radial-gradient(ellipse 40% 40% at 50% 53.4%, #e23ad2bf, #e23ad200), linear-gradient(135deg, #ff4a8d, #7b52f2); } .ds-stage-window { position: absolute; top: 11%; left: 8%; width: 84%; overflow: hidden; border-radius: 1rem; box-shadow: 0 2rem 4rem -1rem rgb(38 10 58 / 0.55); } .ds-stage-pane { aspect-ratio: 16 / 10; background: color-mix(in oklab, var(--ground) 75%, transparent); backdrop-filter: blur(40px); }"
+    },
+    {
+      "name": "Requirements Line",
+      "kind": "custom",
+      "description": "The Mac icon and the requirements in Faint Ink, under each download button.",
+      "html": "<p class=\"ds-req\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3.5\" width=\"18\" height=\"17\" rx=\"4.5\"/><path d=\"M12.8 3.5c-1.3 2.8-1.9 5.6-1.9 8.3h2.1M8 8.5V10M16.5 8.5V10M7.5 14.5c1.4 1.3 2.9 1.9 4.5 1.9s3.1-.6 4.5-1.9\" stroke-width=\"1.75\"/></svg>Apple Silicon with macOS 15.6 or later</p>",
+      "css": ".ds-req { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0; font-family: system-ui, -apple-system, sans-serif; font-size: 0.875rem; font-weight: 700; line-height: 1.429; color: var(--ink-faint); } .ds-req svg { width: 1.25rem; height: 1.25rem; }"
+    },
+    {
+      "name": "Feature Item",
+      "kind": "custom",
+      "description": "A feature icon above its title and description. Hovering the item makes the icon act out the feature; here the current tab changes places with its neighbour.",
+      "html": "<div class=\"ds-feature\"><svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect class=\"ds-feature-part ds-feature-down\" x=\"6\" y=\"6\" width=\"36\" height=\"9\" rx=\"4.5\" fill=\"currentColor\"/><rect class=\"ds-feature-part ds-feature-up\" x=\"6\" y=\"19.5\" width=\"36\" height=\"9\" rx=\"4.5\"/><rect x=\"6\" y=\"33\" width=\"36\" height=\"9\" rx=\"4.5\"/></svg><h3 class=\"ds-feature-title\">Vertical tabs</h3><p class=\"ds-feature-body\">Tabs sit in a sidebar that hides when you want the whole page.</p></div>",
+      "css": ".ds-feature { display: flex; flex-direction: column; align-items: center; text-align: center; font-family: system-ui, -apple-system, sans-serif; color: var(--ink); } .ds-feature svg { width: 4rem; height: 4rem; overflow: visible; } .ds-feature-part { transform-box: fill-box; transform-origin: center; transition: translate 0.5s cubic-bezier(0.16, 1, 0.3, 1); } .ds-feature:hover .ds-feature-down { translate: 0 13.5px; } .ds-feature:hover .ds-feature-up { translate: 0 -13.5px; } .ds-feature-title { margin: 1.25rem 0 0; font-size: 1.875rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.025em; } .ds-feature-body { margin: 0.5rem 0 0; max-width: 16rem; font-size: 1.125rem; font-weight: 500; line-height: 1.375; color: var(--ink-soft); } @media (prefers-reduced-motion: reduce) { .ds-feature-part { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "FAQ Item",
+      "kind": "custom",
+      "description": "A native details element, one open at a time: a question beside a two-stroke marker whose plus becomes a minus when the item opens, and an indented answer. Hover moves nothing.",
+      "html": "<details class=\"ds-faq\" name=\"ds-faq\"><summary><span class=\"ds-faq-toggle\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path class=\"ds-faq-stroke\" d=\"M12 5v14\"/></svg></span><span class=\"ds-faq-question\">How is Clair developed?</span></summary><div class=\"ds-faq-answer\">Every feature starts as a detailed <a class=\"ds-text-link\" href=\"#\">OpenSpec</a> requirement.</div></details>",
+      "css": ".ds-faq { border-bottom: 2px solid color-mix(in oklab, var(--ink) 8%, transparent); font-family: system-ui, -apple-system, sans-serif; color: var(--ink); } .ds-faq:last-child { border-bottom: 0; } .ds-faq summary { display: flex; align-items: flex-start; gap: 1rem; padding: 1.5rem 0 1.75rem; border-radius: 0.75rem; cursor: pointer; list-style: none; user-select: none; } .ds-faq summary::-webkit-details-marker { display: none; } .ds-faq summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; } .ds-faq-toggle { display: flex; flex-shrink: 0; align-items: center; height: 2rem; color: var(--ink-faint); transition: color 0.3s; } .ds-faq[open] .ds-faq-toggle { color: var(--ink); } .ds-faq-toggle svg { width: 1.5rem; height: 1.5rem; } .ds-faq-stroke { transform-origin: center; transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1); } .ds-faq[open] .ds-faq-stroke { transform: rotate(90deg); } .ds-faq-question { font-size: 1.5rem; font-weight: 700; line-height: 1.333; } .ds-faq-answer { max-width: 44.5rem; padding: 0 0 2rem 2.5rem; font-size: 1.25rem; line-height: 1.5; color: var(--ink-soft); } .ds-text-link { color: inherit; font-weight: 600; text-decoration: underline; text-decoration-thickness: 0.1em; text-underline-offset: 0.2em; text-decoration-color: color-mix(in oklab, var(--ink) 30%, transparent); border-radius: 0.25rem; transition: text-decoration-color 0.2s; } .ds-text-link:hover { text-decoration-color: var(--ink); } .ds-text-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-faq-toggle, .ds-faq-stroke { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Ghost Wordmark",
+      "kind": "custom",
+      "description": "The name closing every page, in the ink at 9%, cut off and fading into the ground.",
+      "html": "<div class=\"ds-ghost\" aria-hidden=\"true\">Clair</div>",
+      "css": ".ds-ghost { height: 0.6em; overflow: hidden; font-family: system-ui, -apple-system, sans-serif; font-size: 9rem; font-weight: 700; line-height: 1; letter-spacing: -0.05em; text-align: center; color: color-mix(in oklab, var(--ink) 9%, transparent); mask-image: linear-gradient(to bottom, #000 10%, #0000 100%); user-select: none; pointer-events: none; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Icon Tile",
+    "overview": "Every colour on the site comes from Clair's app icon. The cabbit's lilac fur is the ground, the plum of its eyes is the ink, the tile's orange is a highlighter behind one headline word, and the tile's colour field is stretched across the stage as a wallpaper. Nothing else is coloured. The layout is a one-screen Mac-app page, as the owner asked: a centred headline, a stage, eight short features, a download.\n\nThe type is the system font in bold, tight display sizes. Controls are large rounded rectangles filled with plum or with a faint plum tint, and there are no outlines, cards or panels. The pages follow the Mac's light or dark appearance through one set of tokens.\n\nThe landing page is centred. The FAQs and the privacy policy are single left-aligned reading columns in the same ground, ink and type.",
+    "keyCharacteristics": [
+      "One ground, one ink at three strengths, one highlighter, one wallpaper.",
+      "System font only, weight 700 for everything that is not running copy.",
+      "Controls are 3.75rem tall with 1rem corners; the stage has 2.5rem corners.",
+      "Two shadows in the whole system: under the solid download button and under the stage's window.",
+      "Motion happens on load, on hover and between pages. Scrolling moves nothing; it only gives the header its backdrop.",
+      "Light and dark are the same design with the tokens swapped."
+    ],
+    "rules": [
+      {
+        "name": "The Icon Rule",
+        "body": "A colour belongs on the site only if it is in the app icon. New surfaces use the existing tokens, and take no hue from anywhere else.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Word Rule",
+        "body": "The highlighter marks one word in the landing headline. It is not a button colour, a background or a second accent.",
+        "section": "colors"
+      },
+      {
+        "name": "The Wallpaper Rule",
+        "body": "The icon's colour field appears in one place, the stage. It is the only colour gradient on the site.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Weights Rule",
+        "body": "Headings, labels and captions are 700. Running copy is 400 on the reading pages and 500 on the landing page. No other weights are used.",
+        "section": "typography"
+      },
+      {
+        "name": "The Wrap Rule",
+        "body": "Headings wrap balanced and paragraphs wrap pretty. This is set once in the base layer.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two Shadows Rule",
+        "body": "Only the solid download button and the stage's window cast a shadow. Tinted buttons, badges, the header and reading-page content stay flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do take every colour from the tokens in `app/assets/css/main.css`, so that light and dark stay in step.",
+      "Do use weight 700 for headings, labels and captions, and Soft Ink for running copy.",
+      "Do keep one solid button per view, and make every other control tinted or unfilled.",
+      "Do tell surfaces apart with the ink tints (6% at rest, 10% on hover), and draw rules in the ink at 8%.",
+      "Do draw new icons in the existing sets: round caps and joins, 3.5px on a 48px grid or 2.25px on a 24px grid.",
+      "Do keep every animation under the reduced-motion check or the global reduced-motion rule, as the shipped ones are.",
+      "Do make hover motion act out what the thing does, on the ease-out-expo curve, within 300ms to 900ms.",
+      "Do keep reading copy within 42rem."
+    ],
+    "donts": [
+      "Don't add a hue that is not in the app icon.",
+      "Don't use the highlighter on more than one word of a page, or as a fill for a control.",
+      "Don't use the wallpaper, or any other colour gradient, outside the stage.",
+      "Don't add shadows beyond the solid button and the stage's window.",
+      "Don't outline controls or put content in bordered cards. The 2px rules between FAQ items and the hairline under the scrolled header are the only lines.",
+      "Don't show a drawn imitation of Clair's interface. The stage holds a real screenshot or the app icon.",
+      "Don't redraw or recolour the app icon or logo.",
+      "Don't load a web font. The system font is the owner's choice.",
+      "Don't animate content on scroll. The header taking its backdrop is the only thing scrolling changes."
+    ]
+  }
+}

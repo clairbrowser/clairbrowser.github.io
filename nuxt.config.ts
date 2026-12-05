@@ -1,8 +1,26 @@
+import tailwindcss from "@tailwindcss/vite";
+
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   modules: ["@nuxt/eslint", "@nuxtjs/i18n"],
 
   devtools: { enabled: true },
+
+  // The icon is Clair's own, copied from resources/icon/ in the clair repository.
+  app: {
+    // Moving between the home page, the FAQs and the privacy policy fades one
+    // page out and the next in. The styles are in main.css.
+    pageTransition: { name: "page", mode: "out-in" },
+    head: {
+      link: [
+        { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
+        { rel: "icon", type: "image/png", sizes: "64x64", href: "/favicon.png" },
+      ],
+    },
+  },
+
+  // Tailwind, with the site's palette and type in the stylesheet's @theme.
+  css: ["~/assets/css/main.css"],
 
   compatibilityDate: "2026-12-01",
 
@@ -10,6 +28,10 @@ export default defineNuxtConfig({
   // running `nuxt generate`, is what lets `nuxt preview` serve the output.
   nitro: {
     preset: "github_pages",
+  },
+
+  vite: {
+    plugins: [tailwindcss()],
   },
 
   // Nuxt's own usage telemetry, sent from the machine that builds the site

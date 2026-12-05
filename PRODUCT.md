@@ -12,7 +12,7 @@ Nuxt, chosen by the owner in preference to Astro. The site is statically generat
 
 ## Users
 
-Privacy-minded Mac users choosing a daily browser. They want Chromium's site and extension compatibility without Google's services built in, and they care exactly what a browser collects and what it contacts. Assume they will check a claim before trusting it.
+Mac users choosing a daily browser. They want a browser built for the Mac that is free and open source, has no AI and no tracking, and organises tabs in a sidebar with Spaces, Peek and split tabs.
 
 ## Product Purpose
 
@@ -21,45 +21,35 @@ This is the website for Clair, a web browser for macOS (source at `github.com/cl
 1. Explain what Clair is and why someone would use it.
 2. Let a visitor download the current release.
 
-Release notes and help documentation are not part of the site's job at present.
+The site also answers common questions on `/faqs` and carries the privacy policy on `/privacy`. Release notes and help documentation are not part of the site's job at present.
 
 ## Positioning
 
-Four claims the owner is willing to make publicly:
+The site's one-line description is "Clair is a free and open source web browser for Mac." Beside it, the home page makes eight claims:
 
-- **Arc's workflow, maintained.** Spaces, profiles, pinned tabs, favorites, Peek, the command bar and the sidebar behave as they do in Arc, in a browser under active development. The site may name Arc plainly as a factual comparison.
-- **A truly native interface.** The window, sidebar, settings and dialogs are AppKit/SwiftUI, not web UI in a Chromium shell.
-- **Open source.** The code is GPLv3 and developed in the open on GitHub.
-- **No AI, no tracking.** Clair itself collects nothing: no telemetry, no analytics, no accounts, no AI features.
+- **Native.** Built for macOS using Swift and AppKit.
+- **Fast.** Launches quickly and stays out of your way.
+- **Private.** No AI and no tracking.
+- **Multilingual.** Available in 12 languages, with more coming.
+- **Vertical tabs.** Tabs sit in a sidebar that hides when you want the whole page.
+- **Spaces.** Keep work, personal, and projects apart, each with its own tabs and logins.
+- **Peek.** Shift-click a link to preview it over the page you're on.
+- **Split tabs.** Put two tabs side by side in one window.
 
-The "no tracking" claim has a binding condition: wherever the site makes it, the site also lists Clair's remaining network contacts (see Capabilities and Constraints), so the claim cannot be read as "never talks to Google".
+The FAQs add that Clair does not collect or transfer personal information off the Mac, and the privacy policy says Clair collects no data and no personal information.
 
 ## Operating Context
 
 - Visitors arrive to evaluate and download a Mac app. The download is a signed, notarized disk image published as a GitHub release of `clairbrowser/clair`.
 - After install, Clair updates itself in the background, so the site is not where existing users get updates.
-- Clair is pre-1.0. The current release is 0.2.0 (2026-11-23); 1.0.0 is reserved for the MVP.
 
 ## Capabilities and Constraints
 
 **Requirements to state at the download:** Apple Silicon only, macOS 15.6 or later.
 
-**Shipped in 0.2.0** (source: `CHANGELOG.md` in the clair repo): a native window with a sidebar for tabs and controls; a command bar; Spaces, each with its own profile (separate cookies, logins, history and extensions); pinned tabs; favorites; Peek; tab renaming; link rules that open links from other apps in a chosen Space; bookmarks; Chrome Web Store extensions; a native Settings window; automatic updates.
-
-**Not available in Clair's window as of 0.2.0:** password saving, autofill, tab groups, split view, reading mode, tab search, Lens, translate, Cast. The site must not imply these.
-
-**Network contacts to disclose beside the privacy claim** (source: clair `CHANGELOG.md` and `docs/updates.md` at 0.2.0; reverify against the current release before publishing):
-
-- Chrome Web Store extensions install and update from Google; update checks send extension IDs and versions to `update.googleapis.com`.
-- Certificate revocation lists, Certificate Transparency logs, key pins and trusted roots are fetched from `update.googleapis.com`.
-- New profiles search with Google by default and show its suggestions as you type; both can be changed in settings.
-- Clair checks for its own updates against an appcast hosted on GitHub.
-
 **Languages:** English only for now. The owner wants the site able to support more languages later, so build it so that adding one does not mean restructuring; which languages come next is undecided.
 
 **No analytics or tracking on the site:** the site itself loads no analytics and no tracking of any kind.
-
-**Domain:** the site is served at `clairbrowser.com`. The custom domain is not yet configured in this repository.
 
 **Third-party resources:** resources that are not analytics or tracking, such as fonts from a CDN, are allowed.
 
@@ -69,8 +59,10 @@ The "no tracking" claim has a binding condition: wherever the site makes it, the
 
 ## Brand Commitments
 
-- The product's name is Clair. GitHub describes it as "Native web browser for macOS".
-- The mark and wordmark already exist and are the owner's: a disc holding a letter C open to the right, with a small sun in the C's counter; the wordmark sets "Clair" beside the mark. They are generated from one geometry, so use the shipped files rather than redrawing them.
+- The product's name is Clair, and the site's title is "Clair Browser".
+- The description is "Clair is a free and open source web browser for Mac."
+- The mark already exists and is the owner's: Clair the cabbit, a cat with a rabbit's ears, on a colourful tile. It is generated from one geometry, so use the shipped files rather than redrawing them.
+- Clair has no wordmark to follow (owner, 2026-12-05). The site sets the name in the system font.
 - The Clair Browser name, app icon and logo artwork are All Rights Reserved and are not covered by the GPLv3 that licenses the code.
 - No voice or tone has been confirmed.
 
@@ -78,17 +70,15 @@ The "no tracking" claim has a binding condition: wherever the site makes it, the
 
 All paths are in the sibling clair repository (`../clair`).
 
-- Logos and wordmarks: `resources/icon/logo.svg`, `logo-mono.svg`, `logo-mono-white.svg`, `wordmark.svg`, `wordmark-white.svg`; the app icon source is `resources/icon/AppIcon.icon`.
+- Logos: `resources/icon/logo.svg` and its `logo-large`, `logo-mid`, `logo-small` and `logo-tiny` drawings, `logo-mono.svg`, `logo-mono-white.svg`; the app icon's images are in `resources/icon/AppIcon.appiconset`. The site's copies are in `public/`.
 - Feature and behaviour record: `CHANGELOG.md`, and the capability specs in `openspec/specs/`.
-- Releases: GitHub releases of `clairbrowser/clair` (`v0.2.0` is the latest).
+- Releases: GitHub releases of `clairbrowser/clair`.
 - Licence terms: `LICENSE` (GPLv3), `resources/icon/LICENSE` (artwork), `CREDITS.md`.
 
 Absent, and not to be fabricated: screenshots or recordings of Clair (none are in this repository; they must be captured from the real app), testimonials, user or download counts, benchmarks, press coverage, and any comparison data against other browsers.
 
 ## Product Principles
 
-1. **Every claim is checkable.** The visitor is skeptical by disposition. A privacy claim appears with its disclosure, and a feature claim matches something in the changelog.
-2. **Say only what has shipped.** Clair is pre-1.0. The site describes the current release, not the roadmap, and states the system requirements before the download.
-3. **The Arc comparison is a fact, not a pitch.** Name Arc plainly where it tells the visitor what to expect, and let Clair's own behaviour carry the rest.
-4. **Two jobs, done well.** Explaining Clair and downloading it come first; anything else waits until the owner asks for it.
-5. **The site holds itself to the product's promise.** A browser that promises no tracking has a site with no analytics and no tracking.
+1. **Every claim is checkable.** The visitor is skeptical by disposition. A feature claim matches the owner's content or the changelog, and the system requirements are stated before the download.
+2. **Two jobs, done well.** Explaining Clair and downloading it come first; anything else waits until the owner asks for it.
+3. **The site holds itself to the product's promise.** A browser that promises no tracking has a site with no analytics and no tracking.
