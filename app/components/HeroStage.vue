@@ -28,7 +28,7 @@ const screenshot = Object.values(captures)[0];
         aria-hidden="true"
         class="flex aspect-16/10 items-center justify-center bg-ground/75 backdrop-blur-2xl"
       >
-        <img src="/images/logo-large.svg" alt="" width="128" height="128" class="w-[13%]" />
+        <ClairLogo class="aspect-square w-[13%]" />
       </div>
     </div>
   </div>

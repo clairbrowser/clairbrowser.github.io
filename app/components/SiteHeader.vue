@@ -34,11 +34,7 @@ onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
         class="group -m-1.5 flex items-center gap-3 rounded-2xl p-1.5"
       >
         <span class="relative size-10 overflow-hidden rounded-[0.5625rem]">
-          <img
-            src="/images/logo.svg"
-            alt=""
-            width="40"
-            height="40"
+          <ClairLogo
             class="size-10 transition duration-300 ease-out-expo"
             :class="
               isHome
