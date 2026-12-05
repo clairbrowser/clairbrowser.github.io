@@ -111,9 +111,14 @@ function onClick(event: MouseEvent) {
   }
 }
 
-// The browser can open or close it too, as find-in-page does.
+// The browser can open it too, as find-in-page does, and then the open one
+// closes as it would on a click. open() and close() set `expanded` before
+// they change `open`, so a toggle they cause never gets this far.
 function onToggle() {
-  if (animations.length === 0) expanded.value = details.value!.open;
+  const isOpen = details.value!.open;
+  if (isOpen === expanded.value) return;
+  expanded.value = isOpen;
+  if (isOpen) for (const other of items) if (other !== close) other();
 }
 
 onMounted(() => {
