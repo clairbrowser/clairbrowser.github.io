@@ -131,7 +131,7 @@ Rules:
 - The Icon Rule. A colour belongs on the site only if it is in the app icon.
 - The One Word Rule. The highlighter marks one word in the landing headline.
 - The Wallpaper Rule. The icon's colour field appears in one place, the stage.
-- The Two Weights Rule. Headings, labels and captions are 700.
+- The Two Weights Rule. Headings, labels, and captions are 700.
 - The Wrap Rule. Headings wrap balanced and paragraphs wrap pretty.
 - The Two Shadows Rule. Only the solid download button and the stage's window cast a shadow.
   Elevation:
@@ -149,7 +149,7 @@ Rules:
 - Don't animate content on scroll.
   Do:
 - Do take every colour from the tokens in `app/assets/css/main.css`, so that light and dark stay in step.
-- Do use weight 700 for headings, labels and captions, and Soft Ink for running copy.
+- Do use weight 700 for headings, labels, and captions, and Soft Ink for running copy.
 - Do keep one solid button per view, and make every other control tinted or unfilled.
 - Do tell surfaces apart with the ink tints (6% at rest, 10% on hover), and draw rules in the ink at 8%.
 - Do draw new icons in the existing sets: round caps and joins, 3.5px on a 48px grid or 2.25px on a 24px grid.

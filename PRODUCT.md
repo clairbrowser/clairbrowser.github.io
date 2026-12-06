@@ -12,7 +12,7 @@ Nuxt, chosen by the owner in preference to Astro. The site is statically generat
 
 ## Users
 
-Mac users choosing a daily browser. They want a browser built for the Mac that is free and open source, has no AI and no tracking, and organises tabs in a sidebar with Spaces, Peek and split view.
+Mac users choosing a daily browser. They want a browser built for the Mac that is free and open source, has no AI and no tracking, and organises tabs in a sidebar with Spaces, Peek, and split view.
 
 ## Product Purpose
 
@@ -59,14 +59,14 @@ The FAQs add that Clair does not collect or transfer personal information off th
 - The description is "Clair is a free and open source web browser for Mac."
 - The mark already exists and is the owner's: Clair the cabbit, a cat with a rabbit's ears, on a colourful tile. It is generated from one geometry, so use the shipped files rather than redrawing them.
 - Clair has no wordmark to follow (owner, 2026-12-05). The site sets the name in the system font.
-- The Clair Browser name, app icon and logo artwork are All Rights Reserved and are not covered by the GPLv3 that licenses the code.
+- The Clair Browser name, app icon, and logo artwork are All Rights Reserved and are not covered by the GPLv3 that licenses the code.
 - No voice or tone has been confirmed.
 
 ## Evidence on Hand
 
 All paths are in the sibling clair repository (`../clair`).
 
-- Logos: `resources/icon/logo.svg` and its `logo-large`, `logo-mid`, `logo-small` and `logo-tiny` drawings, `logo-mono.svg`, `logo-mono-white.svg`; the app icon's images are in `resources/icon/AppIcon.appiconset`. The site's copies are the favicons in `public/`, and `logo-large.svg` as `app/assets/images/logo.svg`, which is drawn inline.
+- Logos: `resources/icon/logo.svg` and its `logo-large`, `logo-mid`, `logo-small`, and `logo-tiny` drawings, `logo-mono.svg`, `logo-mono-white.svg`; the app icon's images are in `resources/icon/AppIcon.appiconset`. The site's copies are the favicons in `public/`, and `logo-large.svg` as `app/assets/images/logo.svg`, which is drawn inline.
 - Feature and behaviour record: `CHANGELOG.md`, and the capability specs in `openspec/specs/`.
 - Releases: GitHub releases of `clairbrowser/clair`.
 - Licence terms: `LICENSE` (GPLv3), `resources/icon/LICENSE` (artwork), `CREDITS.md`.

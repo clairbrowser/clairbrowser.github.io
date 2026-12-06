@@ -2,7 +2,7 @@
 
      The window shows a real screenshot of Clair when one exists. Save a capture
      of the window alone (no desktop, no shadow), at about 2880 × 1800, as
-     app/assets/screenshots/window.png (or .jpg, .webp or .avif) and it replaces
+     app/assets/screenshots/window.png (or .jpg, .webp, or .avif) and it replaces
      the empty pane on the next build. Until then the pane holds only the icon:
      the site never shows a drawn imitation of Clair's interface. -->
 <script setup lang="ts">
