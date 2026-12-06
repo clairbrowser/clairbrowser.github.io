@@ -102,10 +102,18 @@
     outline-offset: 3px;
   }
 
+  /* Korean breaks lines between words, never inside one. */
+  :lang(ko) {
+    word-break: keep-all;
+  }
+
+  /* A word too long for the line, such as German "Datenschutzrichtlinie" at
+     display size, breaks rather than pushing the page sideways. */
   h1,
   h2,
   h3 {
     text-wrap: balance;
+    overflow-wrap: break-word;
   }
 
   p,

@@ -1,0 +1,122 @@
+{
+  "site": {
+    "name": "Clair",
+    "description": "Clair は Mac 用の無料でオープンソースの Web ブラウザです。Spaces、Peek、分割タブを備え、AI もトラッキングもありません。",
+    "title": "Clair Browser"
+  },
+  "nav": {
+    "label": "サイト",
+    "home": "Clair ホーム",
+    "faqs": "よくある質問",
+    "download": "Mac 版をダウンロード",
+    "back": "Clair のホームページに戻る",
+    "switchTo": "日本語に切り替える"
+  },
+  "footer": {
+    "languages": "言語"
+  },
+  "home": {
+    "headline": "ようこそ、{break}新しい{mark}へ。",
+    "headlineMark": "居場所",
+    "lede": "Clair は Mac 用の無料でオープンソースの Web ブラウザです。",
+    "source": "ソースを見る",
+    "license": "GPLv3",
+    "requirements": "macOS 15.6 以降（Apple シリコン）",
+    "stageAlt": "Clair のウインドウ。ページの横のサイドバーにタブが並んでいます。",
+    "featuresHeading": "機能",
+    "features": {
+      "native": {
+        "title": "ネイティブ",
+        "body": "Swift と AppKit で macOS のために作られています。"
+      },
+      "fast": {
+        "title": "高速",
+        "body": "すばやく起動し、作業の邪魔をしません。"
+      },
+      "private": {
+        "title": "プライベート",
+        "body": "AI もトラッキングもありません。"
+      },
+      "languages": {
+        "title": "多言語対応",
+        "body": "12 の言語に対応。今後さらに追加予定です。"
+      },
+      "verticalTabs": {
+        "title": "縦型タブ",
+        "body": "タブはサイドバーに並び、ページ全体を見たいときは隠れます。"
+      },
+      "spaces": {
+        "title": "Spaces",
+        "body": "仕事、プライベート、プロジェクトを分けて、それぞれ専用のタブとログインで使えます。"
+      },
+      "peek": {
+        "title": "Peek",
+        "body": "Shift キーを押しながらリンクをクリックすると、今のページの上でプレビューできます。"
+      },
+      "splitTabs": {
+        "title": "分割タブ",
+        "body": "1 つのウインドウに 2 つのタブを並べて表示できます。"
+      }
+    }
+  },
+  "faqs": {
+    "title": "よくある質問",
+    "description": "Clair についての回答：今後の予定、バグや脆弱性の報告方法、Clair が収集するもの、開発の進め方。",
+    "updated": "2026 年 12 月更新",
+    "planned": {
+      "question": "ほかにどんな機能が予定されていますか？",
+      "items": {
+        "sync": "iCloud によるタブの同期",
+        "theme": "Space ごとのテーマカラー",
+        "groups": "タブの自動グループ化",
+        "sendTo": "スマートフォン用の「Clair に送る」App",
+        "widevine": "Widevine DRM への対応",
+        "languages": "対応言語の追加"
+      }
+    },
+    "bug": {
+      "question": "バグを見つけたらどうすればいいですか？",
+      "answer": "Clair で問題が起きたときは、{email}お知らせください。",
+      "email": "メールで"
+    },
+    "security": {
+      "question": "セキュリティの脆弱性はどう報告すればいいですか？",
+      "answer": "セキュリティ研究者の方で Clair の脆弱性を見つけた場合は、公開の Issue ではなく{advisory}。解決に向けて一緒に対応します。詳しくは{policy}をご覧ください。",
+      "advisory": "GitHub で非公開のアドバイザリを作成してください",
+      "policy": "セキュリティポリシー"
+    },
+    "developed": {
+      "question": "Clair はどのように開発されていますか？",
+      "answer": "すべての機能は、{openspec} による詳しい要件から始まります。Clair はその要件をもとに作られ、ユニットテストと、実際に動いているブラウザを操作するテストで要件どおりかを確かめています。アーキテクチャに関する大きな決定は {adrs} に記録しています。",
+      "openspec": "OpenSpec",
+      "adrs": "ADR"
+    },
+    "mascot": {
+      "question": "Clair のマスコットは何の動物ですか？",
+      "answer": "Clair は{cabbit}、半分は猫で半分はウサギの空想上の生き物です。",
+      "cabbit": "キャビット"
+    },
+    "data": {
+      "question": "Clair はデータを収集しますか？",
+      "answer": "いいえ。Clair はあなたの個人情報を収集することも、Mac の外に送ることもありません。{policy}をご覧ください。",
+      "policy": "プライバシーポリシー"
+    },
+    "more": {
+      "question": "ほかにも質問がありますか？",
+      "answer": "ほかにご質問があれば、お気軽に{contact}。",
+      "contact": "お問い合わせください"
+    }
+  },
+  "privacy": {
+    "title": "プライバシーポリシー",
+    "description": "Clair はデータも個人情報も一切収集しません。",
+    "updated": "2026 年 12 月更新",
+    "lead": "Clair はデータも個人情報も一切収集しません。",
+    "detail": "Clair にはテレメトリも、分析も、アカウントも、AI 機能もありません。あなたやあなたのブラウジングについての情報が私たちに送られることはありません。",
+    "questions": {
+      "heading": "ご質問がありますか？",
+      "body": "このプライバシーポリシーについてご質問やご提案があれば、お気軽に{contact}。",
+      "contact": "お問い合わせください"
+    }
+  }
+}

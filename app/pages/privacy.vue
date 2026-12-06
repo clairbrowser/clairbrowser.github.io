@@ -8,7 +8,9 @@ useSeoMeta({ description: () => t("privacy.description") });
 <template>
   <main class="flex flex-1 justify-center px-6 pt-8 pb-20 sm:px-8 sm:pt-20 sm:pb-28">
     <div class="w-full max-w-3xl">
-      <h1 class="text-[clamp(2.5rem,12vw,3rem)] font-bold tracking-tight sm:text-8xl sm:tracking-[-0.035em]">
+      <h1
+        class="text-[clamp(2.5rem,12vw,3rem)] font-bold tracking-tight hyphens-auto sm:text-8xl sm:tracking-[-0.035em]"
+      >
         {{ $t("privacy.title") }}
       </h1>
       <p class="mt-4 flex items-center gap-2.5 text-xl text-ink-faint">

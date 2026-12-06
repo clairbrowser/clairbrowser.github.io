@@ -8,9 +8,12 @@
     "label": "Site",
     "home": "Clair home",
     "faqs": "FAQs",
-    "source": "Source",
     "download": "Download for Mac",
-    "back": "Back to Clair's home page"
+    "back": "Back to Clair's home page",
+    "switchTo": "Switch to English"
+  },
+  "footer": {
+    "languages": "Language"
   },
   "home": {
     "headline": "Welcome to your{break}new {mark}.",

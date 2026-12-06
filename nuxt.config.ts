@@ -34,6 +34,11 @@ export default defineNuxtConfig({
     plugins: [tailwindcss()],
   },
 
+  // modules/ runs in Node at build time.
+  typescript: {
+    nodeTsConfig: { compilerOptions: { types: ["node"] } },
+  },
+
   // Nuxt's own usage telemetry, sent from the machine that builds the site
   telemetry: false,
 
@@ -44,14 +49,39 @@ export default defineNuxtConfig({
     },
   },
 
-  // English is at /. A language added to `locales` is served under its own
-  // prefix (/ko/, /ja/). GitHub Pages serves files only, so the language is
-  // never detected or redirected, and no cookie is set.
+  // Every language is served under its own prefix (/en/, /ko/, /zh-hans/), so
+  // a link always opens in its own language. / has no language: the page that
+  // modules/language-entry.ts writes there sends a visitor to the one they
+  // picked last, or else their browser's. The module's own detection stays off,
+  // because it would write its cookie whenever a link opened another language;
+  // the site remembers only a click (app/composables/useLanguagePreference.ts).
   i18n: {
     baseUrl: "https://clairbrowser.com",
     defaultLocale: "en",
-    strategy: "prefix_except_default",
+    strategy: "prefix",
+    // GitHub Pages serves each page as a folder (/ja/faqs/index.html) and
+    // answers /ja/faqs with a redirect to /ja/faqs/, so links and canonicals
+    // end in a slash.
+    trailingSlash: true,
     detectBrowserLanguage: false,
-    locales: [{ code: "en", language: "en", name: "English", file: "en.json" }],
+    // Clair's own languages, as listed in docs/native-window.md in the clair
+    // repository. `code` is the URL prefix, `language` the BCP 47 tag that
+    // <html lang> and hreflang carry, and `name` is the language's own name,
+    // as the language list in the footer shows it.
+    locales: [
+      { code: "en", language: "en", name: "English", file: "en.json" },
+      { code: "de", language: "de", name: "Deutsch", file: "de.json" },
+      { code: "es", language: "es", name: "Español", file: "es.json" },
+      { code: "fr", language: "fr", name: "Français", file: "fr.json" },
+      { code: "it", language: "it", name: "Italiano", file: "it.json" },
+      { code: "nl", language: "nl", name: "Nederlands", file: "nl.json" },
+      { code: "pl", language: "pl", name: "Polski", file: "pl.json" },
+      { code: "pt-br", language: "pt-BR", name: "Português (Brasil)", file: "pt-br.json" },
+      { code: "ru", language: "ru", name: "Русский", file: "ru.json" },
+      { code: "ja", language: "ja", name: "日本語", file: "ja.json" },
+      { code: "ko", language: "ko", name: "한국어", file: "ko.json" },
+      { code: "zh-hans", language: "zh-Hans", name: "简体中文", file: "zh-hans.json" },
+      { code: "zh-hant", language: "zh-Hant", name: "繁體中文", file: "zh-hant.json" },
+    ],
   },
 });

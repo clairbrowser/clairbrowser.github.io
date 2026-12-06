@@ -1,0 +1,122 @@
+{
+  "site": {
+    "name": "Clair",
+    "description": "Clair는 Mac용 무료 오픈 소스 웹 브라우저입니다. Spaces, Peek, 분할 탭을 갖추었고 AI도 추적도 없습니다.",
+    "title": "Clair Browser"
+  },
+  "nav": {
+    "label": "사이트",
+    "home": "Clair 홈",
+    "faqs": "자주 묻는 질문",
+    "download": "Mac용 다운로드",
+    "back": "Clair 홈페이지로 돌아가기",
+    "switchTo": "한국어로 이동"
+  },
+  "footer": {
+    "languages": "언어"
+  },
+  "home": {
+    "headline": "새로운 나만의 {mark}에{break}오신 걸 환영합니다.",
+    "headlineMark": "공간",
+    "lede": "Clair는 Mac용 무료 오픈 소스 웹 브라우저입니다.",
+    "source": "소스 보기",
+    "license": "GPLv3",
+    "requirements": "macOS 15.6 이상 (Apple 실리콘)",
+    "stageAlt": "페이지 옆 사이드바에 탭이 있는 Clair의 윈도우.",
+    "featuresHeading": "기능",
+    "features": {
+      "native": {
+        "title": "네이티브",
+        "body": "Swift와 AppKit으로 macOS를 위해 만들었습니다."
+      },
+      "fast": {
+        "title": "빠른 속도",
+        "body": "빠르게 실행되고 작업을 방해하지 않습니다."
+      },
+      "private": {
+        "title": "개인정보 보호",
+        "body": "AI도 추적도 없습니다."
+      },
+      "languages": {
+        "title": "다국어 지원",
+        "body": "12개 언어로 제공되며, 더 많은 언어가 추가될 예정입니다."
+      },
+      "verticalTabs": {
+        "title": "세로 탭",
+        "body": "탭은 사이드바에 놓이고, 페이지 전체를 보고 싶을 때는 숨겨집니다."
+      },
+      "spaces": {
+        "title": "Spaces",
+        "body": "업무, 개인, 프로젝트를 나누어 각각 고유한 탭과 로그인으로 사용하세요."
+      },
+      "peek": {
+        "title": "Peek",
+        "body": "Shift 키를 누른 채 링크를 클릭하면 지금 보고 있는 페이지 위에서 미리 볼 수 있습니다."
+      },
+      "splitTabs": {
+        "title": "분할 탭",
+        "body": "한 윈도우에서 두 탭을 나란히 놓으세요."
+      }
+    }
+  },
+  "faqs": {
+    "title": "자주 묻는 질문",
+    "description": "Clair에 관한 답변: 예정된 기능, 버그나 취약점을 신고하는 방법, Clair가 수집하는 것, 그리고 개발 방식.",
+    "updated": "2026년 12월 업데이트",
+    "planned": {
+      "question": "또 어떤 기능이 예정되어 있나요?",
+      "items": {
+        "sync": "iCloud를 통한 탭 동기화",
+        "theme": "Space마다 지정하는 테마 색상",
+        "groups": "자동 탭 그룹",
+        "sendTo": "휴대폰용 'Clair로 보내기' 앱",
+        "widevine": "Widevine DRM 지원",
+        "languages": "더 많은 언어"
+      }
+    },
+    "bug": {
+      "question": "버그를 발견하면 어떻게 해야 하나요?",
+      "answer": "Clair를 사용하다 문제가 생기면 {email} 알려 주세요.",
+      "email": "이메일로"
+    },
+    "security": {
+      "question": "보안 취약점은 어떻게 신고하나요?",
+      "answer": "보안 연구자로서 Clair의 취약점을 발견했다면 공개 이슈를 여는 대신 {advisory}. 함께 문제를 해결하겠습니다. 자세한 내용은 {policy}을 참고하세요.",
+      "advisory": "GitHub에서 비공개 보안 권고를 열어 주세요",
+      "policy": "보안 정책"
+    },
+    "developed": {
+      "question": "Clair는 어떻게 개발되나요?",
+      "answer": "모든 기능은 {openspec}으로 작성한 상세한 요구 사항에서 시작합니다. Clair는 이 요구 사항을 바탕으로 만들어지고, 단위 테스트와 실행 중인 브라우저를 직접 조작하는 테스트로 요구 사항에 맞는지 검증합니다. 주요 아키텍처 결정은 {adrs}에 기록합니다.",
+      "openspec": "OpenSpec",
+      "adrs": "ADR"
+    },
+    "mascot": {
+      "question": "Clair의 마스코트는 어떤 동물인가요?",
+      "answer": "Clair는 반은 고양이, 반은 토끼인 상상 속 동물 {cabbit}입니다.",
+      "cabbit": "캐빗"
+    },
+    "data": {
+      "question": "Clair는 데이터를 수집하나요?",
+      "answer": "아니요. Clair는 개인 정보를 수집하거나 Mac 밖으로 전송하지 않습니다. {policy}을 확인하세요.",
+      "policy": "개인정보 처리방침"
+    },
+    "more": {
+      "question": "더 궁금한 점이 있나요?",
+      "answer": "다른 궁금한 점이 있다면 언제든지 {contact}.",
+      "contact": "문의해 주세요"
+    }
+  },
+  "privacy": {
+    "title": "개인정보 처리방침",
+    "description": "Clair는 어떠한 데이터나 개인 정보도 수집하지 않습니다.",
+    "updated": "2026년 12월 업데이트",
+    "lead": "Clair는 어떠한 데이터나 개인 정보도 수집하지 않습니다.",
+    "detail": "Clair에는 원격 측정, 분석, 계정, AI 기능이 없습니다. 사용자나 사용자의 브라우징에 관한 어떤 정보도 저희에게 전송되지 않습니다.",
+    "questions": {
+      "heading": "궁금한 점이 있나요?",
+      "body": "이 개인정보 처리방침에 관한 질문이나 제안이 있다면 언제든지 {contact}.",
+      "contact": "문의해 주세요"
+    }
+  }
+}
