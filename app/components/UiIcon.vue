@@ -1,7 +1,7 @@
 <!-- The small interface icons, drawn on a 24px grid in one 2.25px round stroke. -->
 <script setup lang="ts">
 defineProps<{
-  name: "faqs" | "code" | "back" | "mac" | "document" | "lock" | "globe";
+  name: "faqs" | "code" | "home" | "mac" | "document" | "lock" | "globe";
 }>();
 </script>
 
@@ -15,18 +15,40 @@ defineProps<{
     stroke-linejoin="round"
     aria-hidden="true"
   >
-    <template v-if="name === 'faqs'">
+    <!-- Under the pointer of a group, the bubble tips up and its two lines are
+         written again, one after the other; leaving runs it all backwards. -->
+    <g
+      v-if="name === 'faqs'"
+      class="icon-part motion-safe:group-hover:-translate-y-px motion-safe:group-hover:scale-110 motion-safe:group-hover:-rotate-8"
+    >
       <path
         d="M6.5 4h11A3.5 3.5 0 0 1 21 7.5v6a3.5 3.5 0 0 1-3.5 3.5H12l-4.6 3.6V17h-.9A3.5 3.5 0 0 1 3 13.5v-6A3.5 3.5 0 0 1 6.5 4Z"
         fill="currentColor"
       />
-      <path d="M8 9h8M8 12.5h5" stroke="var(--ground)" stroke-width="1.75" />
-    </template>
+      <g stroke="var(--ground)" stroke-width="1.75">
+        <path
+          d="M8 9h8"
+          pathLength="1"
+          stroke-dasharray="1 1"
+          class="stroke-draw delay-120 motion-safe:group-hover:delay-0 motion-safe:group-hover:[stroke-dashoffset:-2]"
+        />
+        <path
+          d="M8 12.5h5"
+          pathLength="1"
+          stroke-dasharray="1 1"
+          class="stroke-draw motion-safe:group-hover:delay-120 motion-safe:group-hover:[stroke-dashoffset:-2]"
+        />
+      </g>
+    </g>
     <template v-else-if="name === 'code'">
       <path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14" />
     </template>
-    <template v-else-if="name === 'back'">
-      <path d="m11 6-6 6 6 6M5 12h14" />
+    <!-- After SF Symbols' house.fill: an overhanging roof, a chimney, and a door -->
+    <template v-else-if="name === 'home'">
+      <rect x="15.75" y="4.25" width="2.5" height="5" rx="0.6" fill="currentColor" stroke="none" />
+      <path d="M5 10.2 12 4.3l7 5.9V18a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3Z" fill="currentColor" stroke="none" />
+      <path d="M2.5 11.5 12 3.5l9.5 8" />
+      <path d="M10 21v-4.5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1V21Z" fill="var(--ground)" stroke="none" />
     </template>
     <!-- The face macOS uses for the Finder, standing for the Mac -->
     <template v-else-if="name === 'mac'">

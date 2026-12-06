@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair est un navigateur web gratuit et open source pour Mac, avec les Spaces, Peek et la vue fractionnée, sans IA et sans pistage.",
+    "description": "Clair est un navigateur open source pour Mac, avec les Spaces, Peek et la vue fractionnée, sans IA et sans pistage.",
     "title": "Clair Browser"
   },
   "nav": {
@@ -18,24 +18,24 @@
   "home": {
     "headline": "Bienvenue dans votre{break}nouveau {mark}.",
     "headlineMark": "chez-vous",
-    "lede": "Clair est un navigateur web gratuit et open source pour Mac.",
+    "lede": "Clair est un navigateur open source pour Mac.",
     "source": "Voir le code",
     "license": "GPLv3",
     "requirements": "macOS 15.6 ou ultérieur (Apple Silicon)",
     "stageAlt": "La fenêtre de Clair, avec les onglets dans une barre latérale à côté de la page.",
     "featuresHeading": "Fonctionnalités",
     "features": {
-      "native": {
-        "title": "Natif",
-        "body": "Conçu pour macOS avec Swift et AppKit."
+      "chromium": {
+        "title": "Chromium",
+        "body": "Propulsé par Chromium, renforcé pour la confidentialité."
       },
       "fast": {
         "title": "Rapide",
-        "body": "Se lance vite et sait se faire oublier."
+        "body": "Conçu pour macOS avec Swift et AppKit."
       },
       "private": {
         "title": "Privé",
-        "body": "Pas d’IA, pas de pistage."
+        "body": "Zéro pistage, aucune télémétrie et aucune IA intégrée."
       },
       "languages": {
         "title": "Multilingue",
@@ -43,19 +43,19 @@
       },
       "verticalTabs": {
         "title": "Onglets verticaux",
-        "body": "Les onglets se rangent dans une barre latérale qui se masque quand vous voulez toute la page."
+        "body": "Gardez vos onglets dans une barre latérale qui se masque quand vous avez besoin de place."
       },
       "spaces": {
         "title": "Spaces",
-        "body": "Séparez travail, vie personnelle et projets, chacun avec ses propres onglets et identifiants."
+        "body": "Séparez la navigation professionnelle et personnelle, chacune avec ses propres onglets et identifiants."
       },
       "peek": {
         "title": "Peek",
-        "body": "Cliquez sur un lien en maintenant Maj pour l’afficher par-dessus la page en cours."
+        "body": "Cliquez sur un lien en maintenant Maj pour l’afficher sans quitter la page."
       },
       "splitView": {
         "title": "Vue fractionnée",
-        "body": "Placez deux onglets côte à côte dans une même fenêtre."
+        "body": "Affichez deux onglets côte à côte dans la même fenêtre."
       }
     }
   },

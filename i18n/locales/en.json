@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair is a free and open source web browser for Mac, with Spaces, Peek, and split view, and with no AI and no tracking.",
+    "description": "Clair is an open-source browser for Mac, with Spaces, Peek, and split view, and with no AI and no tracking.",
     "title": "Clair Browser"
   },
   "nav": {
@@ -18,24 +18,24 @@
   "home": {
     "headline": "Welcome to your{break}new {mark}.",
     "headlineMark": "home",
-    "lede": "Clair is a free and open source web browser for Mac.",
+    "lede": "Clair is an open-source browser for Mac.",
     "source": "View source",
     "license": "GPLv3",
     "requirements": "macOS 15.6 or later (Apple Silicon)",
     "stageAlt": "Clair's window, with tabs in a sidebar beside the page.",
     "featuresHeading": "Features",
     "features": {
-      "native": {
-        "title": "Native",
-        "body": "Built for macOS using Swift and AppKit."
+      "chromium": {
+        "title": "Chromium",
+        "body": "Powered by Chromium, hardened for privacy."
       },
       "fast": {
         "title": "Fast",
-        "body": "Launches quickly and stays out of your way."
+        "body": "Built for macOS using Swift and AppKit."
       },
       "private": {
         "title": "Private",
-        "body": "No AI and no tracking."
+        "body": "Zero tracking, no telemetry, and no built-in AI."
       },
       "languages": {
         "title": "Multilingual",
@@ -43,19 +43,19 @@
       },
       "verticalTabs": {
         "title": "Vertical tabs",
-        "body": "Tabs sit in a sidebar that hides when you want the whole page."
+        "body": "Keep tabs in a sidebar that hides when you need space."
       },
       "spaces": {
         "title": "Spaces",
-        "body": "Keep work, personal, and projects apart, each with its own tabs and logins."
+        "body": "Separate work and personal browsing, each with its own tabs and logins."
       },
       "peek": {
         "title": "Peek",
-        "body": "Shift-click a link to preview it over the page you're on."
+        "body": "Shift-click a link to preview it without leaving the page."
       },
       "splitView": {
         "title": "Split view",
-        "body": "Put two tabs side by side in one window."
+        "body": "View two tabs side by side in the same window."
       }
     }
   },

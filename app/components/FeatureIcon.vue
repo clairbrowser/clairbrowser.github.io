@@ -3,7 +3,7 @@
      and keeps still under Reduce Motion. -->
 <script setup lang="ts">
 export type FeatureName =
-  | "native"
+  | "chromium"
   | "fast"
   | "private"
   | "languages"
@@ -26,12 +26,14 @@ defineProps<{ name: FeatureName }>();
     aria-hidden="true"
     class="overflow-visible"
   >
-    <!-- The Command key's looped square, which turns a quarter -->
-    <template v-if="name === 'native'">
-      <path
-        d="M17 17v-5a5 5 0 1 0-5 5h24a5 5 0 1 0-5-5v24a5 5 0 1 0 5-5H12a5 5 0 1 0 5 5V17Z"
-        class="icon-part motion-safe:group-hover:rotate-90"
-      />
+    <!-- Chromium's mark, drawn in line, which turns a third of the way round.
+         The outer ring is in the group so that it turns about the centre. -->
+    <template v-if="name === 'chromium'">
+      <g class="icon-part motion-safe:group-hover:rotate-120">
+        <circle cx="24" cy="24" r="19" />
+        <circle cx="24" cy="24" r="7.5" />
+        <path d="M24 16.5h17.46M30.5 27.75l-8.73 15.12M17.5 27.75 8.77 12.63" />
+      </g>
     </template>
 
     <!-- A bolt, which strikes -->
@@ -43,7 +45,8 @@ defineProps<{ name: FeatureName }>();
       />
     </template>
 
-    <!-- An eye, struck through again -->
+    <!-- An eye, struck through. The stroke draws back to show the eye, and
+         is drawn again when the pointer leaves. -->
     <template v-else-if="name === 'private'">
       <path d="M4 24s7-13 20-13 20 13 20 13-7 13-20 13S4 24 4 24Z" />
       <circle cx="24" cy="24" r="5" fill="currentColor" />
@@ -52,16 +55,21 @@ defineProps<{ name: FeatureName }>();
         pathLength="1"
         stroke="var(--ground)"
         stroke-width="10"
-        stroke-dasharray="1"
-        class="motion-safe:group-hover:animate-strike"
+        stroke-dasharray="1 1"
+        class="stroke-draw motion-safe:group-hover:[stroke-dashoffset:1]"
       />
-      <path d="M9 6 39 42" pathLength="1" stroke-dasharray="1" class="motion-safe:group-hover:animate-strike" />
+      <path
+        d="M9 6 39 42"
+        pathLength="1"
+        stroke-dasharray="1 1"
+        class="stroke-draw motion-safe:group-hover:[stroke-dashoffset:1]"
+      />
     </template>
 
-    <!-- A globe, which turns -->
+    <!-- A globe, whose meridian flips over -->
     <template v-else-if="name === 'languages'">
       <circle cx="24" cy="24" r="19" />
-      <ellipse cx="24" cy="24" rx="8" ry="19" class="icon-part motion-safe:group-hover:animate-turn" />
+      <ellipse cx="24" cy="24" rx="8" ry="19" class="icon-part motion-safe:group-hover:-scale-x-100" />
       <path d="M5.5 24h37" />
     </template>
 

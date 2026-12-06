@@ -25,16 +25,16 @@ The site also answers common questions on `/faqs` and carries the privacy policy
 
 ## Positioning
 
-The site's one-line description is "Clair is a free and open source web browser for Mac." Beside it, the home page makes eight claims:
+The site's one-line description is "Clair is an open-source browser for Mac." Beside it, the home page makes eight claims:
 
-- **Native.** Built for macOS using Swift and AppKit.
-- **Fast.** Launches quickly and stays out of your way.
-- **Private.** No AI and no tracking.
+- **Chromium.** Powered by Chromium, hardened for privacy.
+- **Fast.** Built for macOS using Swift and AppKit.
+- **Private.** Zero tracking, no telemetry, and no built-in AI.
 - **Multilingual.** Available in 12 languages, with more coming.
-- **Vertical tabs.** Tabs sit in a sidebar that hides when you want the whole page.
-- **Spaces.** Keep work, personal, and projects apart, each with its own tabs and logins.
-- **Peek.** Shift-click a link to preview it over the page you're on.
-- **Split view.** Put two tabs side by side in one window.
+- **Vertical tabs.** Keep tabs in a sidebar that hides when you need space.
+- **Spaces.** Separate work and personal browsing, each with its own tabs and logins.
+- **Peek.** Shift-click a link to preview it without leaving the page.
+- **Split view.** View two tabs side by side in the same window.
 
 The FAQs add that Clair does not collect or transfer personal information off the Mac, and the privacy policy says Clair collects no data and no personal information.
 
@@ -56,7 +56,7 @@ The FAQs add that Clair does not collect or transfer personal information off th
 ## Brand Commitments
 
 - The product's name is Clair, and the site's title is "Clair Browser".
-- The description is "Clair is a free and open source web browser for Mac."
+- The description is "Clair is an open-source browser for Mac."
 - The mark already exists and is the owner's: Clair the cabbit, a cat with a rabbit's ears, on a colourful tile. It is generated from one geometry, so use the shipped files rather than redrawing them.
 - Clair has no wordmark to follow (owner, 2026-12-05). The site sets the name in the system font.
 - The Clair Browser name, app icon, and logo artwork are All Rights Reserved and are not covered by the GPLv3 that licenses the code.

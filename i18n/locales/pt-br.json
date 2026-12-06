@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair é um navegador gratuito e de código aberto para Mac, com Spaces, Peek e visualização dividida, sem IA e sem rastreamento.",
+    "description": "Clair é um navegador de código aberto para Mac, com Spaces, Peek e visualização dividida, sem IA e sem rastreamento.",
     "title": "Clair Browser"
   },
   "nav": {
@@ -18,24 +18,24 @@
   "home": {
     "headline": "Boas-vindas ao seu{break}novo {mark}.",
     "headlineMark": "lar",
-    "lede": "Clair é um navegador gratuito e de código aberto para Mac.",
+    "lede": "Clair é um navegador de código aberto para Mac.",
     "source": "Ver código",
     "license": "GPLv3",
     "requirements": "macOS 15.6 ou posterior (Apple Silicon)",
     "stageAlt": "A janela do Clair, com as guias em uma barra lateral ao lado da página.",
     "featuresHeading": "Recursos",
     "features": {
-      "native": {
-        "title": "Nativo",
-        "body": "Feito para o macOS com Swift e AppKit."
+      "chromium": {
+        "title": "Chromium",
+        "body": "Baseado no Chromium, reforçado para a sua privacidade."
       },
       "fast": {
         "title": "Rápido",
-        "body": "Abre num instante e não atrapalha."
+        "body": "Feito para o macOS com Swift e AppKit."
       },
       "private": {
         "title": "Privado",
-        "body": "Sem IA e sem rastreamento."
+        "body": "Zero rastreamento, nenhuma telemetria e nenhuma IA embutida."
       },
       "languages": {
         "title": "Multilíngue",
@@ -43,19 +43,19 @@
       },
       "verticalTabs": {
         "title": "Guias verticais",
-        "body": "As guias ficam em uma barra lateral que se esconde quando você quer ver a página inteira."
+        "body": "Mantenha as guias em uma barra lateral que se esconde quando você precisa de espaço."
       },
       "spaces": {
         "title": "Spaces",
-        "body": "Mantenha trabalho, vida pessoal e projetos separados, cada um com suas próprias guias e logins."
+        "body": "Separe a navegação do trabalho e a pessoal, cada uma com suas próprias guias e logins."
       },
       "peek": {
         "title": "Peek",
-        "body": "Clique em um link com a tecla Shift pressionada para vê-lo por cima da página atual."
+        "body": "Clique em um link com a tecla Shift pressionada para vê-lo sem sair da página."
       },
       "splitView": {
         "title": "Visualização dividida",
-        "body": "Coloque duas guias lado a lado na mesma janela."
+        "body": "Veja duas guias lado a lado na mesma janela."
       }
     }
   },

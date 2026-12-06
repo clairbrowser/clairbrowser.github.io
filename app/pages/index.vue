@@ -3,7 +3,7 @@ import type { FeatureName } from "~/components/FeatureIcon.vue";
 
 // What Clair is, then how you browse with it: one row each on a wide screen.
 const features: FeatureName[] = [
-  "native",
+  "chromium",
   "fast",
   "private",
   "languages",

@@ -22,8 +22,18 @@ useHead(() => ({
   title: t("site.title"),
 }));
 
+// A link preview shows the same title and description, beside the app icon.
 useSeoMeta({
   description: () => t("site.description"),
+  ogTitle: () => t("site.title"),
+  ogDescription: () => t("site.description"),
+  ogSiteName: () => t("site.title"),
+  ogType: "website",
+  ogImage: "https://clairbrowser.com/icon-512.png",
+  ogImageWidth: 512,
+  ogImageHeight: 512,
+  ogImageAlt: () => t("site.title"),
+  twitterCard: "summary",
 });
 </script>
 

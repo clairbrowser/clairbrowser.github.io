@@ -53,24 +53,6 @@
     }
   }
 
-  --animate-strike: strike 0.6s var(--ease-out-expo) both;
-  --animate-turn: turn 0.9s var(--ease-out-expo) both;
-
-  @keyframes strike {
-    from {
-      stroke-dashoffset: 1;
-    }
-    to {
-      stroke-dashoffset: 0;
-    }
-  }
-
-  @keyframes turn {
-    50% {
-      scale: 0.08 1;
-    }
-  }
-
   @keyframes swipe {
     from {
       clip-path: inset(0 100% 0 0 round 0.06em);
@@ -199,6 +181,15 @@
   opacity: 0;
   transform: translateY(-0.5rem);
   filter: blur(6px);
+}
+
+/* A line drawn as one dash in a pattern of two (pathLength="1",
+   stroke-dasharray="1 1"), whose drawing follows its stroke-dashoffset: at 1
+   the line is gone, and moving a whole period, 2, draws it again. */
+@utility stroke-draw {
+  transition-property: stroke-dashoffset;
+  transition-duration: 0.6s;
+  transition-timing-function: var(--ease-out-expo);
 }
 
 /* Parts of an icon turn and scale about their own centre. */

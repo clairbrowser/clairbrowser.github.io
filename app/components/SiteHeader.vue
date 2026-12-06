@@ -1,5 +1,5 @@
-<!-- The header stays at the top of the window. Away from the home page, the
-     logo turns into a back arrow under the pointer. -->
+<!-- The header stays at the top of the window. Under the pointer, the logo
+     turns into a home icon. -->
 <script setup lang="ts">
 import type { Locale } from "vue-i18n";
 
@@ -67,16 +67,10 @@ onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
       >
         <span class="relative size-10 overflow-hidden rounded-[0.5625rem]">
           <ClairLogo
-            class="size-10 transition duration-300 ease-out-expo"
-            :class="
-              isHome
-                ? ''
-                : 'group-hover:-translate-x-full group-hover:scale-x-50 group-hover:scale-y-75 group-hover:opacity-0 group-focus-visible:-translate-x-full group-focus-visible:scale-x-50 group-focus-visible:scale-y-75 group-focus-visible:opacity-0'
-            "
+            class="size-10 transition duration-300 ease-out-expo group-hover:-translate-x-full group-hover:scale-x-50 group-hover:scale-y-75 group-hover:opacity-0 group-focus-visible:-translate-x-full group-focus-visible:scale-x-50 group-focus-visible:scale-y-75 group-focus-visible:opacity-0"
           />
           <UiIcon
-            v-if="!isHome"
-            name="back"
+            name="home"
             class="absolute inset-1 size-8 origin-right translate-x-2 scale-50 opacity-0 blur-xs transition duration-300 ease-out-expo group-hover:translate-x-0 group-hover:scale-100 group-hover:opacity-100 group-hover:blur-none group-focus-visible:translate-x-0 group-focus-visible:scale-100 group-focus-visible:opacity-100 group-focus-visible:blur-none"
           />
         </span>
@@ -107,7 +101,7 @@ onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
         <NuxtLink
           :to="localePath('/faqs')"
           :aria-label="$t('nav.faqs')"
-          class="inline-flex h-15 items-center gap-2.5 rounded-2xl px-5 text-lg font-bold whitespace-nowrap transition duration-300 hover:bg-ink/6 max-lg:bg-ink/6"
+          class="group inline-flex h-15 items-center gap-2.5 rounded-2xl px-5 text-lg font-bold whitespace-nowrap transition duration-300 hover:bg-ink/6 max-lg:bg-ink/6"
         >
           <UiIcon name="faqs" class="size-6" />
           <span class="max-lg:hidden">{{ $t("nav.faqs") }}</span>
