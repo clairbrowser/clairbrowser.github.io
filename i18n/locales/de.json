@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair ist ein kostenloser Open-Source-Webbrowser für den Mac, mit Spaces, Peek und geteilter Ansicht, ohne KI und ohne Tracking.",
+    "description": "Clair ist ein Open-Source-Browser für den Mac, mit Spaces, Peek und geteilter Ansicht, ohne KI und ohne Tracking.",
     "title": "Clair Browser"
   },
   "nav": {
@@ -18,24 +18,24 @@
   "home": {
     "headline": "Willkommen in deinem{break}neuen {mark}.",
     "headlineMark": "Zuhause",
-    "lede": "Clair ist ein kostenloser Open-Source-Webbrowser für den Mac.",
+    "lede": "Clair ist ein Open-Source-Browser für den Mac.",
     "source": "Quellcode ansehen",
     "license": "GPLv3",
     "requirements": "macOS 15.6 oder neuer (Apple Silicon)",
     "stageAlt": "Das Fenster von Clair, mit Tabs in einer Seitenleiste neben der Seite.",
     "featuresHeading": "Funktionen",
     "features": {
-      "native": {
-        "title": "Nativ",
-        "body": "Für macOS entwickelt, mit Swift und AppKit."
+      "chromium": {
+        "title": "Chromium",
+        "body": "Basiert auf Chromium, gehärtet für mehr Privatsphäre."
       },
       "fast": {
         "title": "Schnell",
-        "body": "Startet zügig und hält sich im Hintergrund."
+        "body": "Für macOS entwickelt, mit Swift und AppKit."
       },
       "private": {
         "title": "Privat",
-        "body": "Keine KI und kein Tracking."
+        "body": "Kein Tracking, keine Telemetrie und keine eingebaute KI."
       },
       "languages": {
         "title": "Mehrsprachig",
@@ -43,19 +43,19 @@
       },
       "verticalTabs": {
         "title": "Vertikale Tabs",
-        "body": "Tabs liegen in einer Seitenleiste, die verschwindet, wenn du die ganze Seite sehen willst."
+        "body": "Behalte deine Tabs in einer Seitenleiste, die verschwindet, wenn du Platz brauchst."
       },
       "spaces": {
         "title": "Spaces",
-        "body": "Halte Arbeit, Privates und Projekte getrennt, jeweils mit eigenen Tabs und Anmeldungen."
+        "body": "Trenne Arbeit und Privates beim Surfen, jeweils mit eigenen Tabs und Anmeldungen."
       },
       "peek": {
         "title": "Peek",
-        "body": "Klicke mit gedrückter Umschalttaste auf einen Link, um ihn über der aktuellen Seite anzusehen."
+        "body": "Klicke mit gedrückter Umschalttaste auf einen Link, um ihn anzusehen, ohne die Seite zu verlassen."
       },
       "splitView": {
         "title": "Geteilte Ansicht",
-        "body": "Zeige zwei Tabs nebeneinander in einem Fenster."
+        "body": "Zeige zwei Tabs nebeneinander im selben Fenster."
       }
     }
   },

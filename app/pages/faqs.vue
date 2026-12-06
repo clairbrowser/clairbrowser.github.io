@@ -2,8 +2,13 @@
 const { t } = useI18n();
 const localePath = useLocalePath();
 
-useHead({ title: () => `${t("site.title")} · ${t("faqs.title")}` });
-useSeoMeta({ description: () => t("faqs.description") });
+const title = () => `${t("site.title")} · ${t("faqs.title")}`;
+useHead({ title });
+useSeoMeta({
+  description: () => t("faqs.description"),
+  ogTitle: title,
+  ogDescription: () => t("faqs.description"),
+});
 
 const planned = ["sync", "theme", "groups", "sendTo", "widevine", "languages"] as const;
 </script>

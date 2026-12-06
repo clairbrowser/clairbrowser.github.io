@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair 是一款免費開源的 Mac 網頁瀏覽器，提供 Spaces、Peek 和分割畫面，沒有 AI，也沒有追蹤。",
+    "description": "Clair 是一款開源的 Mac 瀏覽器，提供 Spaces、Peek 和分割畫面，沒有 AI，也沒有追蹤。",
     "title": "Clair Browser"
   },
   "nav": {
@@ -18,24 +18,24 @@
   "home": {
     "headline": "歡迎來到你的{break}新{mark}。",
     "headlineMark": "家",
-    "lede": "Clair 是一款免費開源的 Mac 網頁瀏覽器。",
+    "lede": "Clair 是一款開源的 Mac 瀏覽器。",
     "source": "檢視原始碼",
     "license": "GPLv3",
     "requirements": "macOS 15.6 或以上版本（Apple 晶片）",
     "stageAlt": "Clair 的視窗，分頁位於頁面旁的側邊欄。",
     "featuresHeading": "功能",
     "features": {
-      "native": {
-        "title": "原生",
-        "body": "使用 Swift 和 AppKit 為 macOS 打造。"
+      "chromium": {
+        "title": "Chromium",
+        "body": "以 Chromium 為基礎，強化隱私保護。"
       },
       "fast": {
         "title": "快速",
-        "body": "啟動迅速，從不礙事。"
+        "body": "使用 Swift 和 AppKit 為 macOS 打造。"
       },
       "private": {
         "title": "隱私",
-        "body": "沒有 AI，也沒有追蹤。"
+        "body": "零追蹤，無遙測，也沒有內建 AI。"
       },
       "languages": {
         "title": "多語言",
@@ -43,19 +43,19 @@
       },
       "verticalTabs": {
         "title": "垂直分頁",
-        "body": "分頁位於側邊欄，想看完整頁面時側邊欄會自動隱藏。"
+        "body": "分頁放在側邊欄中，需要空間時側邊欄會自動隱藏。"
       },
       "spaces": {
         "title": "Spaces",
-        "body": "將工作、個人和專案分開，每個都有自己的分頁和登入狀態。"
+        "body": "將工作和個人瀏覽分開，每個都有自己的分頁和登入狀態。"
       },
       "peek": {
         "title": "Peek",
-        "body": "按住 Shift 鍵按一下連結，即可在目前頁面上方預覽。"
+        "body": "按住 Shift 鍵按一下連結，無需離開目前頁面即可預覽。"
       },
       "splitView": {
         "title": "分割畫面",
-        "body": "在同一個視窗中並排顯示兩個分頁。"
+        "body": "在同一個視窗中並排檢視兩個分頁。"
       }
     }
   },

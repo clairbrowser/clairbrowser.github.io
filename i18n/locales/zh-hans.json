@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair 是一款免费开源的 Mac 网页浏览器，支持 Spaces、Peek 和拆分视图，没有 AI，也没有跟踪。",
+    "description": "Clair 是一款开源的 Mac 浏览器，支持 Spaces、Peek 和拆分视图，没有 AI，也没有跟踪。",
     "title": "Clair Browser"
   },
   "nav": {
@@ -18,24 +18,24 @@
   "home": {
     "headline": "欢迎来到你的{break}新{mark}。",
     "headlineMark": "家",
-    "lede": "Clair 是一款免费开源的 Mac 网页浏览器。",
+    "lede": "Clair 是一款开源的 Mac 浏览器。",
     "source": "查看源代码",
     "license": "GPLv3",
     "requirements": "macOS 15.6 或更高版本（Apple 芯片）",
     "stageAlt": "Clair 的窗口，标签页位于页面旁的边栏中。",
     "featuresHeading": "功能",
     "features": {
-      "native": {
-        "title": "原生",
-        "body": "使用 Swift 和 AppKit 为 macOS 打造。"
+      "chromium": {
+        "title": "Chromium",
+        "body": "基于 Chromium，强化隐私保护。"
       },
       "fast": {
         "title": "快速",
-        "body": "启动迅速，从不碍事。"
+        "body": "使用 Swift 和 AppKit 为 macOS 打造。"
       },
       "private": {
         "title": "私密",
-        "body": "没有 AI，也没有跟踪。"
+        "body": "零跟踪，无遥测，也没有内置 AI。"
       },
       "languages": {
         "title": "多语言",
@@ -43,19 +43,19 @@
       },
       "verticalTabs": {
         "title": "垂直标签页",
-        "body": "标签页位于边栏中，想看完整页面时边栏会自动隐藏。"
+        "body": "标签页放在边栏中，需要空间时边栏会自动隐藏。"
       },
       "spaces": {
         "title": "Spaces",
-        "body": "将工作、个人和项目分开，每个都有自己的标签页和登录状态。"
+        "body": "将工作和个人浏览分开，每个都有自己的标签页和登录状态。"
       },
       "peek": {
         "title": "Peek",
-        "body": "按住 Shift 键点按链接，即可在当前页面上方预览。"
+        "body": "按住 Shift 键点按链接，无需离开当前页面即可预览。"
       },
       "splitView": {
         "title": "拆分视图",
-        "body": "在同一个窗口中并排显示两个标签页。"
+        "body": "在同一个窗口中并排查看两个标签页。"
       }
     }
   },

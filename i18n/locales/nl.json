@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair is een gratis en opensource webbrowser voor de Mac, met Spaces, Peek en gesplitste weergave, zonder AI en zonder tracking.",
+    "description": "Clair is een opensource-browser voor de Mac, met Spaces, Peek en gesplitste weergave, zonder AI en zonder tracking.",
     "title": "Clair Browser"
   },
   "nav": {
@@ -18,24 +18,24 @@
   "home": {
     "headline": "Welkom in je{break}nieuwe {mark}.",
     "headlineMark": "thuis",
-    "lede": "Clair is een gratis en opensource webbrowser voor de Mac.",
+    "lede": "Clair is een opensource-browser voor de Mac.",
     "source": "Bekijk de broncode",
     "license": "GPLv3",
     "requirements": "macOS 15.6 of nieuwer (Apple Silicon)",
     "stageAlt": "Het venster van Clair, met tabbladen in een navigatiekolom naast de pagina.",
     "featuresHeading": "Functies",
     "features": {
-      "native": {
-        "title": "Native",
-        "body": "Gemaakt voor macOS met Swift en AppKit."
+      "chromium": {
+        "title": "Chromium",
+        "body": "Gebouwd op Chromium, versterkt voor privacy."
       },
       "fast": {
         "title": "Snel",
-        "body": "Start vlot op en zit je niet in de weg."
+        "body": "Gemaakt voor macOS met Swift en AppKit."
       },
       "private": {
         "title": "Privé",
-        "body": "Geen AI en geen tracking."
+        "body": "Geen tracking, geen telemetrie en geen ingebouwde AI."
       },
       "languages": {
         "title": "Meertalig",
@@ -43,19 +43,19 @@
       },
       "verticalTabs": {
         "title": "Verticale tabbladen",
-        "body": "Tabbladen staan in een navigatiekolom die verdwijnt als je de hele pagina wilt zien."
+        "body": "Houd tabbladen in een navigatiekolom die verdwijnt als je ruimte nodig hebt."
       },
       "spaces": {
         "title": "Spaces",
-        "body": "Houd werk, privé en projecten gescheiden, elk met eigen tabbladen en inloggegevens."
+        "body": "Scheid zakelijk en privé surfen, elk met eigen tabbladen en inloggegevens."
       },
       "peek": {
         "title": "Peek",
-        "body": "Shift-klik op een link om hem te bekijken boven de pagina waarop je bent."
+        "body": "Shift-klik op een link om hem te bekijken zonder de pagina te verlaten."
       },
       "splitView": {
         "title": "Gesplitste weergave",
-        "body": "Zet twee tabbladen naast elkaar in één venster."
+        "body": "Bekijk twee tabbladen naast elkaar in hetzelfde venster."
       }
     }
   },

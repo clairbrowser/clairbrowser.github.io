@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair è un browser web gratuito e open source per Mac, con Spaces, Peek e la visualizzazione divisa, senza IA e senza tracciamento.",
+    "description": "Clair è un browser open source per Mac, con Spaces, Peek e la visualizzazione divisa, senza IA e senza tracciamento.",
     "title": "Clair Browser"
   },
   "nav": {
@@ -18,24 +18,24 @@
   "home": {
     "headline": "Benvenuto nella tua{break}nuova {mark}.",
     "headlineMark": "casa",
-    "lede": "Clair è un browser web gratuito e open source per Mac.",
+    "lede": "Clair è un browser open source per Mac.",
     "source": "Vedi il codice",
     "license": "GPLv3",
     "requirements": "macOS 15.6 o versioni successive (Apple Silicon)",
     "stageAlt": "La finestra di Clair, con le schede in una barra laterale accanto alla pagina.",
     "featuresHeading": "Funzioni",
     "features": {
-      "native": {
-        "title": "Nativo",
-        "body": "Creato per macOS con Swift e AppKit."
+      "chromium": {
+        "title": "Chromium",
+        "body": "Basato su Chromium, rafforzato per la privacy."
       },
       "fast": {
         "title": "Veloce",
-        "body": "Si apre in un attimo e non ti intralcia."
+        "body": "Creato per macOS con Swift e AppKit."
       },
       "private": {
         "title": "Privato",
-        "body": "Niente IA e niente tracciamento."
+        "body": "Zero tracciamento, nessuna telemetria e nessuna IA integrata."
       },
       "languages": {
         "title": "Multilingue",
@@ -43,19 +43,19 @@
       },
       "verticalTabs": {
         "title": "Schede verticali",
-        "body": "Le schede stanno in una barra laterale che si nasconde quando vuoi vedere tutta la pagina."
+        "body": "Tieni le schede in una barra laterale che si nasconde quando ti serve spazio."
       },
       "spaces": {
         "title": "Spaces",
-        "body": "Tieni separati lavoro, vita privata e progetti, ognuno con le proprie schede e i propri accessi."
+        "body": "Separa la navigazione di lavoro da quella personale, ognuna con le proprie schede e i propri accessi."
       },
       "peek": {
         "title": "Peek",
-        "body": "Fai clic su un link tenendo premuto Maiuscole per vederne l’anteprima sopra la pagina in cui ti trovi."
+        "body": "Fai clic su un link tenendo premuto Maiuscole per vederne l’anteprima senza lasciare la pagina."
       },
       "splitView": {
         "title": "Visualizzazione divisa",
-        "body": "Affianca due schede nella stessa finestra."
+        "body": "Visualizza due schede affiancate nella stessa finestra."
       }
     }
   },

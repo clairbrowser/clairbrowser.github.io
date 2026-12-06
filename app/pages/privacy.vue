@@ -1,8 +1,13 @@
 <script setup lang="ts">
 const { t } = useI18n();
 
-useHead({ title: () => `${t("site.title")} · ${t("privacy.title")}` });
-useSeoMeta({ description: () => t("privacy.description") });
+const title = () => `${t("site.title")} · ${t("privacy.title")}`;
+useHead({ title });
+useSeoMeta({
+  description: () => t("privacy.description"),
+  ogTitle: title,
+  ogDescription: () => t("privacy.description"),
+});
 </script>
 
 <template>

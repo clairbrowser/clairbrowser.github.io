@@ -15,7 +15,7 @@ Read `PRODUCT.md` before writing copy or designing a page. It records who the si
 - Styling is Tailwind, through its Vite plugin. The palette, the type, and the few custom utilities are in `app/assets/css/main.css`; a page or component uses Tailwind classes and has no `<style>` block.
 - Every link to Clair's repository is in `app/utils/clair.ts`. The site names no version: the download button asks GitHub for the latest release when it is clicked, and never before, so a new release needs no change here.
 - The window on the home page shows `app/assets/screenshots/window.png` (or `.jpg`, `.webp`, `.avif`) when that file exists, and a plain pane holding the app icon until then. It must be a real capture of Clair, never a drawing of its interface.
-- The site's one logo is `app/assets/images/logo.svg`, a copy of `resources/icon/logo-large.svg` in the clair repository. `ClairLogo` draws it inline, in the header and on the home page, so it stays sharp on a Retina display. The favicons in `public/` are copies from `resources/icon/` too. Copy them again when the icon changes.
+- The site's one logo is `app/assets/images/logo.svg`, a copy of `resources/icon/logo-large.svg` in the clair repository. `ClairLogo` draws it inline, in the header and on the home page, so it stays sharp on a Retina display. The favicons in `public/` are copies from `resources/icon/` too, and so is `public/icon-512.png`, the image in link previews, which is `AppIcon.appiconset/icon_512x512.png`. Copy them again when the icon changes.
 
 ## Commands
 

@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair は Mac 用の無料でオープンソースの Web ブラウザです。Spaces、Peek、分割ビューを備え、AI もトラッキングもありません。",
+    "description": "Clair は Mac 用のオープンソースのブラウザです。Spaces、Peek、分割ビューを備え、AI もトラッキングもありません。",
     "title": "Clair Browser"
   },
   "nav": {
@@ -18,24 +18,24 @@
   "home": {
     "headline": "ようこそ、{break}新しい{mark}へ。",
     "headlineMark": "居場所",
-    "lede": "Clair は Mac 用の無料でオープンソースの Web ブラウザです。",
+    "lede": "Clair は Mac 用のオープンソースのブラウザです。",
     "source": "ソースを見る",
     "license": "GPLv3",
     "requirements": "macOS 15.6 以降（Apple シリコン）",
     "stageAlt": "Clair のウインドウ。ページの横のサイドバーにタブが並んでいます。",
     "featuresHeading": "機能",
     "features": {
-      "native": {
-        "title": "ネイティブ",
-        "body": "Swift と AppKit で macOS のために作られています。"
+      "chromium": {
+        "title": "Chromium",
+        "body": "Chromium をベースに、プライバシーを強化しました。"
       },
       "fast": {
         "title": "高速",
-        "body": "すばやく起動し、作業の邪魔をしません。"
+        "body": "Swift と AppKit で macOS のために作られています。"
       },
       "private": {
         "title": "プライベート",
-        "body": "AI もトラッキングもありません。"
+        "body": "トラッキングなし、テレメトリなし、AI の組み込みもありません。"
       },
       "languages": {
         "title": "多言語対応",
@@ -43,19 +43,19 @@
       },
       "verticalTabs": {
         "title": "垂直タブ",
-        "body": "タブはサイドバーに並び、ページ全体を見たいときは隠れます。"
+        "body": "タブはサイドバーにまとまり、スペースが必要なときは隠れます。"
       },
       "spaces": {
         "title": "Spaces",
-        "body": "仕事、プライベート、プロジェクトを分けて、それぞれ専用のタブとログインで使えます。"
+        "body": "仕事とプライベートのブラウジングを分けて、それぞれ専用のタブとログインで使えます。"
       },
       "peek": {
         "title": "Peek",
-        "body": "Shift キーを押しながらリンクをクリックすると、今のページの上でプレビューできます。"
+        "body": "Shift キーを押しながらリンクをクリックすると、ページを離れずにプレビューできます。"
       },
       "splitView": {
         "title": "分割ビュー",
-        "body": "1 つのウインドウに 2 つのタブを並べて表示できます。"
+        "body": "同じウインドウで 2 つのタブを並べて表示できます。"
       }
     }
   },

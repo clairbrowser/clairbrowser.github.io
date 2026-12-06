@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair es un navegador web gratuito y de código abierto para Mac, con Spaces, Peek y vista dividida, sin IA y sin rastreo.",
+    "description": "Clair es un navegador de código abierto para Mac, con Spaces, Peek y vista dividida, sin IA y sin rastreo.",
     "title": "Clair Browser"
   },
   "nav": {
@@ -18,24 +18,24 @@
   "home": {
     "headline": "Bienvenido a tu{break}nuevo {mark}.",
     "headlineMark": "hogar",
-    "lede": "Clair es un navegador web gratuito y de código abierto para Mac.",
+    "lede": "Clair es un navegador de código abierto para Mac.",
     "source": "Ver código",
     "license": "GPLv3",
     "requirements": "macOS 15.6 o posterior (Apple Silicon)",
     "stageAlt": "La ventana de Clair, con las pestañas en una barra lateral junto a la página.",
     "featuresHeading": "Funciones",
     "features": {
-      "native": {
-        "title": "Nativo",
-        "body": "Creado para macOS con Swift y AppKit."
+      "chromium": {
+        "title": "Chromium",
+        "body": "Basado en Chromium, reforzado para tu privacidad."
       },
       "fast": {
         "title": "Rápido",
-        "body": "Se abre al instante y no se interpone en tu camino."
+        "body": "Creado para macOS con Swift y AppKit."
       },
       "private": {
         "title": "Privado",
-        "body": "Sin IA y sin rastreo."
+        "body": "Cero rastreo, sin telemetría y sin IA integrada."
       },
       "languages": {
         "title": "Multilingüe",
@@ -43,19 +43,19 @@
       },
       "verticalTabs": {
         "title": "Pestañas verticales",
-        "body": "Las pestañas están en una barra lateral que se oculta cuando quieres ver toda la página."
+        "body": "Ten tus pestañas en una barra lateral que se oculta cuando necesitas espacio."
       },
       "spaces": {
         "title": "Spaces",
-        "body": "Mantén separados el trabajo, lo personal y tus proyectos, cada uno con sus propias pestañas e inicios de sesión."
+        "body": "Separa la navegación del trabajo y la personal, cada una con sus propias pestañas e inicios de sesión."
       },
       "peek": {
         "title": "Peek",
-        "body": "Haz clic en un enlace con Mayúsculas pulsada para verlo sobre la página en la que estás."
+        "body": "Haz clic en un enlace con Mayúsculas pulsada para verlo sin salir de la página."
       },
       "splitView": {
         "title": "Vista dividida",
-        "body": "Pon dos pestañas una junto a otra en la misma ventana."
+        "body": "Mira dos pestañas una junto a otra en la misma ventana."
       }
     }
   },

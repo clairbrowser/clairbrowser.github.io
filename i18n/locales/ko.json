@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair는 Mac용 무료 오픈 소스 웹 브라우저입니다. Spaces, Peek, 분할 뷰를 갖추었고 AI도 추적도 없습니다.",
+    "description": "Clair는 Mac용 오픈 소스 브라우저입니다. Spaces, Peek, 분할 뷰를 갖추었고 AI도 추적도 없습니다.",
     "title": "Clair Browser"
   },
   "nav": {
@@ -18,24 +18,24 @@
   "home": {
     "headline": "새로운 나만의 {mark}에{break}오신 걸 환영합니다.",
     "headlineMark": "공간",
-    "lede": "Clair는 Mac용 무료 오픈 소스 웹 브라우저입니다.",
+    "lede": "Clair는 Mac용 오픈 소스 브라우저입니다.",
     "source": "소스 보기",
     "license": "GPLv3",
     "requirements": "macOS 15.6 이상 (Apple 실리콘)",
     "stageAlt": "페이지 옆 사이드바에 탭이 있는 Clair의 창.",
     "featuresHeading": "기능",
     "features": {
-      "native": {
-        "title": "네이티브",
-        "body": "Swift와 AppKit으로 macOS를 위해 만들었습니다."
+      "chromium": {
+        "title": "Chromium",
+        "body": "Chromium 기반에 개인정보 보호를 강화했습니다."
       },
       "fast": {
         "title": "빠른 속도",
-        "body": "빠르게 실행되고 작업을 방해하지 않습니다."
+        "body": "Swift와 AppKit으로 macOS를 위해 만들었습니다."
       },
       "private": {
         "title": "개인정보 보호",
-        "body": "AI도 추적도 없습니다."
+        "body": "추적 없음, 원격 측정 없음, 내장 AI 없음."
       },
       "languages": {
         "title": "다국어 지원",
@@ -43,19 +43,19 @@
       },
       "verticalTabs": {
         "title": "세로 탭",
-        "body": "탭은 사이드바에 놓이고, 페이지 전체를 보고 싶을 때는 숨겨집니다."
+        "body": "탭을 사이드바에 두고, 공간이 필요할 때는 숨기세요."
       },
       "spaces": {
         "title": "Spaces",
-        "body": "업무, 개인, 프로젝트를 나누어 각각 고유한 탭과 로그인으로 사용하세요."
+        "body": "업무와 개인 브라우징을 나누어 각각 고유한 탭과 로그인으로 사용하세요."
       },
       "peek": {
         "title": "Peek",
-        "body": "Shift 키를 누른 채 링크를 클릭하면 지금 보고 있는 페이지 위에서 미리 볼 수 있습니다."
+        "body": "Shift 키를 누른 채 링크를 클릭하면 페이지를 떠나지 않고 미리 볼 수 있습니다."
       },
       "splitView": {
         "title": "분할 뷰",
-        "body": "한 창에서 두 탭을 나란히 놓으세요."
+        "body": "같은 창에서 두 탭을 나란히 보세요."
       }
     }
   },
