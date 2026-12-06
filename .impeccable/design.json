@@ -310,7 +310,7 @@
       {
         "name": "rise",
         "value": "0.8s ease-out-expo, from opacity 0, translateY(0.75rem), blur(6px); staggered 120ms",
-        "purpose": "The landing headline, lede, buttons and stage on load, once."
+        "purpose": "The landing headline, lede, buttons, and stage on load, once."
       },
       {
         "name": "swipe",
@@ -324,12 +324,12 @@
       },
       {
         "name": "page-transition",
-        "value": "opacity, transform and filter 0.3s ease-out-expo; leave to translateY(-0.5rem) blur(6px), enter from translateY(0.75rem) blur(6px); out-in",
+        "value": "opacity, transform, and filter 0.3s ease-out-expo; leave to translateY(-0.5rem) blur(6px), enter from translateY(0.75rem) blur(6px); out-in",
         "purpose": "One page leaving upward and the next rising in."
       },
       {
         "name": "icon-part",
-        "value": "transform, translate, scale and rotate 0.5s ease-out-expo, about the part's own centre",
+        "value": "transform, translate, scale, and rotate 0.5s ease-out-expo, about the part's own centre",
         "purpose": "The moving parts of a feature icon while its item is hovered."
       },
       {
@@ -444,13 +444,13 @@
   ],
   "narrative": {
     "northStar": "The Icon Tile",
-    "overview": "Every colour on the site comes from Clair's app icon. The cabbit's lilac fur is the ground, the plum of its eyes is the ink, the tile's orange is a highlighter behind one headline word, and the tile's colour field is stretched across the stage as a wallpaper. Nothing else is coloured. The layout is a one-screen Mac-app page, as the owner asked: a centred headline, a stage, eight short features, a download.\n\nThe type is the system font in bold, tight display sizes. Controls are large rounded rectangles filled with plum or with a faint plum tint, and there are no outlines, cards or panels. The pages follow the Mac's light or dark appearance through one set of tokens.\n\nThe landing page is centred. The FAQs and the privacy policy are single left-aligned reading columns in the same ground, ink and type.",
+    "overview": "Every colour on the site comes from Clair's app icon. The cabbit's lilac fur is the ground, the plum of its eyes is the ink, the tile's orange is a highlighter behind one headline word, and the tile's colour field is stretched across the stage as a wallpaper. Nothing else is coloured. The layout is a one-screen Mac-app page, as the owner asked: a centred headline, a stage, eight short features, a download.\n\nThe type is the system font in bold, tight display sizes. Controls are large rounded rectangles filled with plum or with a faint plum tint, and there are no outlines, cards, or panels. The pages follow the Mac's light or dark appearance through one set of tokens.\n\nThe landing page is centred. The FAQs and the privacy policy are single left-aligned reading columns in the same ground, ink, and type.",
     "keyCharacteristics": [
       "One ground, one ink at three strengths, one highlighter, one wallpaper.",
       "System font only, weight 700 for everything that is not running copy.",
       "Controls are 3.75rem tall with 1rem corners; the stage has 2.5rem corners.",
       "Two shadows in the whole system: under the solid download button and under the stage's window.",
-      "Motion happens on load, on hover and between pages. Scrolling moves nothing; it only gives the header its backdrop.",
+      "Motion happens on load, on hover, and between pages. Scrolling moves nothing; it only gives the header its backdrop.",
       "Light and dark are the same design with the tokens swapped."
     ],
     "rules": [
@@ -461,7 +461,7 @@
       },
       {
         "name": "The One Word Rule",
-        "body": "The highlighter marks one word in the landing headline. It is not a button colour, a background or a second accent.",
+        "body": "The highlighter marks one word in the landing headline. It is not a button colour, a background, or a second accent.",
         "section": "colors"
       },
       {
@@ -471,7 +471,7 @@
       },
       {
         "name": "The Two Weights Rule",
-        "body": "Headings, labels and captions are 700. Running copy is 400 on the reading pages and 500 on the landing page. No other weights are used.",
+        "body": "Headings, labels, and captions are 700. Running copy is 400 on the reading pages and 500 on the landing page. No other weights are used.",
         "section": "typography"
       },
       {
@@ -481,13 +481,13 @@
       },
       {
         "name": "The Two Shadows Rule",
-        "body": "Only the solid download button and the stage's window cast a shadow. Tinted buttons, badges, the header and reading-page content stay flat.",
+        "body": "Only the solid download button and the stage's window cast a shadow. Tinted buttons, badges, the header, and reading-page content stay flat.",
         "section": "elevation"
       }
     ],
     "dos": [
       "Do take every colour from the tokens in `app/assets/css/main.css`, so that light and dark stay in step.",
-      "Do use weight 700 for headings, labels and captions, and Soft Ink for running copy.",
+      "Do use weight 700 for headings, labels, and captions, and Soft Ink for running copy.",
       "Do keep one solid button per view, and make every other control tinted or unfilled.",
       "Do tell surfaces apart with the ink tints (6% at rest, 10% on hover), and draw rules in the ink at 8%.",
       "Do draw new icons in the existing sets: round caps and joins, 3.5px on a 48px grid or 2.25px on a 24px grid.",

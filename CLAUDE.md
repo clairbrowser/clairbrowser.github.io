@@ -7,12 +7,12 @@ Read `PRODUCT.md` before writing copy or designing a page. It records who the si
 ## How the site works
 
 - GitHub Pages serves files only. `pnpm generate` prerenders every page into `.output/public`, and there is no server at runtime.
-- Pages are in `app/pages/`, and `app/app.vue` sets the document's language, title and description.
-- Every string a visitor reads comes from `i18n/locales/<code>.json`, never from a template. Each of Clair's 13 languages, English included, is served under its own prefix, such as `/en/`, `/ko/` or `/zh-hans/`. They are the languages listed in `docs/native-window.md` in the clair repository. A link always opens in its own language; when the visitor prefers another, the header offers it ("Switch to …", worded in theirs). `/`, and the old unprefixed `/faqs` and `/privacy`, are small pages that `modules/language-entry.ts` writes, which send a visitor to the language they picked last, or else their browser's, or else English. To add a language, add its file and an entry under `i18n.locales` in `nuxt.config.ts`, and check that `matchLanguage` in `app/utils/language.ts` sends that language's browser tags to it: a language with regions or scripts of its own, such as `pt-PT` beside `pt-BR`, needs a rule there. The language list in the footer then links to it, and `pnpm generate` finds its pages through that list. A string added to `en.json` must be added to every other file too.
-- "Clair", "Clair Browser", "Spaces" and "Peek" stay in English in every language: they are names. Clair's own interface isn't translated yet, so when its translations arrive from Crowdin, match the site's wording to them.
-- The site loads no analytics and no tracking. Its one cookie is `locale`, first-party, set only when a visitor clicks a language, to remember it (`app/composables/useLanguagePreference.ts`). Don't add a dependency, module or embed that contacts a third party when a visitor loads a page. Fonts are the one agreed exception, and serving them from the site itself is preferred.
+- Pages are in `app/pages/`, and `app/app.vue` sets the document's language, title, and description.
+- Every string a visitor reads comes from `i18n/locales/<code>.json`, never from a template. Each of Clair's 13 languages, English included, is served under its own prefix, such as `/en/`, `/ko/`, or `/zh-hans/`. They are the languages listed in `docs/native-window.md` in the clair repository. A link always opens in its own language; when the visitor prefers another, the header offers it ("Switch to …", worded in theirs). `/`, and the old unprefixed `/faqs` and `/privacy`, are small pages that `modules/language-entry.ts` writes, which send a visitor to the language they picked last, or else their browser's, or else English. To add a language, add its file and an entry under `i18n.locales` in `nuxt.config.ts`, and check that `matchLanguage` in `app/utils/language.ts` sends that language's browser tags to it: a language with regions or scripts of its own, such as `pt-PT` beside `pt-BR`, needs a rule there. The language list in the footer then links to it, and `pnpm generate` finds its pages through that list. A string added to `en.json` must be added to every other file too.
+- "Clair", "Clair Browser", "Spaces", and "Peek" stay in English in every language: they are names. Clair's own interface isn't translated yet, so when its translations arrive from Crowdin, match the site's wording to them.
+- The site loads no analytics and no tracking. Its one cookie is `locale`, first-party, set only when a visitor clicks a language, to remember it (`app/composables/useLanguagePreference.ts`). Don't add a dependency, module, or embed that contacts a third party when a visitor loads a page. Fonts are the one agreed exception, and serving them from the site itself is preferred.
 - The custom domain is set in the repository's Pages settings, so there is no `CNAME` file.
-- Styling is Tailwind, through its Vite plugin. The palette, the type and the few custom utilities are in `app/assets/css/main.css`; a page or component uses Tailwind classes and has no `<style>` block.
+- Styling is Tailwind, through its Vite plugin. The palette, the type, and the few custom utilities are in `app/assets/css/main.css`; a page or component uses Tailwind classes and has no `<style>` block.
 - Every link to Clair's repository is in `app/utils/clair.ts`. The site names no version: the download button asks GitHub for the latest release when it is clicked, and never before, so a new release needs no change here.
 - The window on the home page shows `app/assets/screenshots/window.png` (or `.jpg`, `.webp`, `.avif`) when that file exists, and a plain pane holding the app icon until then. It must be a real capture of Clair, never a drawing of its interface.
 - The site's one logo is `app/assets/images/logo.svg`, a copy of `resources/icon/logo-large.svg` in the clair repository. `ClairLogo` draws it inline, in the header and on the home page, so it stays sharp on a Retina display. The favicons in `public/` are copies from `resources/icon/` too. Copy them again when the icon changes.
@@ -33,13 +33,14 @@ The package manager is pnpm, pinned in `package.json`. The Node version is pinne
 | `pnpm format:check` | Verify formatting with Oxfmt (read-only)            |
 | `pnpm typecheck`    | Type check with `vue-tsc`                           |
 
-`pnpm lint`, `pnpm format:check`, `pnpm typecheck` and `pnpm generate` are exactly what CI runs. Run them before pushing.
+`pnpm lint`, `pnpm format:check`, `pnpm typecheck`, and `pnpm generate` are exactly what CI runs. Run them before pushing.
 
 ## Code style
 
-- **Oxfmt formats everything**, including the script, template and style of `.vue` files. It is the only formatter. Settings are in `.oxfmtrc.json`.
+- **Oxfmt formats everything**, including the script, template, and style of `.vue` files. It is the only formatter. Settings are in `.oxfmtrc.json`.
 - **ESLint lints**, with the Vue and Nuxt rules from `@nuxt/eslint`. Its stylistic rules are off in `nuxt.config.ts` so the two tools never disagree; don't turn them on.
 - 2-space indent, LF line endings, final newline, no trailing whitespace, as set in `.editorconfig`.
+- **Use the Oxford comma** in English text: "red, green, and blue", never "red, green and blue". This covers the copy in `en.json`, comments, documentation, commit messages, and pull request titles. Other languages follow their own punctuation.
 
 ## Dependencies
 

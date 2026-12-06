@@ -124,9 +124,9 @@ components:
 
 Every colour on the site comes from Clair's app icon. The cabbit's lilac fur is the ground, the plum of its eyes is the ink, the tile's orange is a highlighter behind one headline word, and the tile's colour field is stretched across the stage as a wallpaper. Nothing else is coloured. The layout is a one-screen Mac-app page, as the owner asked: a centred headline, a stage, eight short features, a download.
 
-The type is the system font in bold, tight display sizes. Controls are large rounded rectangles filled with plum or with a faint plum tint, and there are no outlines, cards or panels. The pages follow the Mac's light or dark appearance through one set of tokens.
+The type is the system font in bold, tight display sizes. Controls are large rounded rectangles filled with plum or with a faint plum tint, and there are no outlines, cards, or panels. The pages follow the Mac's light or dark appearance through one set of tokens.
 
-The landing page is centred. The FAQs and the privacy policy are single left-aligned reading columns in the same ground, ink and type.
+The landing page is centred. The FAQs and the privacy policy are single left-aligned reading columns in the same ground, ink, and type.
 
 **Key Characteristics:**
 
@@ -134,7 +134,7 @@ The landing page is centred. The FAQs and the privacy policy are single left-ali
 - System font only, weight 700 for everything that is not running copy.
 - Controls are 3.75rem tall with 1rem corners; the stage has 2.5rem corners.
 - Two shadows in the whole system: under the solid download button and under the stage's window.
-- Motion happens on load, on hover and between pages. Scrolling moves nothing; it only gives the header its backdrop.
+- Motion happens on load, on hover, and between pages. Scrolling moves nothing; it only gives the header its backdrop.
 - Light and dark are the same design with the tokens swapped.
 
 ## Colors
@@ -143,7 +143,7 @@ A pale lilac page with plum text, taken from the app icon. The values are define
 
 ### Primary
 
-- **Plum Ink** (`ink`): all primary text, the solid download button, the licence badge and every icon. In dark appearance it becomes a near-white lilac (`ink-dark`), and the solid button inverts with it.
+- **Plum Ink** (`ink`): all primary text, the solid download button, the licence badge, and every icon. In dark appearance it becomes a near-white lilac (`ink-dark`), and the solid button inverts with it.
 
 ### Secondary
 
@@ -158,15 +158,15 @@ A pale lilac page with plum text, taken from the app icon. The values are define
 
 - **Lilac Ground** (`ground`): the page background, and the text colour on plum fills. Over a blur it is the site's one frosted material: at 80% behind the header once the page scrolls, and at 75% in the stage's empty pane.
 - **Raised Lilac** (`raised`): defined for a surface lifted above the ground. No shipped page uses it yet.
-- **Soft Ink** (`ink-soft`): ledes, feature descriptions and body copy on the reading pages.
-- **Faint Ink** (`ink-faint`): the requirements line and its Mac icon, the "updated" line and its document icon, list markers and the FAQ marker while its item is closed.
+- **Soft Ink** (`ink-soft`): ledes, feature descriptions, and body copy on the reading pages.
+- **Faint Ink** (`ink-faint`): the requirements line and its Mac icon, the "updated" line and its document icon, list markers, and the FAQ marker while its item is closed.
 - **Ink tints**: the ink at 6% fills quiet buttons, at 8% draws the 2px rules, and at 10% is the hover fill for quiet buttons. The closing wordmark is the ink at 9%.
 
 ### Named Rules
 
 **The Icon Rule.** A colour belongs on the site only if it is in the app icon. New surfaces use the existing tokens, and take no hue from anywhere else.
 
-**The One Word Rule.** The highlighter marks one word in the landing headline. It is not a button colour, a background or a second accent.
+**The One Word Rule.** The highlighter marks one word in the landing headline. It is not a button colour, a background, or a second accent.
 
 **The Wallpaper Rule.** The icon's colour field appears in one place, the stage. It is the only colour gradient on the site.
 
@@ -190,7 +190,7 @@ A pale lilac page with plum text, taken from the app icon. The values are define
 
 ### Named Rules
 
-**The Two Weights Rule.** Headings, labels and captions are 700. Running copy is 400 on the reading pages and 500 on the landing page. No other weights are used.
+**The Two Weights Rule.** Headings, labels, and captions are 700. Running copy is 400 on the reading pages and 500 on the landing page. No other weights are used.
 
 **The Wrap Rule.** Headings wrap balanced and paragraphs wrap pretty. This is set once in the base layer.
 
@@ -198,11 +198,11 @@ A pale lilac page with plum text, taken from the app icon. The values are define
 
 Each page is a column: header, main, footer, at least the height of the viewport. The header stays at the top of the window as the page scrolls. Gutters are 1.5rem, and 2rem from 640px up; the landing page widens them to 9rem from 1280px up.
 
-The landing page is centred and narrows as it goes down: the header runs up to 112rem, the stage up to 80rem, the features up to 72rem and the headline block up to 64rem. The stage is 2:1 from 640px up and 5:3 below. The features are a grid of four columns from 1024px, two from 640px and one below, with 2rem between columns and 4rem between rows (3rem below 640px). Sections are 5rem to 7rem apart.
+The landing page is centred and narrows as it goes down: the header runs up to 112rem, the stage up to 80rem, the features up to 72rem, and the headline block up to 64rem. The stage is 2:1 from 640px up and 5:3 below. The features are a grid of four columns from 1024px, two from 640px, and one below, with 2rem between columns and 4rem between rows (3rem below 640px). Sections are 5rem to 7rem apart.
 
 The reading pages are one left-aligned column of 48rem, with the title 5rem below the header from 640px up and 2rem below. The privacy policy's closing section starts 4rem below its lead.
 
-Below 640px the header keeps the icon, the name and an icon-only FAQs button with a tinted fill. The header's download button and the "View source" button are hidden, leaving one centred download button under the headline, with the requirements line beneath it. The header's Source link appears from 1024px.
+Below 640px the header keeps the icon, the name, and an icon-only FAQs button with a tinted fill. The header's download button and the "View source" button are hidden, leaving one centred download button under the headline, with the requirements line beneath it. The header's Source link appears from 1024px.
 
 ## Elevation & Depth
 
@@ -217,7 +217,7 @@ One thing floats without a shadow: the header. Once the page has scrolled more t
 
 ### Named Rules
 
-**The Two Shadows Rule.** Only the solid download button and the stage's window cast a shadow. Tinted buttons, badges, the header and reading-page content stay flat.
+**The Two Shadows Rule.** Only the solid download button and the stage's window cast a shadow. Tinted buttons, badges, the header, and reading-page content stay flat.
 
 ## Shapes
 
@@ -225,7 +225,7 @@ Rounded rectangles throughout, with the radius following the size of the thing: 
 
 There are no outlines on controls. The only lines are the 2px rules in the ink at 8% between FAQ items, and the 1px hairline under the header once the page scrolls.
 
-Icons are drawn for the site with round caps and joins in one stroke weight per set: feature icons on a 48px grid with a 3.5px stroke, interface icons on a 24px grid with a 2.25px stroke. One part of an icon may be filled to mark the current item, as in the tabs, Spaces and split-tabs icons. Detail inside a shape may drop to 1.75px, as in the FAQs and Mac icons. The interface set holds FAQs, code, GitHub, back, Mac, document and lock. The FAQ marker is drawn in its own item. The GitHub mark is the one borrowed shape; the Mac icon is drawn after the Finder's face.
+Icons are drawn for the site with round caps and joins in one stroke weight per set: feature icons on a 48px grid with a 3.5px stroke, interface icons on a 24px grid with a 2.25px stroke. One part of an icon may be filled to mark the current item, as in the tabs, Spaces, and split-tabs icons. Detail inside a shape may drop to 1.75px, as in the FAQs and Mac icons. The interface set holds FAQs, code, GitHub, back, Mac, document, and lock. The FAQ marker is drawn in its own item. The GitHub mark is the one borrowed shape; the Mac icon is drawn after the Finder's face.
 
 The app icon and logo are the owner's artwork. The site's one logo is `app/assets/images/logo.svg`, the icon's fully detailed drawing, which the `ClairLogo` component draws inline so it stays sharp at any resolution. Use it, and never redraw it.
 
@@ -246,15 +246,15 @@ Large and plain, with an icon before the label.
 
 ### Navigation
 
-- **Header:** the 40px app icon and the name on the left; FAQs, Source and the tinted download on the right. Header links are the height and shape of buttons, with no fill until hover (the ink at 6%). The header is sticky, and takes its frosted backdrop and hairline once the page scrolls (see Elevation & Depth).
+- **Header:** the 40px app icon and the name on the left; FAQs, Source, and the tinted download on the right. Header links are the height and shape of buttons, with no fill until hover (the ink at 6%). The header is sticky, and takes its frosted backdrop and hairline once the page scrolls (see Elevation & Depth).
 - **Back arrow:** away from the landing page, hovering or focusing the icon and name swaps the app icon for the back arrow. Over 300ms on the ease-out-expo curve the icon slides out to the left, narrowing and fading, while the arrow comes in from the right at 2rem with its blur clearing. On the landing page the icon does not move.
 - **Footer:** the ghost wordmark alone (see Ghost wordmark).
 - **Text link:** inside running copy, weight 600 with a 0.1em underline in the ink at 30%, offset 0.2em. The underline becomes full ink on hover.
-- **Links that leave the site:** links to GitHub and Wikipedia, in the header, the "View source" button and running copy, open in a new tab. Links between the site's pages, email links and the download button stay in the same tab. An outgoing link carries no extra icon or styling.
+- **Links that leave the site:** links to GitHub and Wikipedia, in the header, the "View source" button, and running copy, open in a new tab. Links between the site's pages, email links, and the download button stay in the same tab. An outgoing link carries no extra icon or styling.
 
 ### Stage
 
-The stage is the wallpaper in a 2:1 box with 2.5rem corners. A window sits on it, 84% wide, starting 11% from the top and running off the bottom edge. The window holds a real screenshot of Clair when `app/assets/screenshots/window.*` exists. Until then it is a frosted pane (the ground at 75% over a blur) holding only the app icon.
+The stage is the wallpaper in a 2:1 box with 2.5rem corners. A window sits on it, 84% wide, starting 11% from the top, and running off the bottom edge. The window holds a real screenshot of Clair when `app/assets/screenshots/window.*` exists. Until then it is a frosted pane (the ground at 75% over a blur) holding only the app icon.
 
 ### Requirements line
 
@@ -280,7 +280,7 @@ The name, closing every page: weight 700 at `clamp(9rem, 36vw, 34rem)`, in the i
 
 ### Load motion
 
-On the landing page the headline, lede, buttons and stage rise in once, 120ms apart: 0.75rem of travel, a 6px blur clearing, and a fade, over 800ms on the ease-out-expo curve.
+On the landing page the headline, lede, buttons, and stage rise in once, 120ms apart: 0.75rem of travel, a 6px blur clearing, and a fade, over 800ms on the ease-out-expo curve.
 
 ### Page transition
 
@@ -295,7 +295,7 @@ When the visitor prefers reduced motion the load animations do not run, the FAQ 
 ### Do:
 
 - **Do** take every colour from the tokens in `app/assets/css/main.css`, so that light and dark stay in step.
-- **Do** use weight 700 for headings, labels and captions, and Soft Ink for running copy.
+- **Do** use weight 700 for headings, labels, and captions, and Soft Ink for running copy.
 - **Do** keep one solid button per view, and make every other control tinted or unfilled.
 - **Do** tell surfaces apart with the ink tints (6% at rest, 10% on hover), and draw rules in the ink at 8%.
 - **Do** draw new icons in the existing sets: round caps and joins, 3.5px on a 48px grid or 2.25px on a 24px grid.

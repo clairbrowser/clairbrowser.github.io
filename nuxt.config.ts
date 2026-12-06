@@ -8,7 +8,7 @@ export default defineNuxtConfig({
 
   // The icon is Clair's own, copied from resources/icon/ in the clair repository.
   app: {
-    // Moving between the home page, the FAQs and the privacy policy fades one
+    // Moving between the home page, the FAQs, and the privacy policy fades one
     // page out and the next in. The styles are in main.css.
     pageTransition: { name: "page", mode: "out-in" },
     head: {

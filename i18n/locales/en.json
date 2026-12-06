@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair is a free and open source web browser for Mac, with Spaces, Peek and split view, and with no AI and no tracking.",
+    "description": "Clair is a free and open source web browser for Mac, with Spaces, Peek, and split view, and with no AI and no tracking.",
     "title": "Clair Browser"
   },
   "nav": {
@@ -61,7 +61,7 @@
   },
   "faqs": {
     "title": "FAQs",
-    "description": "Answers about Clair: what is planned, how to report a bug or a vulnerability, what Clair collects and how it is developed.",
+    "description": "Answers about Clair: what is planned, how to report a bug or a vulnerability, what Clair collects, and how it is developed.",
     "updated": "Updated December 2026",
     "planned": {
       "question": "What other features are planned?",
@@ -112,7 +112,7 @@
     "description": "Clair collects no data and no personal information.",
     "updated": "Updated December 2026",
     "lead": "Clair collects no data and no personal information.",
-    "detail": "Clair has no telemetry, no analytics, no accounts and no AI features. Nothing about you or your browsing is sent to us.",
+    "detail": "Clair has no telemetry, no analytics, no accounts, and no AI features. Nothing about you or your browsing is sent to us.",
     "questions": {
       "heading": "Have questions?",
       "body": "If you have any questions or suggestions regarding this privacy policy, do not hesitate to {contact}.",
