@@ -16,7 +16,11 @@ export function matchLanguage(
 ): string | undefined {
   const traditionalRegions = ["tw", "hk", "mo"];
   for (const tag of tags) {
-    const parts = tag.toLowerCase().replace(/_/g, "-").split("-");
+    // Only the subtags before an extension or private-use part (-u-, -x-…)
+    // name a script or a region.
+    const all = tag.toLowerCase().replace(/_/g, "-").split("-");
+    const singleton = all.findIndex((part, index) => index > 0 && part.length === 1);
+    const parts = singleton === -1 ? all : all.slice(0, singleton);
     const base = parts[0];
     let wanted: string | undefined;
     if (base === "zh") {
