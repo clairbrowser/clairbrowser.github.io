@@ -35,7 +35,12 @@ function entryPage(path: string, locales: EntryLocale[], baseUrl: string) {
   var locales = ${JSON.stringify(locales)};
   var match = ${String(matchLanguage)};
   var found = document.cookie.match(/(?:^|;\\s*)${COOKIE}=([^;]*)/);
-  var code = found && decodeURIComponent(found[1]);
+  var code = null;
+  try {
+    code = found && decodeURIComponent(found[1]);
+  } catch (error) {
+    // A cookie that isn't valid percent-encoding counts as no choice.
+  }
   if (!locales.some(function (locale) { return locale.code === code; })) {
     code = match(navigator.languages || [navigator.language], locales) || ${JSON.stringify(FALLBACK)};
   }

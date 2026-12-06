@@ -4,7 +4,8 @@
 // (openspec/specs/localization in the clair repository):
 //
 // - a region the site lacks falls back to the language: fr-CA reads French;
-// - Chinese goes by script: zh-CN reads Simplified, zh-TW Traditional;
+// - Chinese goes by script: zh-Hans-TW reads Simplified, zh-Hant Traditional,
+//   and only a tag without a script goes by region (zh-TW Traditional);
 // - Portuguese is Brazilian only: pt-PT matches nothing.
 //
 // It stays self-contained, with no imports and nothing from outside its body,
@@ -13,13 +14,15 @@ export function matchLanguage(
   tags: readonly string[],
   locales: readonly { code: string; language: string }[],
 ): string | undefined {
-  const traditional = ["hant", "tw", "hk", "mo"];
+  const traditionalRegions = ["tw", "hk", "mo"];
   for (const tag of tags) {
     const parts = tag.toLowerCase().replace(/_/g, "-").split("-");
     const base = parts[0];
     let wanted: string | undefined;
     if (base === "zh") {
-      wanted = parts.slice(1).some((part) => traditional.includes(part)) ? "zh-hant" : "zh-hans";
+      const script = parts.find((part) => part === "hans" || part === "hant");
+      const traditional = script ? script === "hant" : parts.some((part) => traditionalRegions.includes(part));
+      wanted = traditional ? "zh-hant" : "zh-hans";
     } else if (base === "pt") {
       wanted = parts.length === 1 || parts.includes("br") ? "pt-br" : undefined;
     } else {
