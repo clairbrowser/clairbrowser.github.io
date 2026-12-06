@@ -8,11 +8,11 @@ web
 
 ## Stack
 
-Nuxt, chosen by the owner in preference to Astro. The site is statically generated and served by GitHub Pages from `clairbrowser/clairbrowser.github.io`, at `clairbrowser.com`, so there is no server: when more languages are added, each lives at its own URL, and nothing can be negotiated per request.
+Nuxt, chosen by the owner in preference to Astro. The site is statically generated and served by GitHub Pages from `clairbrowser/clairbrowser.github.io`, at `clairbrowser.com`, so there is no server: each language lives at its own URL, and nothing can be negotiated per request.
 
 ## Users
 
-Mac users choosing a daily browser. They want a browser built for the Mac that is free and open source, has no AI and no tracking, and organises tabs in a sidebar with Spaces, Peek and split tabs.
+Mac users choosing a daily browser. They want a browser built for the Mac that is free and open source, has no AI and no tracking, and organises tabs in a sidebar with Spaces, Peek and split view.
 
 ## Product Purpose
 
@@ -34,7 +34,7 @@ The site's one-line description is "Clair is a free and open source web browser 
 - **Vertical tabs.** Tabs sit in a sidebar that hides when you want the whole page.
 - **Spaces.** Keep work, personal, and projects apart, each with its own tabs and logins.
 - **Peek.** Shift-click a link to preview it over the page you're on.
-- **Split tabs.** Put two tabs side by side in one window.
+- **Split view.** Put two tabs side by side in one window.
 
 The FAQs add that Clair does not collect or transfer personal information off the Mac, and the privacy policy says Clair collects no data and no personal information.
 
@@ -47,15 +47,11 @@ The FAQs add that Clair does not collect or transfer personal information off th
 
 **Requirements to state at the download:** Apple Silicon only, macOS 15.6 or later.
 
-**Languages:** English only for now. The owner wants the site able to support more languages later, so build it so that adding one does not mean restructuring; which languages come next is undecided.
+**Languages:** English and Clair's 12 other languages (French, Spanish, German, Italian, Japanese, Korean, Dutch, Polish, Russian, Simplified Chinese, Traditional Chinese, Brazilian Portuguese), each at its own URL. Adding one must not mean restructuring.
 
 **No analytics or tracking on the site:** the site itself loads no analytics and no tracking of any kind.
 
 **Third-party resources:** resources that are not analytics or tracking, such as fonts from a CDN, are allowed.
-
-**Open decisions:**
-
-- Which languages follow English.
 
 ## Brand Commitments
 

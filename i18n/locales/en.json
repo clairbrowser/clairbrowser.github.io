@@ -1,16 +1,19 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair is a free and open source web browser for Mac, with Spaces, Peek and split tabs, and with no AI and no tracking.",
+    "description": "Clair is a free and open source web browser for Mac, with Spaces, Peek and split view, and with no AI and no tracking.",
     "title": "Clair Browser"
   },
   "nav": {
     "label": "Site",
     "home": "Clair home",
     "faqs": "FAQs",
-    "source": "Source",
     "download": "Download for Mac",
-    "back": "Back to Clair's home page"
+    "back": "Back to Clair's home page",
+    "switchTo": "Switch to English"
+  },
+  "footer": {
+    "languages": "Language"
   },
   "home": {
     "headline": "Welcome to your{break}new {mark}.",
@@ -50,8 +53,8 @@
         "title": "Peek",
         "body": "Shift-click a link to preview it over the page you're on."
       },
-      "splitTabs": {
-        "title": "Split tabs",
+      "splitView": {
+        "title": "Split view",
         "body": "Put two tabs side by side in one window."
       }
     }

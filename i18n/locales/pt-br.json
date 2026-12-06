@@ -1,0 +1,122 @@
+{
+  "site": {
+    "name": "Clair",
+    "description": "Clair é um navegador gratuito e de código aberto para Mac, com Spaces, Peek e visualização dividida, sem IA e sem rastreamento.",
+    "title": "Clair Browser"
+  },
+  "nav": {
+    "label": "Site",
+    "home": "Início do Clair",
+    "faqs": "Perguntas frequentes",
+    "download": "Baixar para Mac",
+    "back": "Voltar para a página inicial do Clair",
+    "switchTo": "Mudar para português"
+  },
+  "footer": {
+    "languages": "Idioma"
+  },
+  "home": {
+    "headline": "Boas-vindas ao seu{break}novo {mark}.",
+    "headlineMark": "lar",
+    "lede": "Clair é um navegador gratuito e de código aberto para Mac.",
+    "source": "Ver código",
+    "license": "GPLv3",
+    "requirements": "macOS 15.6 ou posterior (Apple Silicon)",
+    "stageAlt": "A janela do Clair, com as guias em uma barra lateral ao lado da página.",
+    "featuresHeading": "Recursos",
+    "features": {
+      "native": {
+        "title": "Nativo",
+        "body": "Feito para o macOS com Swift e AppKit."
+      },
+      "fast": {
+        "title": "Rápido",
+        "body": "Abre num instante e não atrapalha."
+      },
+      "private": {
+        "title": "Privado",
+        "body": "Sem IA e sem rastreamento."
+      },
+      "languages": {
+        "title": "Multilíngue",
+        "body": "Disponível em 12 idiomas, com mais a caminho."
+      },
+      "verticalTabs": {
+        "title": "Guias verticais",
+        "body": "As guias ficam em uma barra lateral que se esconde quando você quer ver a página inteira."
+      },
+      "spaces": {
+        "title": "Spaces",
+        "body": "Mantenha trabalho, vida pessoal e projetos separados, cada um com suas próprias guias e logins."
+      },
+      "peek": {
+        "title": "Peek",
+        "body": "Clique em um link com a tecla Shift pressionada para vê-lo por cima da página atual."
+      },
+      "splitView": {
+        "title": "Visualização dividida",
+        "body": "Coloque duas guias lado a lado na mesma janela."
+      }
+    }
+  },
+  "faqs": {
+    "title": "Perguntas frequentes",
+    "description": "Respostas sobre o Clair: o que está planejado, como relatar um bug ou uma vulnerabilidade, o que o Clair coleta e como ele é desenvolvido.",
+    "updated": "Atualizado em dezembro de 2026",
+    "planned": {
+      "question": "Que outros recursos estão planejados?",
+      "items": {
+        "sync": "Sincronização de guias pelo iCloud",
+        "theme": "Uma cor de tema própria para cada Space",
+        "groups": "Grupos de guias automáticos",
+        "sendTo": "Um app “Enviar para o Clair” para o seu celular",
+        "widevine": "Suporte a DRM Widevine",
+        "languages": "Mais idiomas"
+      }
+    },
+    "bug": {
+      "question": "O que fazer se eu encontrar um bug?",
+      "answer": "Relate qualquer problema que você tiver com o Clair {email}.",
+      "email": "enviando um e-mail para nós"
+    },
+    "security": {
+      "question": "Como relatar uma vulnerabilidade de segurança?",
+      "answer": "Se você pesquisa segurança e encontrou uma vulnerabilidade no Clair, {advisory} em vez de abrir uma issue pública, e vamos trabalhar com você para resolvê-la. A {policy} tem todos os detalhes.",
+      "advisory": "abra um aviso privado no GitHub",
+      "policy": "política de segurança"
+    },
+    "developed": {
+      "question": "Como o Clair é desenvolvido?",
+      "answer": "Cada recurso começa como um requisito detalhado no {openspec}. O Clair é construído a partir desses requisitos e testado com base neles, com testes unitários e com testes que controlam o navegador em execução. As principais decisões de arquitetura ficam registradas em {adrs}.",
+      "openspec": "OpenSpec",
+      "adrs": "ADRs"
+    },
+    "mascot": {
+      "question": "Que animal é o mascote do Clair?",
+      "answer": "Clair é um {cabbit}, uma criatura mítica que é metade gato e metade coelho.",
+      "cabbit": "cabbit"
+    },
+    "data": {
+      "question": "O Clair coleta algum dado?",
+      "answer": "Não. O Clair não coleta suas informações pessoais nem as transfere para fora do seu Mac. Veja a {policy}.",
+      "policy": "política de privacidade"
+    },
+    "more": {
+      "question": "Ainda tem dúvidas?",
+      "answer": "Se tiver qualquer outra pergunta, é só {contact}.",
+      "contact": "falar com a gente"
+    }
+  },
+  "privacy": {
+    "title": "Política de privacidade",
+    "description": "O Clair não coleta nenhum dado nem nenhuma informação pessoal.",
+    "updated": "Atualizada em dezembro de 2026",
+    "lead": "O Clair não coleta nenhum dado nem nenhuma informação pessoal.",
+    "detail": "O Clair não tem telemetria, nem análises, nem contas, nem recursos de IA. Nada sobre você ou sobre sua navegação é enviado para nós.",
+    "questions": {
+      "heading": "Tem dúvidas?",
+      "body": "Se tiver qualquer pergunta ou sugestão sobre esta política de privacidade, é só {contact}.",
+      "contact": "falar com a gente"
+    }
+  }
+}

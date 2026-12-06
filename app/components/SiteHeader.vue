@@ -1,8 +1,40 @@
 <!-- The header stays at the top of the window. Away from the home page, the
      logo turns into a back arrow under the pointer. -->
 <script setup lang="ts">
+import type { Locale } from "vue-i18n";
+
 const route = useRoute();
 const localePath = useLocalePath();
+const switchLocalePath = useSwitchLocalePath();
+const { t, locale, locales, loadLocaleMessages } = useI18n();
+const { preferred, remember } = useLanguagePreference();
+
+// When the page is in another language than the visitor's, a link offers
+// theirs, worded in theirs. Its strings are loaded first, so it appears only
+// once it can be read. On a wide window it reads as a sentence ("Switch to
+// English"); on a narrower one, the globe and the language's own name; on the
+// narrowest phones, the globe alone, with the sentence as its label.
+const offer = ref<{ code: Locale; language: string; name: string; label: string }>();
+watch(
+  [preferred, locale],
+  async ([code, current]) => {
+    const target = locales.value.find((item) => item.code === code);
+    if (!code || code === current || !target) {
+      offer.value = undefined;
+      return;
+    }
+    await loadLocaleMessages(code);
+    if (preferred.value !== code || locale.value === code) return;
+    offer.value = {
+      code,
+      language: target.language ?? code,
+      // Narrower windows show only the language's name, without its region.
+      name: (target.name ?? code).replace(/\s*\(.*\)$/, ""),
+      label: t("nav.switchTo", {}, { locale: code }),
+    };
+  },
+  { immediate: true },
+);
 
 const isHome = computed(() => route.path.replace(/\/$/, "") === localePath("/").replace(/\/$/, ""));
 
@@ -31,7 +63,7 @@ onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
       <NuxtLink
         :to="localePath('/')"
         :aria-label="isHome ? $t('nav.home') : $t('nav.back')"
-        class="group -m-1.5 flex items-center gap-3 rounded-2xl p-1.5"
+        class="group -m-1.5 flex shrink-0 items-center gap-3 rounded-2xl p-1.5"
       >
         <span class="relative size-10 overflow-hidden rounded-[0.5625rem]">
           <ClairLogo
@@ -51,25 +83,36 @@ onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
         <span class="text-2xl font-bold">{{ $t("site.name") }}</span>
       </NuxtLink>
 
-      <nav :aria-label="$t('nav.label')" class="flex items-center sm:gap-1.5">
+      <nav :aria-label="$t('nav.label')" class="flex min-w-0 items-center sm:gap-1.5">
+        <Transition
+          enter-from-class="opacity-0 blur-xs"
+          enter-active-class="transition duration-500 ease-out-expo"
+          leave-to-class="opacity-0"
+          leave-active-class="transition duration-200"
+        >
+          <NuxtLink
+            v-if="offer"
+            :to="switchLocalePath(offer.code)"
+            :lang="offer.language"
+            :hreflang="offer.language"
+            :aria-label="offer.label"
+            class="inline-flex h-15 min-w-0 items-center gap-2.5 rounded-2xl px-3 text-lg font-bold whitespace-nowrap transition duration-300 hover:bg-ink/6 sm:px-5"
+            @click="remember(offer.code)"
+          >
+            <UiIcon name="globe" class="size-6 shrink-0" />
+            <span class="truncate max-[22.5rem]:hidden lg:hidden">{{ offer.name }}</span>
+            <span class="max-lg:hidden">{{ offer.label }}</span>
+          </NuxtLink>
+        </Transition>
         <NuxtLink
           :to="localePath('/faqs')"
           :aria-label="$t('nav.faqs')"
-          class="inline-flex h-15 items-center gap-2.5 rounded-2xl px-5 text-lg font-bold transition duration-300 hover:bg-ink/6 max-sm:bg-ink/6"
+          class="inline-flex h-15 items-center gap-2.5 rounded-2xl px-5 text-lg font-bold whitespace-nowrap transition duration-300 hover:bg-ink/6 max-lg:bg-ink/6"
         >
           <UiIcon name="faqs" class="size-6" />
-          <span class="max-sm:hidden">{{ $t("nav.faqs") }}</span>
+          <span class="max-lg:hidden">{{ $t("nav.faqs") }}</span>
         </NuxtLink>
-        <a
-          :href="clair.repo"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex h-15 items-center gap-2.5 rounded-2xl px-5 text-lg font-bold transition duration-300 hover:bg-ink/6 max-lg:hidden"
-        >
-          <UiIcon name="github" class="size-6" />
-          {{ $t("nav.source") }}
-        </a>
-        <DownloadButton variant="tinted" class="max-sm:hidden sm:ml-3.5" />
+        <DownloadButton variant="tinted" class="max-md:hidden md:ml-3.5" />
       </nav>
     </div>
   </header>

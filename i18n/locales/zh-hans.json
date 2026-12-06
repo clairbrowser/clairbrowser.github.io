@@ -1,0 +1,122 @@
+{
+  "site": {
+    "name": "Clair",
+    "description": "Clair 是一款免费开源的 Mac 网页浏览器，支持 Spaces、Peek 和拆分视图，没有 AI，也没有跟踪。",
+    "title": "Clair Browser"
+  },
+  "nav": {
+    "label": "网站",
+    "home": "Clair 首页",
+    "faqs": "常见问题",
+    "download": "下载 Mac 版",
+    "back": "返回 Clair 首页",
+    "switchTo": "切换到简体中文"
+  },
+  "footer": {
+    "languages": "语言"
+  },
+  "home": {
+    "headline": "欢迎来到你的{break}新{mark}。",
+    "headlineMark": "家",
+    "lede": "Clair 是一款免费开源的 Mac 网页浏览器。",
+    "source": "查看源代码",
+    "license": "GPLv3",
+    "requirements": "macOS 15.6 或更高版本（Apple 芯片）",
+    "stageAlt": "Clair 的窗口，标签页位于页面旁的边栏中。",
+    "featuresHeading": "功能",
+    "features": {
+      "native": {
+        "title": "原生",
+        "body": "使用 Swift 和 AppKit 为 macOS 打造。"
+      },
+      "fast": {
+        "title": "快速",
+        "body": "启动迅速，从不碍事。"
+      },
+      "private": {
+        "title": "私密",
+        "body": "没有 AI，也没有跟踪。"
+      },
+      "languages": {
+        "title": "多语言",
+        "body": "支持 12 种语言，更多语言即将推出。"
+      },
+      "verticalTabs": {
+        "title": "垂直标签页",
+        "body": "标签页位于边栏中，想看完整页面时边栏会自动隐藏。"
+      },
+      "spaces": {
+        "title": "Spaces",
+        "body": "将工作、个人和项目分开，每个都有自己的标签页和登录状态。"
+      },
+      "peek": {
+        "title": "Peek",
+        "body": "按住 Shift 键点按链接，即可在当前页面上方预览。"
+      },
+      "splitView": {
+        "title": "拆分视图",
+        "body": "在同一个窗口中并排显示两个标签页。"
+      }
+    }
+  },
+  "faqs": {
+    "title": "常见问题",
+    "description": "关于 Clair 的解答：未来计划、如何报告错误或漏洞、Clair 收集什么，以及它是如何开发的。",
+    "updated": "更新于 2026 年 12 月",
+    "planned": {
+      "question": "还计划推出哪些功能？",
+      "items": {
+        "sync": "通过 iCloud 同步标签页",
+        "theme": "为每个 Space 自定义主题颜色",
+        "groups": "自动标签页分组",
+        "sendTo": "手机上的“发送到 Clair” App",
+        "widevine": "支持 Widevine DRM",
+        "languages": "更多语言"
+      }
+    },
+    "bug": {
+      "question": "遇到错误该怎么办？",
+      "answer": "如果你在使用 Clair 时遇到任何问题，请{email}告诉我们。",
+      "email": "发送电子邮件"
+    },
+    "security": {
+      "question": "如何报告安全漏洞？",
+      "answer": "如果你是安全研究人员，并在 Clair 中发现了漏洞，请{advisory}，不要公开提交 issue，我们会与你一起解决问题。详情请参阅{policy}。",
+      "advisory": "在 GitHub 上提交私密安全公告",
+      "policy": "安全策略"
+    },
+    "developed": {
+      "question": "Clair 是如何开发的？",
+      "answer": "每项功能都从一份详细的 {openspec} 需求开始。Clair 依据这些需求构建，并以它们为标准进行测试，包括单元测试和操控运行中浏览器的测试。重要的架构决策记录在 {adrs} 中。",
+      "openspec": "OpenSpec",
+      "adrs": "ADR"
+    },
+    "mascot": {
+      "question": "Clair 的吉祥物是什么动物？",
+      "answer": "Clair 是一只{cabbit}，一种半猫半兔的神话生物。",
+      "cabbit": "猫兔"
+    },
+    "data": {
+      "question": "Clair 会收集数据吗？",
+      "answer": "不会。Clair 不会收集你的个人信息，也不会将其传出你的 Mac。请参阅{policy}。",
+      "policy": "隐私政策"
+    },
+    "more": {
+      "question": "还有其他问题？",
+      "answer": "如果你还有其他问题，欢迎随时{contact}。",
+      "contact": "联系我们"
+    }
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "description": "Clair 不收集任何数据，也不收集任何个人信息。",
+    "updated": "更新于 2026 年 12 月",
+    "lead": "Clair 不收集任何数据，也不收集任何个人信息。",
+    "detail": "Clair 没有遥测、没有分析、没有账户，也没有 AI 功能。关于你或你浏览内容的任何信息都不会发送给我们。",
+    "questions": {
+      "heading": "有问题？",
+      "body": "如果你对本隐私政策有任何问题或建议，欢迎随时{contact}。",
+      "contact": "联系我们"
+    }
+  }
+}

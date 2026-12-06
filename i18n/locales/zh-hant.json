@@ -1,0 +1,122 @@
+{
+  "site": {
+    "name": "Clair",
+    "description": "Clair 是一款免費開源的 Mac 網頁瀏覽器，提供 Spaces、Peek 和分割畫面，沒有 AI，也沒有追蹤。",
+    "title": "Clair Browser"
+  },
+  "nav": {
+    "label": "網站",
+    "home": "Clair 首頁",
+    "faqs": "常見問題",
+    "download": "下載 Mac 版",
+    "back": "返回 Clair 首頁",
+    "switchTo": "切換到繁體中文"
+  },
+  "footer": {
+    "languages": "語言"
+  },
+  "home": {
+    "headline": "歡迎來到你的{break}新{mark}。",
+    "headlineMark": "家",
+    "lede": "Clair 是一款免費開源的 Mac 網頁瀏覽器。",
+    "source": "檢視原始碼",
+    "license": "GPLv3",
+    "requirements": "macOS 15.6 或以上版本（Apple 晶片）",
+    "stageAlt": "Clair 的視窗，分頁位於頁面旁的側邊欄。",
+    "featuresHeading": "功能",
+    "features": {
+      "native": {
+        "title": "原生",
+        "body": "使用 Swift 和 AppKit 為 macOS 打造。"
+      },
+      "fast": {
+        "title": "快速",
+        "body": "啟動迅速，從不礙事。"
+      },
+      "private": {
+        "title": "隱私",
+        "body": "沒有 AI，也沒有追蹤。"
+      },
+      "languages": {
+        "title": "多語言",
+        "body": "支援 12 種語言，更多語言即將推出。"
+      },
+      "verticalTabs": {
+        "title": "垂直分頁",
+        "body": "分頁位於側邊欄，想看完整頁面時側邊欄會自動隱藏。"
+      },
+      "spaces": {
+        "title": "Spaces",
+        "body": "將工作、個人和專案分開，每個都有自己的分頁和登入狀態。"
+      },
+      "peek": {
+        "title": "Peek",
+        "body": "按住 Shift 鍵按一下連結，即可在目前頁面上方預覽。"
+      },
+      "splitView": {
+        "title": "分割畫面",
+        "body": "在同一個視窗中並排顯示兩個分頁。"
+      }
+    }
+  },
+  "faqs": {
+    "title": "常見問題",
+    "description": "關於 Clair 的解答：未來計畫、如何回報錯誤或漏洞、Clair 收集什麼，以及它是如何開發的。",
+    "updated": "更新於 2026 年 12 月",
+    "planned": {
+      "question": "還計畫推出哪些功能？",
+      "items": {
+        "sync": "透過 iCloud 同步分頁",
+        "theme": "為每個 Space 自訂主題顏色",
+        "groups": "自動分頁群組",
+        "sendTo": "手機上的「傳送到 Clair」App",
+        "widevine": "支援 Widevine DRM",
+        "languages": "更多語言"
+      }
+    },
+    "bug": {
+      "question": "遇到錯誤該怎麼辦？",
+      "answer": "如果你在使用 Clair 時遇到任何問題，請{email}告訴我們。",
+      "email": "寄送電子郵件"
+    },
+    "security": {
+      "question": "如何回報安全漏洞？",
+      "answer": "如果你是安全研究人員，並在 Clair 中發現了漏洞，請{advisory}，不要公開提交 issue，我們會與你一起解決問題。詳情請參閱{policy}。",
+      "advisory": "在 GitHub 上提交私密安全公告",
+      "policy": "安全政策"
+    },
+    "developed": {
+      "question": "Clair 是如何開發的？",
+      "answer": "每項功能都從一份詳細的 {openspec} 需求開始。Clair 依據這些需求建構，並以它們為標準進行測試，包括單元測試和操控執行中瀏覽器的測試。重要的架構決策記錄在 {adrs} 中。",
+      "openspec": "OpenSpec",
+      "adrs": "ADR"
+    },
+    "mascot": {
+      "question": "Clair 的吉祥物是什麼動物？",
+      "answer": "Clair 是一隻{cabbit}，一種半貓半兔的神話生物。",
+      "cabbit": "貓兔"
+    },
+    "data": {
+      "question": "Clair 會收集資料嗎？",
+      "answer": "不會。Clair 不會收集你的個人資訊，也不會將其傳出你的 Mac。請參閱{policy}。",
+      "policy": "隱私權政策"
+    },
+    "more": {
+      "question": "還有其他問題？",
+      "answer": "如果你還有其他問題，歡迎隨時{contact}。",
+      "contact": "與我們聯絡"
+    }
+  },
+  "privacy": {
+    "title": "隱私權政策",
+    "description": "Clair 不收集任何資料，也不收集任何個人資訊。",
+    "updated": "更新於 2026 年 12 月",
+    "lead": "Clair 不收集任何資料，也不收集任何個人資訊。",
+    "detail": "Clair 沒有遙測、沒有分析、沒有帳號，也沒有 AI 功能。關於你或你瀏覽內容的任何資訊都不會傳送給我們。",
+    "questions": {
+      "heading": "有問題嗎？",
+      "body": "如果你對本隱私權政策有任何問題或建議，歡迎隨時{contact}。",
+      "contact": "與我們聯絡"
+    }
+  }
+}

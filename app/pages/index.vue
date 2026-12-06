@@ -10,7 +10,7 @@ const features: FeatureName[] = [
   "verticalTabs",
   "spaces",
   "peek",
-  "splitTabs",
+  "splitView",
 ];
 </script>
 

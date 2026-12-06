@@ -1,0 +1,122 @@
+{
+  "site": {
+    "name": "Clair",
+    "description": "Clair is een gratis en opensource webbrowser voor de Mac, met Spaces, Peek en gesplitste weergave, zonder AI en zonder tracking.",
+    "title": "Clair Browser"
+  },
+  "nav": {
+    "label": "Website",
+    "home": "Clair-startpagina",
+    "faqs": "FAQ",
+    "download": "Download voor Mac",
+    "back": "Terug naar de startpagina van Clair",
+    "switchTo": "Overschakelen naar Nederlands"
+  },
+  "footer": {
+    "languages": "Taal"
+  },
+  "home": {
+    "headline": "Welkom in je{break}nieuwe {mark}.",
+    "headlineMark": "thuis",
+    "lede": "Clair is een gratis en opensource webbrowser voor de Mac.",
+    "source": "Bekijk de broncode",
+    "license": "GPLv3",
+    "requirements": "macOS 15.6 of nieuwer (Apple Silicon)",
+    "stageAlt": "Het venster van Clair, met tabbladen in een navigatiekolom naast de pagina.",
+    "featuresHeading": "Functies",
+    "features": {
+      "native": {
+        "title": "Native",
+        "body": "Gemaakt voor macOS met Swift en AppKit."
+      },
+      "fast": {
+        "title": "Snel",
+        "body": "Start vlot op en zit je niet in de weg."
+      },
+      "private": {
+        "title": "Privé",
+        "body": "Geen AI en geen tracking."
+      },
+      "languages": {
+        "title": "Meertalig",
+        "body": "Beschikbaar in 12 talen, en er komen er meer."
+      },
+      "verticalTabs": {
+        "title": "Verticale tabbladen",
+        "body": "Tabbladen staan in een navigatiekolom die verdwijnt als je de hele pagina wilt zien."
+      },
+      "spaces": {
+        "title": "Spaces",
+        "body": "Houd werk, privé en projecten gescheiden, elk met eigen tabbladen en inloggegevens."
+      },
+      "peek": {
+        "title": "Peek",
+        "body": "Shift-klik op een link om hem te bekijken boven de pagina waarop je bent."
+      },
+      "splitView": {
+        "title": "Gesplitste weergave",
+        "body": "Zet twee tabbladen naast elkaar in één venster."
+      }
+    }
+  },
+  "faqs": {
+    "title": "FAQ",
+    "description": "Antwoorden over Clair: wat er gepland is, hoe je een bug of een kwetsbaarheid meldt, wat Clair verzamelt en hoe het wordt ontwikkeld.",
+    "updated": "Bijgewerkt in december 2026",
+    "planned": {
+      "question": "Welke andere functies zijn gepland?",
+      "items": {
+        "sync": "Tabbladen synchroniseren via iCloud",
+        "theme": "Een eigen themakleur voor elke Space",
+        "groups": "Automatische tabbladgroepen",
+        "sendTo": "Een app ‘Stuur naar Clair’ voor je telefoon",
+        "widevine": "Ondersteuning voor Widevine-DRM",
+        "languages": "Meer talen"
+      }
+    },
+    "bug": {
+      "question": "Wat moet ik doen als ik een bug tegenkom?",
+      "answer": "Meld elk probleem dat je met Clair tegenkomt door {email}.",
+      "email": "ons te mailen"
+    },
+    "security": {
+      "question": "Hoe meld ik een beveiligingsprobleem?",
+      "answer": "Ben je beveiligingsonderzoeker en heb je een kwetsbaarheid in Clair gevonden? {advisory} in plaats van een openbare issue aan te maken, dan werken we samen met je aan een oplossing. Het {policy} geeft alle details.",
+      "advisory": "Maak dan een privé-advisory aan op GitHub",
+      "policy": "beveiligingsbeleid"
+    },
+    "developed": {
+      "question": "Hoe wordt Clair ontwikkeld?",
+      "answer": "Elke functie begint als een gedetailleerde eis in {openspec}. Clair wordt op basis van die eisen gebouwd en ertegen getest, met unittests en met tests die de draaiende browser aansturen. Belangrijke architectuurbeslissingen worden vastgelegd in {adrs}.",
+      "openspec": "OpenSpec",
+      "adrs": "ADR’s"
+    },
+    "mascot": {
+      "question": "Welk dier is de mascotte van Clair?",
+      "answer": "Clair is een {cabbit}, een mythisch wezen dat half kat en half konijn is.",
+      "cabbit": "cabbit"
+    },
+    "data": {
+      "question": "Verzamelt Clair gegevens?",
+      "answer": "Nee. Clair verzamelt je persoonsgegevens niet en stuurt ze niet buiten je Mac. Zie het {policy}.",
+      "policy": "privacybeleid"
+    },
+    "more": {
+      "question": "Nog meer vragen?",
+      "answer": "Heb je nog andere vragen? Aarzel dan niet om {contact}.",
+      "contact": "contact met ons op te nemen"
+    }
+  },
+  "privacy": {
+    "title": "Privacybeleid",
+    "description": "Clair verzamelt geen gegevens en geen persoonsgegevens.",
+    "updated": "Bijgewerkt in december 2026",
+    "lead": "Clair verzamelt geen gegevens en geen persoonsgegevens.",
+    "detail": "Clair heeft geen telemetrie, geen analyses, geen accounts en geen AI-functies. Er wordt niets over jou of je surfgedrag naar ons gestuurd.",
+    "questions": {
+      "heading": "Vragen?",
+      "body": "Heb je vragen of suggesties over dit privacybeleid? Aarzel dan niet om {contact}.",
+      "contact": "contact met ons op te nemen"
+    }
+  }
+}

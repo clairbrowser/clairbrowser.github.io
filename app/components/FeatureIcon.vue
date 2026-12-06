@@ -10,7 +10,7 @@ export type FeatureName =
   | "verticalTabs"
   | "spaces"
   | "peek"
-  | "splitTabs";
+  | "splitView";
 
 defineProps<{ name: FeatureName }>();
 </script>
@@ -128,7 +128,7 @@ defineProps<{ name: FeatureName }>();
     </template>
 
     <!-- Two pages side by side, which part -->
-    <template v-else-if="name === 'splitTabs'">
+    <template v-else-if="name === 'splitView'">
       <rect
         x="6"
         y="7"

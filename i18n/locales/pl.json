@@ -1,0 +1,122 @@
+{
+  "site": {
+    "name": "Clair",
+    "description": "Clair to darmowa przeglądarka internetowa open source na Maca, ze Spaces, Peek i widokiem dzielonym, bez AI i bez śledzenia.",
+    "title": "Clair Browser"
+  },
+  "nav": {
+    "label": "Witryna",
+    "home": "Strona główna Clair",
+    "faqs": "FAQ",
+    "download": "Pobierz na Maca",
+    "back": "Wróć do strony głównej Clair",
+    "switchTo": "Przełącz na polski"
+  },
+  "footer": {
+    "languages": "Język"
+  },
+  "home": {
+    "headline": "Witaj w swoim{break}nowym {mark}.",
+    "headlineMark": "domu",
+    "lede": "Clair to darmowa przeglądarka internetowa open source na Maca.",
+    "source": "Zobacz kod",
+    "license": "GPLv3",
+    "requirements": "macOS 15.6 lub nowszy (Apple Silicon)",
+    "stageAlt": "Okno Clair z kartami na pasku bocznym obok strony.",
+    "featuresHeading": "Funkcje",
+    "features": {
+      "native": {
+        "title": "Natywna",
+        "body": "Stworzona dla macOS w Swift i AppKit."
+      },
+      "fast": {
+        "title": "Szybka",
+        "body": "Uruchamia się błyskawicznie i nie wchodzi ci w drogę."
+      },
+      "private": {
+        "title": "Prywatna",
+        "body": "Bez AI i bez śledzenia."
+      },
+      "languages": {
+        "title": "Wielojęzyczna",
+        "body": "Dostępna w 12 językach, a wkrótce w kolejnych."
+      },
+      "verticalTabs": {
+        "title": "Pionowe karty",
+        "body": "Karty są na pasku bocznym, który chowa się, gdy chcesz widzieć całą stronę."
+      },
+      "spaces": {
+        "title": "Spaces",
+        "body": "Oddziel pracę, sprawy prywatne i projekty, każde z własnymi kartami i logowaniami."
+      },
+      "peek": {
+        "title": "Peek",
+        "body": "Kliknij link z wciśniętym klawiszem Shift, aby podejrzeć go nad bieżącą stroną."
+      },
+      "splitView": {
+        "title": "Widok dzielony",
+        "body": "Umieść dwie karty obok siebie w jednym oknie."
+      }
+    }
+  },
+  "faqs": {
+    "title": "FAQ",
+    "description": "Odpowiedzi na pytania o Clair: co jest w planach, jak zgłosić błąd lub lukę w zabezpieczeniach, co zbiera Clair i jak jest rozwijana.",
+    "updated": "Aktualizacja: grudzień 2026",
+    "planned": {
+      "question": "Jakie inne funkcje są w planach?",
+      "items": {
+        "sync": "Synchronizacja kart przez iCloud",
+        "theme": "Własny kolor motywu dla każdego Space",
+        "groups": "Automatyczne grupy kart",
+        "sendTo": "Aplikacja „Wyślij do Clair” na telefon",
+        "widevine": "Obsługa Widevine DRM",
+        "languages": "Więcej języków"
+      }
+    },
+    "bug": {
+      "question": "Co zrobić, gdy natrafię na błąd?",
+      "answer": "Zgłoś nam każdy problem z Clair, {email}.",
+      "email": "pisząc do nas e-mail"
+    },
+    "security": {
+      "question": "Jak zgłosić lukę w zabezpieczeniach?",
+      "answer": "Jeśli zajmujesz się bezpieczeństwem i znajdziesz lukę w Clair, {advisory} zamiast zakładać publiczne zgłoszenie, a my wspólnie z tobą ją usuniemy. Szczegóły znajdziesz w {policy}.",
+      "advisory": "utwórz prywatne zgłoszenie (advisory) na GitHubie",
+      "policy": "zasadach bezpieczeństwa"
+    },
+    "developed": {
+      "question": "Jak powstaje Clair?",
+      "answer": "Każda funkcja zaczyna się od szczegółowego wymagania w {openspec}. Clair jest budowana na podstawie tych wymagań i testowana pod ich kątem, testami jednostkowymi i testami, które sterują działającą przeglądarką. Najważniejsze decyzje architektoniczne są zapisywane w {adrs}.",
+      "openspec": "OpenSpec",
+      "adrs": "ADR"
+    },
+    "mascot": {
+      "question": "Jakim zwierzęciem jest maskotka Clair?",
+      "answer": "Clair to {cabbit}, mityczne stworzenie, w połowie kot, a w połowie królik.",
+      "cabbit": "cabbit"
+    },
+    "data": {
+      "question": "Czy Clair zbiera jakiekolwiek dane?",
+      "answer": "Nie. Clair nie zbiera twoich danych osobowych ani nie przesyła ich poza twojego Maca. Zobacz {policy}.",
+      "policy": "politykę prywatności"
+    },
+    "more": {
+      "question": "Masz więcej pytań?",
+      "answer": "Jeśli masz inne pytania, śmiało {contact}.",
+      "contact": "napisz do nas"
+    }
+  },
+  "privacy": {
+    "title": "Polityka prywatności",
+    "description": "Clair nie zbiera żadnych danych ani żadnych informacji osobistych.",
+    "updated": "Aktualizacja: grudzień 2026",
+    "lead": "Clair nie zbiera żadnych danych ani żadnych informacji osobistych.",
+    "detail": "Clair nie ma telemetrii, analityki, kont ani funkcji AI. Nic o tobie ani o tym, co przeglądasz, nie trafia do nas.",
+    "questions": {
+      "heading": "Masz pytania?",
+      "body": "Jeśli masz pytania lub sugestie dotyczące tej polityki prywatności, śmiało {contact}.",
+      "contact": "napisz do nas"
+    }
+  }
+}
