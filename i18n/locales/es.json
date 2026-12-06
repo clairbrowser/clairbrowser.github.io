@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair es un navegador web gratuito y de código abierto para Mac, con Spaces, Peek y pestañas divididas, sin IA y sin rastreo.",
+    "description": "Clair es un navegador web gratuito y de código abierto para Mac, con Spaces, Peek y vista dividida, sin IA y sin rastreo.",
     "title": "Clair Browser"
   },
   "nav": {
@@ -53,8 +53,8 @@
         "title": "Peek",
         "body": "Haz clic en un enlace con Mayúsculas pulsada para verlo sobre la página en la que estás."
       },
-      "splitTabs": {
-        "title": "Pestañas divididas",
+      "splitView": {
+        "title": "Vista dividida",
         "body": "Pon dos pestañas una junto a otra en la misma ventana."
       }
     }

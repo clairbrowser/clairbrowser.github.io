@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair è un browser web gratuito e open source per Mac, con Spaces, Peek e pannelli divisi, senza IA e senza tracciamento.",
+    "description": "Clair è un browser web gratuito e open source per Mac, con Spaces, Peek e la visualizzazione divisa, senza IA e senza tracciamento.",
     "title": "Clair Browser"
   },
   "nav": {
@@ -22,7 +22,7 @@
     "source": "Vedi il codice",
     "license": "GPLv3",
     "requirements": "macOS 15.6 o versioni successive (Apple Silicon)",
-    "stageAlt": "La finestra di Clair, con i pannelli in una barra laterale accanto alla pagina.",
+    "stageAlt": "La finestra di Clair, con le schede in una barra laterale accanto alla pagina.",
     "featuresHeading": "Funzioni",
     "features": {
       "native": {
@@ -42,20 +42,20 @@
         "body": "Disponibile in 12 lingue, e altre in arrivo."
       },
       "verticalTabs": {
-        "title": "Pannelli verticali",
-        "body": "I pannelli stanno in una barra laterale che si nasconde quando vuoi vedere tutta la pagina."
+        "title": "Schede verticali",
+        "body": "Le schede stanno in una barra laterale che si nasconde quando vuoi vedere tutta la pagina."
       },
       "spaces": {
         "title": "Spaces",
-        "body": "Tieni separati lavoro, vita privata e progetti, ognuno con i propri pannelli e accessi."
+        "body": "Tieni separati lavoro, vita privata e progetti, ognuno con le proprie schede e i propri accessi."
       },
       "peek": {
         "title": "Peek",
         "body": "Fai clic su un link tenendo premuto Maiuscole per vederne l’anteprima sopra la pagina in cui ti trovi."
       },
-      "splitTabs": {
-        "title": "Pannelli divisi",
-        "body": "Affianca due pannelli nella stessa finestra."
+      "splitView": {
+        "title": "Visualizzazione divisa",
+        "body": "Affianca due schede nella stessa finestra."
       }
     }
   },
@@ -66,9 +66,9 @@
     "planned": {
       "question": "Quali altre funzioni sono in programma?",
       "items": {
-        "sync": "Sincronizzazione dei pannelli tramite iCloud",
+        "sync": "Sincronizzazione delle schede tramite iCloud",
         "theme": "Un colore del tema personalizzato per ogni Space",
-        "groups": "Gruppi di pannelli automatici",
+        "groups": "Gruppi di schede automatici",
         "sendTo": "Un’app «Invia a Clair» per il tuo telefono",
         "widevine": "Supporto per i DRM Widevine",
         "languages": "Altre lingue"

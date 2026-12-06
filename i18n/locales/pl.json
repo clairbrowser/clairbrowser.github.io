@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair to darmowa przeglądarka internetowa open source na Maca, ze Spaces, Peek i podzielonymi kartami, bez AI i bez śledzenia.",
+    "description": "Clair to darmowa przeglądarka internetowa open source na Maca, ze Spaces, Peek i widokiem dzielonym, bez AI i bez śledzenia.",
     "title": "Clair Browser"
   },
   "nav": {
@@ -53,8 +53,8 @@
         "title": "Peek",
         "body": "Kliknij link z wciśniętym klawiszem Shift, aby podejrzeć go nad bieżącą stroną."
       },
-      "splitTabs": {
-        "title": "Podzielone karty",
+      "splitView": {
+        "title": "Widok dzielony",
         "body": "Umieść dwie karty obok siebie w jednym oknie."
       }
     }

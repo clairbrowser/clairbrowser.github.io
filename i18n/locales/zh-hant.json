@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair 是一款免費開源的 Mac 網頁瀏覽器，提供 Spaces、Peek 和分割標籤頁，沒有 AI，也沒有追蹤。",
+    "description": "Clair 是一款免費開源的 Mac 網頁瀏覽器，提供 Spaces、Peek 和分割畫面，沒有 AI，也沒有追蹤。",
     "title": "Clair Browser"
   },
   "nav": {
@@ -22,7 +22,7 @@
     "source": "檢視原始碼",
     "license": "GPLv3",
     "requirements": "macOS 15.6 或以上版本（Apple 晶片）",
-    "stageAlt": "Clair 的視窗，標籤頁位於頁面旁的側邊欄。",
+    "stageAlt": "Clair 的視窗，分頁位於頁面旁的側邊欄。",
     "featuresHeading": "功能",
     "features": {
       "native": {
@@ -42,20 +42,20 @@
         "body": "支援 12 種語言，更多語言即將推出。"
       },
       "verticalTabs": {
-        "title": "垂直標籤頁",
-        "body": "標籤頁位於側邊欄，想看完整頁面時側邊欄會自動隱藏。"
+        "title": "垂直分頁",
+        "body": "分頁位於側邊欄，想看完整頁面時側邊欄會自動隱藏。"
       },
       "spaces": {
         "title": "Spaces",
-        "body": "將工作、個人和專案分開，每個都有自己的標籤頁和登入狀態。"
+        "body": "將工作、個人和專案分開，每個都有自己的分頁和登入狀態。"
       },
       "peek": {
         "title": "Peek",
         "body": "按住 Shift 鍵按一下連結，即可在目前頁面上方預覽。"
       },
-      "splitTabs": {
-        "title": "分割標籤頁",
-        "body": "在同一個視窗中並排顯示兩個標籤頁。"
+      "splitView": {
+        "title": "分割畫面",
+        "body": "在同一個視窗中並排顯示兩個分頁。"
       }
     }
   },
@@ -66,9 +66,9 @@
     "planned": {
       "question": "還計畫推出哪些功能？",
       "items": {
-        "sync": "透過 iCloud 同步標籤頁",
+        "sync": "透過 iCloud 同步分頁",
         "theme": "為每個 Space 自訂主題顏色",
-        "groups": "自動標籤頁群組",
+        "groups": "自動分頁群組",
         "sendTo": "手機上的「傳送到 Clair」App",
         "widevine": "支援 Widevine DRM",
         "languages": "更多語言"

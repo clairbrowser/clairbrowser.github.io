@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair est un navigateur web gratuit et open source pour Mac, avec les Spaces, Peek et les onglets partagés, sans IA et sans pistage.",
+    "description": "Clair est un navigateur web gratuit et open source pour Mac, avec les Spaces, Peek et la vue fractionnée, sans IA et sans pistage.",
     "title": "Clair Browser"
   },
   "nav": {
@@ -53,8 +53,8 @@
         "title": "Peek",
         "body": "Cliquez sur un lien en maintenant Maj pour l’afficher par-dessus la page en cours."
       },
-      "splitTabs": {
-        "title": "Onglets partagés",
+      "splitView": {
+        "title": "Vue fractionnée",
         "body": "Placez deux onglets côte à côte dans une même fenêtre."
       }
     }

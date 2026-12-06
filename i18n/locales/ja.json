@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair は Mac 用の無料でオープンソースの Web ブラウザです。Spaces、Peek、分割タブを備え、AI もトラッキングもありません。",
+    "description": "Clair は Mac 用の無料でオープンソースの Web ブラウザです。Spaces、Peek、分割ビューを備え、AI もトラッキングもありません。",
     "title": "Clair Browser"
   },
   "nav": {
@@ -42,7 +42,7 @@
         "body": "12 の言語に対応。今後さらに追加予定です。"
       },
       "verticalTabs": {
-        "title": "縦型タブ",
+        "title": "垂直タブ",
         "body": "タブはサイドバーに並び、ページ全体を見たいときは隠れます。"
       },
       "spaces": {
@@ -53,8 +53,8 @@
         "title": "Peek",
         "body": "Shift キーを押しながらリンクをクリックすると、今のページの上でプレビューできます。"
       },
-      "splitTabs": {
-        "title": "分割タブ",
+      "splitView": {
+        "title": "分割ビュー",
         "body": "1 つのウインドウに 2 つのタブを並べて表示できます。"
       }
     }

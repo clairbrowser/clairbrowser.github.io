@@ -1,14 +1,14 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair ist ein kostenloser Open-Source-Webbrowser für den Mac, mit Spaces, Peek und geteilten Tabs, ohne KI und ohne Tracking.",
+    "description": "Clair ist ein kostenloser Open-Source-Webbrowser für den Mac, mit Spaces, Peek und geteilter Ansicht, ohne KI und ohne Tracking.",
     "title": "Clair Browser"
   },
   "nav": {
     "label": "Website",
     "home": "Clair-Startseite",
     "faqs": "FAQ",
-    "download": "Für Mac laden",
+    "download": "Für Mac herunterladen",
     "back": "Zurück zur Startseite von Clair",
     "switchTo": "Zu Deutsch wechseln"
   },
@@ -53,8 +53,8 @@
         "title": "Peek",
         "body": "Klicke mit gedrückter Umschalttaste auf einen Link, um ihn über der aktuellen Seite anzusehen."
       },
-      "splitTabs": {
-        "title": "Geteilte Tabs",
+      "splitView": {
+        "title": "Geteilte Ansicht",
         "body": "Zeige zwei Tabs nebeneinander in einem Fenster."
       }
     }
@@ -99,7 +99,7 @@
     "data": {
       "question": "Erfasst Clair irgendwelche Daten?",
       "answer": "Nein. Clair erfasst keine persönlichen Daten und überträgt sie nicht von deinem Mac. Mehr dazu in der {policy}.",
-      "policy": "Datenschutzrichtlinie"
+      "policy": "Datenschutzerklärung"
     },
     "more": {
       "question": "Noch Fragen?",
@@ -108,14 +108,14 @@
     }
   },
   "privacy": {
-    "title": "Datenschutzrichtlinie",
+    "title": "Datenschutzerklärung",
     "description": "Clair erfasst keine Daten und keine persönlichen Informationen.",
     "updated": "Aktualisiert im Dezember 2026",
     "lead": "Clair erfasst keine Daten und keine persönlichen Informationen.",
     "detail": "Clair hat keine Telemetrie, keine Analysen, keine Konten und keine KI-Funktionen. Nichts über dich oder dein Surfen wird an uns gesendet.",
     "questions": {
       "heading": "Noch Fragen?",
-      "body": "Wenn du Fragen oder Anregungen zu dieser Datenschutzrichtlinie hast, {contact} einfach.",
+      "body": "Wenn du Fragen oder Anregungen zu dieser Datenschutzerklärung hast, {contact} einfach.",
       "contact": "schreib uns"
     }
   }

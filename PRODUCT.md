@@ -12,7 +12,7 @@ Nuxt, chosen by the owner in preference to Astro. The site is statically generat
 
 ## Users
 
-Mac users choosing a daily browser. They want a browser built for the Mac that is free and open source, has no AI and no tracking, and organises tabs in a sidebar with Spaces, Peek and split tabs.
+Mac users choosing a daily browser. They want a browser built for the Mac that is free and open source, has no AI and no tracking, and organises tabs in a sidebar with Spaces, Peek and split view.
 
 ## Product Purpose
 
@@ -34,7 +34,7 @@ The site's one-line description is "Clair is a free and open source web browser 
 - **Vertical tabs.** Tabs sit in a sidebar that hides when you want the whole page.
 - **Spaces.** Keep work, personal, and projects apart, each with its own tabs and logins.
 - **Peek.** Shift-click a link to preview it over the page you're on.
-- **Split tabs.** Put two tabs side by side in one window.
+- **Split view.** Put two tabs side by side in one window.
 
 The FAQs add that Clair does not collect or transfer personal information off the Mac, and the privacy policy says Clair collects no data and no personal information.
 

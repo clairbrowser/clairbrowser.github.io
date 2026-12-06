@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair 是一款免费开源的 Mac 网页浏览器，支持 Spaces、Peek 和分屏标签页，没有 AI，也没有跟踪。",
+    "description": "Clair 是一款免费开源的 Mac 网页浏览器，支持 Spaces、Peek 和拆分视图，没有 AI，也没有跟踪。",
     "title": "Clair Browser"
   },
   "nav": {
@@ -53,8 +53,8 @@
         "title": "Peek",
         "body": "按住 Shift 键点按链接，即可在当前页面上方预览。"
       },
-      "splitTabs": {
-        "title": "分屏标签页",
+      "splitView": {
+        "title": "拆分视图",
         "body": "在同一个窗口中并排显示两个标签页。"
       }
     }

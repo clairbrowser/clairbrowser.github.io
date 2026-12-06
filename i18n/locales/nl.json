@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Clair",
-    "description": "Clair is een gratis en opensource webbrowser voor de Mac, met Spaces, Peek en gesplitste tabbladen, zonder AI en zonder tracking.",
+    "description": "Clair is een gratis en opensource webbrowser voor de Mac, met Spaces, Peek en gesplitste weergave, zonder AI en zonder tracking.",
     "title": "Clair Browser"
   },
   "nav": {
@@ -53,8 +53,8 @@
         "title": "Peek",
         "body": "Shift-klik op een link om hem te bekijken boven de pagina waarop je bent."
       },
-      "splitTabs": {
-        "title": "Gesplitste tabbladen",
+      "splitView": {
+        "title": "Gesplitste weergave",
         "body": "Zet twee tabbladen naast elkaar in één venster."
       }
     }
