@@ -8,6 +8,7 @@
     "label": "Witryna",
     "home": "Strona główna Clair",
     "faqs": "FAQ",
+    "beta": "Beta",
     "download": "Pobierz na Maca",
     "back": "Wróć do strony głównej Clair",
     "switchTo": "Przełącz na polski"
@@ -61,8 +62,12 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Odpowiedzi na pytania o Clair: co jest w planach, jak zgłosić błąd lub lukę w zabezpieczeniach, co zbiera Clair i jak jest rozwijana.",
+    "description": "Odpowiedzi na pytania o Clair: kiedy ukaże się Clair 1.0, co jest w planach, jak zgłaszać błędy lub luki w zabezpieczeniach, jakie dane zbiera Clair i jak jest rozwijana.",
     "updated": "Aktualizacja: grudzień 2026",
+    "release": {
+      "question": "Kiedy ukaże się Clair 1.0?",
+      "answer": "Clair 1.0 ukaże się w styczniu 2027 roku. Większość funkcji jest już gotowa, a teraz skupiamy się na dopracowaniu szczegółów i poprawianiu błędów."
+    },
     "planned": {
       "question": "Jakie inne funkcje są w planach?",
       "items": {

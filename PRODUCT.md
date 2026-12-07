@@ -36,6 +36,8 @@ The site's one-line description is "Clair is an open-source browser for Mac." Be
 - **Peek.** Shift-click a link to preview it without leaving the page.
 - **Split view.** View two tabs side by side in the same window.
 
+Clair is in beta, and the header says so beside the name. The FAQs open with its release: Clair 1.0 launches in January 2027, most features are already built, and the focus is now on polish and bug fixes (owner, 2026-12-06).
+
 The FAQs add that Clair does not collect or transfer personal information off the Mac, and the privacy policy says Clair collects no data and no personal information.
 
 ## Operating Context
@@ -57,6 +59,7 @@ The FAQs add that Clair does not collect or transfer personal information off th
 
 - The product's name is Clair, and the site's title is "Clair Browser".
 - The description is "Clair is an open-source browser for Mac."
+- A version is written "Clair 1.0", never "v1.0", "version 1.0", or a bare "1.0".
 - The mark already exists and is the owner's: Clair the cabbit, a cat with a rabbit's ears, on a colourful tile. It is generated from one geometry, so use the shipped files rather than redrawing them.
 - Clair has no wordmark to follow (owner, 2026-12-05). The site sets the name in the system font.
 - The Clair Browser name, app icon, and logo artwork are All Rights Reserved and are not covered by the GPLv3 that licenses the code.
