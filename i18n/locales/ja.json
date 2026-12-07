@@ -36,7 +36,7 @@
       },
       "private": {
         "title": "プライベート",
-        "body": "トラッキングなし、テレメトリなし、AI の組み込みもありません。"
+        "body": "トラッキングなし、登録なし、AI の組み込みもありません。"
       },
       "languages": {
         "title": "多言語対応",
@@ -62,7 +62,7 @@
   },
   "faqs": {
     "title": "よくある質問",
-    "description": "Clair についての回答：Clair 1.0 のリリース時期、今後の予定、バグや脆弱性の報告方法、Clair が収集するデータ、開発の進め方。",
+    "description": "Clair についての回答：Clair 1.0 のリリース時期、今後の予定、アカウントの要否、ほかのブラウザからの読み込み方法、Clair がブラウジングのプライバシーを守るしくみ、バグや脆弱性の報告方法、Clair が収集するデータ、開発の進め方。",
     "updated": "2026 年 12 月更新",
     "release": {
       "question": "Clair 1.0 はいつリリースされますか？",
@@ -78,6 +78,19 @@
         "widevine": "Widevine DRM への対応",
         "languages": "対応言語の追加"
       }
+    },
+    "account": {
+      "question": "Clair を使うのにアカウントは必要ですか？",
+      "answer": "いいえ。Clair にはアカウントも登録もありません。ダウンロードして開けば、すぐにブラウジングを始められます。"
+    },
+    "import": {
+      "question": "ほかのブラウザからデータを移せますか？",
+      "answer": "はい。Clair › Import from Another Browser… を選ぶと、Arc、Dia、Google Chrome、Safari から読み込めます。Arc と Dia からは Spaces、お気に入り、固定したタブ、ブックマーク、履歴、拡張機能を、Chrome からは固定したタブ、ブックマーク、履歴、拡張機能を、Safari からはブックマークと履歴を読み込みます。"
+    },
+    "private": {
+      "question": "Clair はどのようにブラウジングのプライバシーを守っていますか？",
+      "answer": "Clair は、Chromium から Google のサービスとバックグラウンド通信を取り除いた {ungoogled} をもとにしています。サードパーティ Cookie のブロックなど、そのプライバシー設定の初期値をそのまま引き継ぎつつ、プライバシーを損なうことなく Chrome Web Store への対応を復活させています。拡張機能は自動でインストール・アップデートされ、アップデートの確認で送るのは拡張機能の ID やバージョンなど必要最低限の情報だけです。ハードウェアの詳細、インストール ID、利用状況のデータを送ることはありません。",
+      "ungoogled": "ungoogled-chromium"
     },
     "bug": {
       "question": "バグを見つけたらどうすればいいですか？",

@@ -29,7 +29,7 @@ The site's one-line description is "Clair is an open-source browser for Mac." Be
 
 - **Chromium.** Powered by Chromium, hardened for privacy.
 - **Fast.** Built for macOS using Swift and AppKit.
-- **Private.** Zero tracking, no telemetry, and no built-in AI.
+- **Private.** Zero tracking, no signups, and no built-in AI.
 - **Multilingual.** Available in 12 languages, with more coming.
 - **Vertical tabs.** Keep tabs in a sidebar that hides when you need space.
 - **Spaces.** Separate work and personal browsing, each with its own tabs and logins.

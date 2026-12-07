@@ -36,7 +36,7 @@
       },
       "private": {
         "title": "Privado",
-        "body": "Zero rastreamento, nenhuma telemetria e nenhuma IA embutida."
+        "body": "Zero rastreamento, nenhum cadastro e nenhuma IA embutida."
       },
       "languages": {
         "title": "Multilíngue",
@@ -62,7 +62,7 @@
   },
   "faqs": {
     "title": "Perguntas frequentes",
-    "description": "Respostas sobre o Clair: quando sai o Clair 1.0, o que está planejado, como relatar bugs ou vulnerabilidades, quais dados o Clair coleta e como ele é desenvolvido.",
+    "description": "Respostas sobre o Clair: quando sai o Clair 1.0, o que está planejado, se você precisa de uma conta, como importar de outro navegador, como o Clair mantém sua navegação privada, como relatar bugs ou vulnerabilidades, quais dados o Clair coleta e como ele é desenvolvido.",
     "updated": "Atualizado em dezembro de 2026",
     "release": {
       "question": "Quando sai o Clair 1.0?",
@@ -78,6 +78,19 @@
         "widevine": "Suporte a DRM Widevine",
         "languages": "Mais idiomas"
       }
+    },
+    "account": {
+      "question": "Preciso de uma conta para usar o Clair?",
+      "answer": "Não. O Clair não tem contas nem cadastro. Baixe, abra e comece a navegar."
+    },
+    "import": {
+      "question": "Posso trazer meus dados de outro navegador?",
+      "answer": "Sim. Escolha Clair › Import from Another Browser… para importar do Arc, do Dia, do Google Chrome ou do Safari. Do Arc e do Dia, o Clair traz seus Spaces, favoritos, guias fixadas, marcadores, histórico e extensões; do Chrome, suas guias fixadas, marcadores, histórico e extensões; e do Safari, seus marcadores e histórico."
+    },
+    "private": {
+      "question": "Como o Clair mantém minha navegação privada?",
+      "answer": "O Clair é baseado no {ungoogled}, que remove do Chromium os serviços do Google e as solicitações em segundo plano. Ele mantém essas configurações de privacidade padrão — como o bloqueio de cookies de terceiros — e traz de volta o suporte à Chrome Web Store sem abrir mão da privacidade. As extensões se instalam e se atualizam automaticamente, e as verificações de atualização enviam só o essencial (como IDs e versões das extensões), nunca detalhes de hardware, IDs de instalação nem dados de uso.",
+      "ungoogled": "ungoogled-chromium"
     },
     "bug": {
       "question": "O que fazer se eu encontrar um bug?",

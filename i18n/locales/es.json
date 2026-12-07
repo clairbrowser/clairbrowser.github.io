@@ -36,7 +36,7 @@
       },
       "private": {
         "title": "Privado",
-        "body": "Cero rastreo, sin telemetría y sin IA integrada."
+        "body": "Cero rastreo, sin registros y sin IA integrada."
       },
       "languages": {
         "title": "Multilingüe",
@@ -62,7 +62,7 @@
   },
   "faqs": {
     "title": "Preguntas frecuentes",
-    "description": "Respuestas sobre Clair: cuándo sale Clair 1.0, qué está previsto, cómo informar de errores o vulnerabilidades, qué datos recopila Clair y cómo se desarrolla.",
+    "description": "Respuestas sobre Clair: cuándo sale Clair 1.0, qué está previsto, si necesitas una cuenta, cómo importar desde otro navegador, cómo protege Clair tu privacidad al navegar, cómo informar de errores o vulnerabilidades, qué datos recopila Clair y cómo se desarrolla.",
     "updated": "Actualizado en diciembre de 2026",
     "release": {
       "question": "¿Cuándo sale Clair 1.0?",
@@ -78,6 +78,19 @@
         "widevine": "Compatibilidad con Widevine DRM",
         "languages": "Más idiomas"
       }
+    },
+    "account": {
+      "question": "¿Necesito una cuenta para usar Clair?",
+      "answer": "No. Clair no tiene cuentas ni registros. Descárgalo, ábrelo y empieza a navegar."
+    },
+    "import": {
+      "question": "¿Puedo traer mis datos desde otro navegador?",
+      "answer": "Sí. Elige Clair › Import from Another Browser… para importar desde Arc, Dia, Google Chrome o Safari. De Arc y Dia, Clair trae tus Spaces, favoritos, pestañas fijadas, marcadores, historial y extensiones; de Chrome, tus pestañas fijadas, marcadores, historial y extensiones; y de Safari, tus marcadores e historial."
+    },
+    "private": {
+      "question": "¿Cómo protege Clair la privacidad de mi navegación?",
+      "answer": "Clair se basa en {ungoogled}, que elimina de Chromium los servicios de Google y las solicitudes en segundo plano. Conserva esos ajustes de privacidad predeterminados —como el bloqueo de cookies de terceros— y recupera la compatibilidad con Chrome Web Store sin sacrificar la privacidad. Las extensiones se instalan y actualizan automáticamente, y las comprobaciones de actualizaciones envían solo lo esencial (como los ID y las versiones de las extensiones), nunca detalles del hardware, ID de instalación ni datos de uso.",
+      "ungoogled": "ungoogled-chromium"
     },
     "bug": {
       "question": "¿Qué hago si encuentro un error?",

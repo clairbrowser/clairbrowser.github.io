@@ -36,7 +36,7 @@
       },
       "private": {
         "title": "Privé",
-        "body": "Geen tracking, geen telemetrie en geen ingebouwde AI."
+        "body": "Geen tracking, geen registratie en geen ingebouwde AI."
       },
       "languages": {
         "title": "Meertalig",
@@ -62,7 +62,7 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Antwoorden over Clair: wanneer Clair 1.0 verschijnt, wat er gepland is, hoe je bugs of kwetsbaarheden meldt, welke gegevens Clair verzamelt en hoe het wordt ontwikkeld.",
+    "description": "Antwoorden over Clair: wanneer Clair 1.0 verschijnt, wat er gepland is, of je een account nodig hebt, hoe je importeert uit een andere browser, hoe Clair je surfgedrag privé houdt, hoe je bugs of kwetsbaarheden meldt, welke gegevens Clair verzamelt en hoe het wordt ontwikkeld.",
     "updated": "Bijgewerkt in december 2026",
     "release": {
       "question": "Wanneer verschijnt Clair 1.0?",
@@ -78,6 +78,19 @@
         "widevine": "Ondersteuning voor Widevine-DRM",
         "languages": "Meer talen"
       }
+    },
+    "account": {
+      "question": "Heb ik een account nodig om Clair te gebruiken?",
+      "answer": "Nee. Clair heeft geen accounts en je hoeft je nergens te registreren. Download het, open het en begin met surfen."
+    },
+    "import": {
+      "question": "Kan ik mijn gegevens uit een andere browser meenemen?",
+      "answer": "Ja. Kies Clair › Import from Another Browser… om te importeren uit Arc, Dia, Google Chrome of Safari. Uit Arc en Dia neemt Clair je Spaces, favorieten, vastgezette tabbladen, bladwijzers, geschiedenis en extensies mee; uit Chrome je vastgezette tabbladen, bladwijzers, geschiedenis en extensies; en uit Safari je bladwijzers en geschiedenis."
+    },
+    "private": {
+      "question": "Hoe houdt Clair mijn surfgedrag privé?",
+      "answer": "Clair is gebouwd op {ungoogled}, dat de diensten van Google en achtergrondverzoeken uit Chromium verwijdert. Clair behoudt die privacyinstellingen – zoals geblokkeerde cookies van derden – en brengt ondersteuning voor de Chrome Web Store terug zonder in te leveren op privacy. Extensies installeren en updaten zichzelf automatisch, en updatecontroles sturen alleen het hoognodige (zoals ID’s en versies van extensies), nooit hardwaregegevens, installatie-ID’s of gebruiksgegevens.",
+      "ungoogled": "ungoogled-chromium"
     },
     "bug": {
       "question": "Wat moet ik doen als ik een bug tegenkom?",
