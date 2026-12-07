@@ -36,7 +36,7 @@
       },
       "private": {
         "title": "Privato",
-        "body": "Zero tracciamento, nessuna telemetria e nessuna IA integrata."
+        "body": "Zero tracciamento, nessuna registrazione e nessuna IA integrata."
       },
       "languages": {
         "title": "Multilingue",
@@ -62,7 +62,7 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Risposte su Clair: quando esce Clair 1.0, cosa è in programma, come segnalare bug o vulnerabilità, quali dati raccoglie Clair e come viene sviluppato.",
+    "description": "Risposte su Clair: quando esce Clair 1.0, cosa è in programma, se serve un account, come importare da un altro browser, come Clair protegge la tua navigazione, come segnalare bug o vulnerabilità, quali dati raccoglie Clair e come viene sviluppato.",
     "updated": "Aggiornato a dicembre 2026",
     "release": {
       "question": "Quando esce Clair 1.0?",
@@ -78,6 +78,19 @@
         "widevine": "Supporto per i DRM Widevine",
         "languages": "Altre lingue"
       }
+    },
+    "account": {
+      "question": "Serve un account per usare Clair?",
+      "answer": "No. Clair non ha account né registrazioni. Scaricalo, aprilo e inizia a navigare."
+    },
+    "import": {
+      "question": "Posso portare i miei dati da un altro browser?",
+      "answer": "Sì. Scegli Clair › Import from Another Browser… per importare da Arc, Dia, Google Chrome o Safari. Da Arc e Dia, Clair porta i tuoi Spaces, preferiti, schede fissate, segnalibri, cronologia ed estensioni; da Chrome, le tue schede fissate, segnalibri, cronologia ed estensioni; e da Safari, i tuoi segnalibri e la cronologia."
+    },
+    "private": {
+      "question": "Come protegge Clair la mia navigazione?",
+      "answer": "Clair si basa su {ungoogled}, che rimuove da Chromium i servizi di Google e le richieste in background. Clair ne mantiene le impostazioni predefinite per la privacy, come il blocco dei cookie di terze parti, e aggiunge ciò che ungoogled-chromium tralascia senza rinunciare a quella privacy: le estensioni del Chrome Web Store si installano e si aggiornano automaticamente, e ogni controllo degli aggiornamenti invia solo il necessario, come l’ID e la versione di ogni estensione, senza dettagli sull’hardware, ID di installazione o dati di utilizzo.",
+      "ungoogled": "ungoogled-chromium"
     },
     "bug": {
       "question": "Cosa devo fare se trovo un bug?",

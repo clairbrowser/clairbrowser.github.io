@@ -36,7 +36,7 @@
       },
       "private": {
         "title": "Privat",
-        "body": "Kein Tracking, keine Telemetrie und keine eingebaute KI."
+        "body": "Kein Tracking, keine Registrierung und keine eingebaute KI."
       },
       "languages": {
         "title": "Mehrsprachig",
@@ -62,7 +62,7 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Antworten rund um Clair: wann Clair 1.0 erscheint, was geplant ist, wie du Fehler oder Sicherheitslücken meldest, welche Daten Clair erfasst und wie es entwickelt wird.",
+    "description": "Antworten rund um Clair: wann Clair 1.0 erscheint, was geplant ist, ob du ein Konto brauchst, wie du Daten aus einem anderen Browser importierst, wie Clair dein Surfen privat hält, wie du Fehler oder Sicherheitslücken meldest, welche Daten Clair erfasst und wie es entwickelt wird.",
     "updated": "Aktualisiert im Dezember 2026",
     "release": {
       "question": "Wann erscheint Clair 1.0?",
@@ -78,6 +78,19 @@
         "widevine": "Unterstützung für Widevine-DRM",
         "languages": "Weitere Sprachen"
       }
+    },
+    "account": {
+      "question": "Brauche ich ein Konto, um Clair zu nutzen?",
+      "answer": "Nein. Clair hat keine Konten und keine Registrierung. Lade es herunter, öffne es und surf los."
+    },
+    "import": {
+      "question": "Kann ich meine Daten aus einem anderen Browser übernehmen?",
+      "answer": "Ja. Wähle Clair › Import from Another Browser…, um aus Arc, Dia, Google Chrome oder Safari zu importieren. Aus Arc und Dia übernimmt Clair deine Spaces, Favoriten, angehefteten Tabs, Lesezeichen, den Verlauf und Erweiterungen; aus Chrome deine angehefteten Tabs, Lesezeichen, den Verlauf und Erweiterungen; und aus Safari deine Lesezeichen und den Verlauf."
+    },
+    "private": {
+      "question": "Wie hält Clair mein Surfen privat?",
+      "answer": "Clair basiert auf {ungoogled}, das Googles Dienste und Hintergrundanfragen aus Chromium entfernt. Clair behält dessen Datenschutz-Voreinstellungen, etwa blockierte Drittanbieter-Cookies, und ergänzt, was ungoogled-chromium weglässt, ohne diesen Schutz aufzugeben: Erweiterungen aus dem Chrome Web Store installieren und aktualisieren sich automatisch, und jede Update-Prüfung sendet nur das Nötigste, etwa die ID und Version jeder Erweiterung, aber keine Hardwaredetails, Installations-IDs oder Nutzungsdaten.",
+      "ungoogled": "ungoogled-chromium"
     },
     "bug": {
       "question": "Was soll ich tun, wenn ich auf einen Fehler stoße?",

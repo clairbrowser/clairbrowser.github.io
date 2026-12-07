@@ -36,7 +36,7 @@
       },
       "private": {
         "title": "Private",
-        "body": "Zero tracking, no telemetry, and no built-in AI."
+        "body": "Zero tracking, no signups, and no built-in AI."
       },
       "languages": {
         "title": "Multilingual",
@@ -62,7 +62,7 @@
   },
   "faqs": {
     "title": "FAQs",
-    "description": "Answers about Clair: when Clair 1.0 launches, what is planned, how to report bugs or vulnerabilities, what data Clair collects, and how it is developed.",
+    "description": "Answers about Clair: when Clair 1.0 launches, what is planned, whether you need an account, how to import from another browser, how Clair keeps your browsing private, how to report bugs or vulnerabilities, what data Clair collects, and how it is developed.",
     "updated": "Updated December 2026",
     "release": {
       "question": "When does Clair 1.0 release?",
@@ -78,6 +78,19 @@
         "widevine": "Widevine DRM support",
         "languages": "More languages"
       }
+    },
+    "account": {
+      "question": "Do I need an account to use Clair?",
+      "answer": "No. Clair has no accounts and nothing to sign up for. Download it, open it, and start browsing."
+    },
+    "import": {
+      "question": "Can I bring my data from another browser?",
+      "answer": "Yes. Choose Clair › Import from Another Browser… to import from Arc, Dia, Google Chrome, or Safari. From Arc and Dia, Clair brings your Spaces, favorites, pinned tabs, bookmarks, history, and extensions; from Chrome, your pinned tabs, bookmarks, history, and extensions; and from Safari, your bookmarks and history."
+    },
+    "private": {
+      "question": "How does Clair keep my browsing private?",
+      "answer": "Clair is built on {ungoogled}, which removes Google's services and background requests from Chromium. Clair keeps its privacy defaults, such as blocked third-party cookies, and adds what ungoogled-chromium leaves out without giving up that privacy: extensions from the Chrome Web Store install and update automatically, and each update check sends only what it needs, such as each extension's ID and version, and no hardware details, install IDs, or usage data.",
+      "ungoogled": "ungoogled-chromium"
     },
     "bug": {
       "question": "What should I do if I encounter a bug?",

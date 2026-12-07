@@ -36,7 +36,7 @@
       },
       "private": {
         "title": "개인정보 보호",
-        "body": "추적 없음, 원격 측정 없음, 내장 AI 없음."
+        "body": "추적 없음, 가입 없음, AI 없음."
       },
       "languages": {
         "title": "다국어 지원",
@@ -62,7 +62,7 @@
   },
   "faqs": {
     "title": "자주 묻는 질문",
-    "description": "Clair에 관한 답변: Clair 1.0 출시 시기, 예정된 기능, 버그나 취약점을 신고하는 방법, Clair가 수집하는 데이터, 그리고 개발 방식.",
+    "description": "Clair에 관한 답변: Clair 1.0 출시 시기, 예정된 기능, 계정이 필요한지, 다른 브라우저에서 가져오는 방법, Clair가 브라우징 개인 정보를 보호하는 방식, 버그나 취약점을 신고하는 방법, Clair가 수집하는 데이터, 그리고 개발 방식.",
     "updated": "2026년 12월 업데이트",
     "release": {
       "question": "Clair 1.0은 언제 출시되나요?",
@@ -78,6 +78,19 @@
         "widevine": "Widevine DRM 지원",
         "languages": "더 많은 언어"
       }
+    },
+    "account": {
+      "question": "Clair를 사용하려면 계정이 필요한가요?",
+      "answer": "아니요. Clair에는 계정도 가입 절차도 없습니다. 다운로드해서 열고 바로 브라우징을 시작하세요."
+    },
+    "import": {
+      "question": "다른 브라우저의 데이터를 가져올 수 있나요?",
+      "answer": "네. Clair › Import from Another Browser…를 선택하면 Arc, Dia, Google Chrome, Safari에서 가져올 수 있습니다. Arc와 Dia에서는 Spaces, 즐겨찾기, 고정된 탭, 북마크, 방문 기록, 확장 프로그램을, Chrome에서는 고정된 탭, 북마크, 방문 기록, 확장 프로그램을, Safari에서는 북마크와 방문 기록을 가져옵니다."
+    },
+    "private": {
+      "question": "Clair는 브라우징 개인 정보를 어떻게 보호하나요?",
+      "answer": "Clair는 Chromium에서 Google 서비스와 백그라운드 요청을 제거한 {ungoogled}를 기반으로 합니다. 서드파티 쿠키 차단 같은 기본 개인 정보 보호 설정을 그대로 유지하면서, ungoogled-chromium에 없는 기능을 개인 정보 보호를 포기하지 않고 더합니다. Chrome Web Store의 확장 프로그램은 자동으로 설치되고 업데이트되며, 업데이트를 확인할 때는 각 확장 프로그램의 ID와 버전처럼 꼭 필요한 정보만 보내고 하드웨어 정보, 설치 ID, 사용 데이터는 보내지 않습니다.",
+      "ungoogled": "ungoogled-chromium"
     },
     "bug": {
       "question": "버그를 발견하면 어떻게 해야 하나요?",

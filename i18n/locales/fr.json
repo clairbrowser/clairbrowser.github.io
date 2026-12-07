@@ -36,7 +36,7 @@
       },
       "private": {
         "title": "Privé",
-        "body": "Zéro pistage, aucune télémétrie et aucune IA intégrée."
+        "body": "Zéro pistage, aucune inscription et aucune IA intégrée."
       },
       "languages": {
         "title": "Multilingue",
@@ -62,7 +62,7 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Réponses sur Clair : quand sort Clair 1.0, ce qui est prévu, comment signaler des bugs ou des vulnérabilités, quelles données Clair collecte et comment il est développé.",
+    "description": "Réponses sur Clair : quand sort Clair 1.0, ce qui est prévu, s’il faut un compte, comment importer depuis un autre navigateur, comment Clair protège votre navigation, comment signaler des bugs ou des vulnérabilités, quelles données Clair collecte et comment il est développé.",
     "updated": "Mis à jour en décembre 2026",
     "release": {
       "question": "Quand sort Clair 1.0 ?",
@@ -78,6 +78,19 @@
         "widevine": "La prise en charge des DRM Widevine",
         "languages": "Plus de langues"
       }
+    },
+    "account": {
+      "question": "Faut-il un compte pour utiliser Clair ?",
+      "answer": "Non. Clair n’a ni compte ni inscription. Téléchargez-le, ouvrez-le et commencez à naviguer."
+    },
+    "import": {
+      "question": "Puis-je importer mes données depuis un autre navigateur ?",
+      "answer": "Oui. Choisissez Clair › Import from Another Browser… pour importer depuis Arc, Dia, Google Chrome ou Safari. Depuis Arc et Dia, Clair reprend vos Spaces, favoris, onglets épinglés, signets, historique et extensions ; depuis Chrome, vos onglets épinglés, signets, historique et extensions ; et depuis Safari, vos signets et votre historique."
+    },
+    "private": {
+      "question": "Comment Clair protège-t-il ma navigation ?",
+      "answer": "Clair repose sur {ungoogled}, qui retire de Chromium les services de Google et les requêtes en arrière-plan. Clair conserve ses réglages de confidentialité par défaut, comme le blocage des cookies tiers, et ajoute ce qu’ungoogled-chromium laisse de côté sans renoncer à cette confidentialité : les extensions du Chrome Web Store s’installent et se mettent à jour automatiquement, et chaque vérification de mise à jour n’envoie que le nécessaire, comme l’identifiant et la version de chaque extension, sans détails matériels, identifiants d’installation ni données d’utilisation.",
+      "ungoogled": "ungoogled-chromium"
     },
     "bug": {
       "question": "Que faire si je rencontre un bug ?",

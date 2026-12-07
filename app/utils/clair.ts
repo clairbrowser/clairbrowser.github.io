@@ -13,4 +13,6 @@ export const clair = {
   securityAdvisory: `${repo}/security/advisories/new`,
   feedbackEmail: "feedback@clairbrowser.com",
   cabbit: "https://en.wikipedia.org/wiki/Cabbit",
+  // The Chromium that Clair is built on.
+  ungoogledChromium: "https://github.com/ungoogled-software/ungoogled-chromium",
 } as const;

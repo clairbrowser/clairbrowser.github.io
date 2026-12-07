@@ -36,7 +36,7 @@
       },
       "private": {
         "title": "Prywatna",
-        "body": "Zero śledzenia, żadnej telemetrii i żadnej wbudowanej AI."
+        "body": "Zero śledzenia, żadnej rejestracji i żadnej wbudowanej AI."
       },
       "languages": {
         "title": "Wielojęzyczna",
@@ -62,7 +62,7 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Odpowiedzi na pytania o Clair: kiedy ukaże się Clair 1.0, co jest w planach, jak zgłaszać błędy lub luki w zabezpieczeniach, jakie dane zbiera Clair i jak jest rozwijana.",
+    "description": "Odpowiedzi na pytania o Clair: kiedy ukaże się Clair 1.0, co jest w planach, czy potrzebne jest konto, jak zaimportować dane z innej przeglądarki, jak Clair chroni prywatność przeglądania, jak zgłaszać błędy lub luki w zabezpieczeniach, jakie dane zbiera Clair i jak jest rozwijana.",
     "updated": "Aktualizacja: grudzień 2026",
     "release": {
       "question": "Kiedy ukaże się Clair 1.0?",
@@ -78,6 +78,19 @@
         "widevine": "Obsługa Widevine DRM",
         "languages": "Więcej języków"
       }
+    },
+    "account": {
+      "question": "Czy potrzebuję konta, aby korzystać z Clair?",
+      "answer": "Nie. Clair nie ma kont ani rejestracji. Pobierz ją, otwórz i zacznij przeglądać."
+    },
+    "import": {
+      "question": "Czy mogę przenieść dane z innej przeglądarki?",
+      "answer": "Tak. Wybierz Clair › Import from Another Browser…, aby zaimportować dane z Arc, Dia, Google Chrome lub Safari. Z Arc i Dia Clair przenosi twoje Spaces, ulubione, przypięte karty, zakładki, historię i rozszerzenia; z Chrome twoje przypięte karty, zakładki, historię i rozszerzenia; a z Safari twoje zakładki i historię."
+    },
+    "private": {
+      "question": "Jak Clair chroni prywatność mojego przeglądania?",
+      "answer": "Clair jest oparta na {ungoogled}, który usuwa z Chromium usługi Google i żądania w tle. Clair zachowuje jego domyślne ustawienia prywatności, takie jak blokowanie plików cookie innych firm, i dodaje to, co ungoogled-chromium pomija, nie rezygnując z tej prywatności: rozszerzenia z Chrome Web Store instalują się i aktualizują automatycznie, a każde sprawdzenie aktualizacji wysyła tylko to, co niezbędne, na przykład identyfikator i wersję każdego rozszerzenia, bez szczegółów sprzętu, identyfikatorów instalacji ani danych o użyciu.",
+      "ungoogled": "ungoogled-chromium"
     },
     "bug": {
       "question": "Co zrobić, gdy natrafię na błąd?",

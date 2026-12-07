@@ -36,7 +36,7 @@
       },
       "private": {
         "title": "私密",
-        "body": "零跟踪，无遥测，也没有内置 AI。"
+        "body": "零跟踪，无需注册，也没有内置 AI。"
       },
       "languages": {
         "title": "多语言",
@@ -62,7 +62,7 @@
   },
   "faqs": {
     "title": "常见问题",
-    "description": "关于 Clair 的解答：Clair 1.0 何时发布、未来计划、如何报告错误或漏洞、Clair 收集哪些数据，以及它是如何开发的。",
+    "description": "关于 Clair 的解答：Clair 1.0 何时发布、未来计划、是否需要账户、如何从其他浏览器导入、Clair 如何保护你的浏览隐私、如何报告错误或漏洞、Clair 收集哪些数据，以及它是如何开发的。",
     "updated": "更新于 2026 年 12 月",
     "release": {
       "question": "Clair 1.0 何时发布？",
@@ -78,6 +78,19 @@
         "widevine": "支持 Widevine DRM",
         "languages": "更多语言"
       }
+    },
+    "account": {
+      "question": "使用 Clair 需要账户吗？",
+      "answer": "不需要。Clair 没有账户，也无需注册。下载、打开，就可以开始浏览。"
+    },
+    "import": {
+      "question": "可以从其他浏览器导入数据吗？",
+      "answer": "可以。选择 Clair › Import from Another Browser…，即可从 Arc、Dia、Google Chrome 或 Safari 导入。从 Arc 和 Dia 可导入 Spaces、收藏、固定标签页、书签、历史记录和扩展程序；从 Chrome 可导入固定标签页、书签、历史记录和扩展程序；从 Safari 可导入书签和历史记录。"
+    },
+    "private": {
+      "question": "Clair 如何保护我的浏览隐私？",
+      "answer": "Clair 基于 {ungoogled}，它从 Chromium 中移除了 Google 的服务和后台请求。Clair 保留了它的默认隐私设置，例如阻止第三方 Cookie，并在不牺牲隐私的前提下补上 ungoogled-chromium 缺少的功能：Chrome Web Store 的扩展程序会自动安装和更新，每次检查更新只发送必要的信息，例如每个扩展程序的 ID 和版本，不会发送硬件详情、安装 ID 或使用数据。",
+      "ungoogled": "ungoogled-chromium"
     },
     "bug": {
       "question": "遇到错误该怎么办？",

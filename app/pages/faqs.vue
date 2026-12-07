@@ -35,6 +35,24 @@ const planned = ["sync", "theme", "groups", "sendTo", "widevine", "languages"] a
           </ul>
         </FaqItem>
 
+        <FaqItem :question="$t('faqs.account.question')">
+          <p>{{ $t("faqs.account.answer") }}</p>
+        </FaqItem>
+
+        <FaqItem :question="$t('faqs.import.question')">
+          <p>{{ $t("faqs.import.answer") }}</p>
+        </FaqItem>
+
+        <FaqItem :question="$t('faqs.private.question')" icon="lock">
+          <i18n-t keypath="faqs.private.answer" tag="p" scope="global">
+            <template #ungoogled>
+              <a :href="clair.ungoogledChromium" target="_blank" rel="noopener noreferrer" class="text-link">{{
+                $t("faqs.private.ungoogled")
+              }}</a>
+            </template>
+          </i18n-t>
+        </FaqItem>
+
         <FaqItem :question="$t('faqs.bug.question')">
           <i18n-t keypath="faqs.bug.answer" tag="p" scope="global">
             <template #email>
