@@ -60,7 +60,7 @@ onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
     "
   >
     <div class="flex min-h-14 w-full max-w-[112rem] items-center justify-between">
-      <div class="flex shrink-0 items-center gap-3">
+      <div class="flex shrink-0 items-center gap-1">
         <NuxtLink
           :to="localePath('/')"
           :aria-label="isHome ? $t('nav.home') : $t('nav.back')"
@@ -77,11 +77,11 @@ onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
           </span>
           <span class="text-2xl font-bold">{{ $t("site.name") }}</span>
         </NuxtLink>
-        <!-- Clair is in beta. The label leads to the FAQs, which open with when
-           Clair 1.0 launches. -->
+        <!-- Clair is in beta. The label sits like a superscript on the name and
+           leads to the FAQs, which open with when Clair 1.0 launches. -->
         <NuxtLink
           :to="localePath('/faqs')"
-          class="shrink-0 rounded-lg bg-ink/6 px-2 py-1 text-sm font-bold tracking-wide text-ink-soft transition duration-300 hover:bg-ink/10"
+          class="mb-4 shrink-0 rounded-md bg-ink/6 px-1.5 py-0.5 text-xs font-bold tracking-wide text-ink-soft transition duration-300 hover:bg-ink/10"
         >
           {{ $t("nav.beta") }}
         </NuxtLink>
