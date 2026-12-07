@@ -89,7 +89,7 @@
     },
     "private": {
       "question": "Wie hält Clair mein Surfen privat?",
-      "answer": "Clair basiert auf {ungoogled}, das Googles Dienste und Hintergrundanfragen aus Chromium entfernt. Clair behält dessen Datenschutz-Voreinstellungen, etwa blockierte Drittanbieter-Cookies, und ergänzt, was ungoogled-chromium weglässt, ohne diesen Schutz aufzugeben: Erweiterungen aus dem Chrome Web Store installieren und aktualisieren sich automatisch, und jede Update-Prüfung sendet nur das Nötigste, etwa die ID und Version jeder Erweiterung, aber keine Hardwaredetails, Installations-IDs oder Nutzungsdaten.",
+      "answer": "Clair basiert auf {ungoogled}, das Googles Dienste und Hintergrundanfragen aus Chromium entfernt. Clair behält diese Datenschutz-Voreinstellungen – etwa blockierte Drittanbieter-Cookies – und bringt die Unterstützung für den Chrome Web Store zurück, ohne Abstriche beim Datenschutz. Erweiterungen installieren und aktualisieren sich automatisch, und Update-Prüfungen senden nur das Nötigste (etwa IDs und Versionen der Erweiterungen), niemals Hardwaredetails, Installations-IDs oder Nutzungsdaten.",
       "ungoogled": "ungoogled-chromium"
     },
     "bug": {

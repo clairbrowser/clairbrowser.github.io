@@ -89,7 +89,7 @@
     },
     "private": {
       "question": "Hoe houdt Clair mijn surfgedrag privé?",
-      "answer": "Clair is gebouwd op {ungoogled}, dat de diensten van Google en achtergrondverzoeken uit Chromium verwijdert. Clair behoudt de privacyinstellingen daarvan, zoals geblokkeerde cookies van derden, en voegt toe wat ungoogled-chromium weglaat zonder die privacy op te geven: extensies uit de Chrome Web Store installeren en updaten zichzelf automatisch, en elke updatecontrole stuurt alleen wat nodig is, zoals de ID en versie van elke extensie, en geen hardwaregegevens, installatie-ID’s of gebruiksgegevens.",
+      "answer": "Clair is gebouwd op {ungoogled}, dat de diensten van Google en achtergrondverzoeken uit Chromium verwijdert. Clair behoudt die privacyinstellingen – zoals geblokkeerde cookies van derden – en brengt ondersteuning voor de Chrome Web Store terug zonder in te leveren op privacy. Extensies installeren en updaten zichzelf automatisch, en updatecontroles sturen alleen het hoognodige (zoals ID’s en versies van extensies), nooit hardwaregegevens, installatie-ID’s of gebruiksgegevens.",
       "ungoogled": "ungoogled-chromium"
     },
     "bug": {

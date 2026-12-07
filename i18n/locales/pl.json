@@ -89,7 +89,7 @@
     },
     "private": {
       "question": "Jak Clair chroni prywatność mojego przeglądania?",
-      "answer": "Clair jest oparta na {ungoogled}, który usuwa z Chromium usługi Google i żądania w tle. Clair zachowuje jego domyślne ustawienia prywatności, takie jak blokowanie plików cookie innych firm, i dodaje to, co ungoogled-chromium pomija, nie rezygnując z tej prywatności: rozszerzenia z Chrome Web Store instalują się i aktualizują automatycznie, a każde sprawdzenie aktualizacji wysyła tylko to, co niezbędne, na przykład identyfikator i wersję każdego rozszerzenia, bez szczegółów sprzętu, identyfikatorów instalacji ani danych o użyciu.",
+      "answer": "Clair jest oparta na {ungoogled}, który usuwa z Chromium usługi Google i żądania w tle. Zachowuje te domyślne ustawienia prywatności – takie jak blokowanie plików cookie innych firm – i przywraca obsługę Chrome Web Store bez kompromisów w kwestii prywatności. Rozszerzenia instalują się i aktualizują automatycznie, a sprawdzanie aktualizacji wysyła tylko to, co niezbędne (na przykład identyfikatory i wersje rozszerzeń), nigdy szczegółów sprzętu, identyfikatorów instalacji ani danych o użyciu.",
       "ungoogled": "ungoogled-chromium"
     },
     "bug": {

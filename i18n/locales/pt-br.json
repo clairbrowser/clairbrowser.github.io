@@ -89,7 +89,7 @@
     },
     "private": {
       "question": "Como o Clair mantém minha navegação privada?",
-      "answer": "O Clair é baseado no {ungoogled}, que remove do Chromium os serviços do Google e as solicitações em segundo plano. O Clair mantém as configurações de privacidade padrão dele, como o bloqueio de cookies de terceiros, e acrescenta o que o ungoogled-chromium deixa de fora sem abrir mão dessa privacidade: as extensões da Chrome Web Store se instalam e se atualizam automaticamente, e cada verificação de atualização envia só o necessário, como o ID e a versão de cada extensão, sem detalhes de hardware, IDs de instalação nem dados de uso.",
+      "answer": "O Clair é baseado no {ungoogled}, que remove do Chromium os serviços do Google e as solicitações em segundo plano. Ele mantém essas configurações de privacidade padrão — como o bloqueio de cookies de terceiros — e traz de volta o suporte à Chrome Web Store sem abrir mão da privacidade. As extensões se instalam e se atualizam automaticamente, e as verificações de atualização enviam só o essencial (como IDs e versões das extensões), nunca detalhes de hardware, IDs de instalação nem dados de uso.",
       "ungoogled": "ungoogled-chromium"
     },
     "bug": {

@@ -89,7 +89,7 @@
     },
     "private": {
       "question": "How does Clair keep my browsing private?",
-      "answer": "Clair is built on {ungoogled}, which removes Google's services and background requests from Chromium. Clair keeps its privacy defaults, such as blocked third-party cookies, and adds what ungoogled-chromium leaves out without giving up that privacy: extensions from the Chrome Web Store install and update automatically, and each update check sends only what it needs, such as each extension's ID and version, and no hardware details, install IDs, or usage data.",
+      "answer": "Clair is built on {ungoogled}, which removes Google's services and background requests from Chromium. It keeps those privacy defaults—like blocked third-party cookies—while adding back Chrome Web Store support without the privacy trade-offs. Extensions install and update automatically, and update checks send only the essentials (like extension IDs and versions), never hardware details, install IDs, or usage data.",
       "ungoogled": "ungoogled-chromium"
     },
     "bug": {

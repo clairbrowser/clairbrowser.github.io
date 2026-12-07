@@ -89,7 +89,7 @@
     },
     "private": {
       "question": "Clair 如何保護我的瀏覽隱私？",
-      "answer": "Clair 以 {ungoogled} 為基礎，它從 Chromium 中移除了 Google 的服務和背景請求。Clair 保留了它的預設隱私設定，例如封鎖第三方 Cookie，並在不犧牲隱私的前提下補上 ungoogled-chromium 缺少的功能：Chrome Web Store 的擴充功能會自動安裝和更新，每次檢查更新只傳送必要的資訊，例如每個擴充功能的 ID 和版本，不會傳送硬體詳情、安裝 ID 或使用資料。",
+      "answer": "Clair 以 {ungoogled} 為基礎，它從 Chromium 中移除了 Google 的服務和背景請求。Clair 保留了這些預設隱私設定——例如封鎖第三方 Cookie——同時在不犧牲隱私的前提下重新支援 Chrome Web Store。擴充功能會自動安裝和更新，檢查更新時只傳送必要的資訊（例如擴充功能的 ID 和版本），絕不傳送硬體詳情、安裝 ID 或使用資料。",
       "ungoogled": "ungoogled-chromium"
     },
     "bug": {

@@ -89,7 +89,7 @@
     },
     "private": {
       "question": "Clair 如何保护我的浏览隐私？",
-      "answer": "Clair 基于 {ungoogled}，它从 Chromium 中移除了 Google 的服务和后台请求。Clair 保留了它的默认隐私设置，例如阻止第三方 Cookie，并在不牺牲隐私的前提下补上 ungoogled-chromium 缺少的功能：Chrome Web Store 的扩展程序会自动安装和更新，每次检查更新只发送必要的信息，例如每个扩展程序的 ID 和版本，不会发送硬件详情、安装 ID 或使用数据。",
+      "answer": "Clair 基于 {ungoogled}，它从 Chromium 中移除了 Google 的服务和后台请求。Clair 保留了这些默认隐私设置——例如阻止第三方 Cookie——同时在不牺牲隐私的前提下重新支持 Chrome Web Store。扩展程序会自动安装和更新，检查更新时只发送必要的信息（例如扩展程序的 ID 和版本），绝不发送硬件详情、安装 ID 或使用数据。",
       "ungoogled": "ungoogled-chromium"
     },
     "bug": {
