@@ -8,6 +8,7 @@
     "label": "網站",
     "home": "Clair 首頁",
     "faqs": "常見問題",
+    "beta": "測試版",
     "download": "下載 Mac 版",
     "back": "返回 Clair 首頁",
     "switchTo": "切換到繁體中文"
@@ -61,8 +62,12 @@
   },
   "faqs": {
     "title": "常見問題",
-    "description": "關於 Clair 的解答：未來計畫、如何回報錯誤或漏洞、Clair 收集什麼，以及它是如何開發的。",
+    "description": "關於 Clair 的解答：Clair 1.0 何時發布、未來計畫、如何回報錯誤或漏洞、Clair 收集哪些資料，以及它是如何開發的。",
     "updated": "更新於 2026 年 12 月",
+    "release": {
+      "question": "Clair 1.0 何時發布？",
+      "answer": "Clair 1.0 於 2027 年 1 月發布。大部分功能已經完成，目前的重點是打磨細節和修正錯誤。"
+    },
     "planned": {
       "question": "還計畫推出哪些功能？",
       "items": {

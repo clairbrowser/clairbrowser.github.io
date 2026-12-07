@@ -60,22 +60,32 @@ onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
     "
   >
     <div class="flex min-h-14 w-full max-w-[112rem] items-center justify-between">
-      <NuxtLink
-        :to="localePath('/')"
-        :aria-label="isHome ? $t('nav.home') : $t('nav.back')"
-        class="group -m-1.5 flex shrink-0 items-center gap-3 rounded-2xl p-1.5"
-      >
-        <span class="relative size-10 overflow-hidden rounded-[0.5625rem]">
-          <ClairLogo
-            class="size-10 transition duration-300 ease-out-expo group-hover:-translate-x-full group-hover:scale-x-50 group-hover:scale-y-75 group-hover:opacity-0 group-focus-visible:-translate-x-full group-focus-visible:scale-x-50 group-focus-visible:scale-y-75 group-focus-visible:opacity-0"
-          />
-          <UiIcon
-            name="home"
-            class="absolute inset-1 size-8 origin-right translate-x-2 scale-50 opacity-0 blur-xs transition duration-300 ease-out-expo group-hover:translate-x-0 group-hover:scale-100 group-hover:opacity-100 group-hover:blur-none group-focus-visible:translate-x-0 group-focus-visible:scale-100 group-focus-visible:opacity-100 group-focus-visible:blur-none"
-          />
-        </span>
-        <span class="text-2xl font-bold">{{ $t("site.name") }}</span>
-      </NuxtLink>
+      <div class="flex shrink-0 items-center gap-1">
+        <NuxtLink
+          :to="localePath('/')"
+          :aria-label="isHome ? $t('nav.home') : $t('nav.back')"
+          class="group -m-1.5 flex shrink-0 items-center gap-3 rounded-2xl p-1.5"
+        >
+          <span class="relative size-10 overflow-hidden rounded-[0.5625rem]">
+            <ClairLogo
+              class="size-10 transition duration-300 ease-out-expo group-hover:-translate-x-full group-hover:scale-x-50 group-hover:scale-y-75 group-hover:opacity-0 group-focus-visible:-translate-x-full group-focus-visible:scale-x-50 group-focus-visible:scale-y-75 group-focus-visible:opacity-0"
+            />
+            <UiIcon
+              name="home"
+              class="absolute inset-1 size-8 origin-right translate-x-2 scale-50 opacity-0 blur-xs transition duration-300 ease-out-expo group-hover:translate-x-0 group-hover:scale-100 group-hover:opacity-100 group-hover:blur-none group-focus-visible:translate-x-0 group-focus-visible:scale-100 group-focus-visible:opacity-100 group-focus-visible:blur-none"
+            />
+          </span>
+          <span class="text-2xl font-bold">{{ $t("site.name") }}</span>
+        </NuxtLink>
+        <!-- Clair is in beta. The label sits like a superscript on the name and
+           leads to the FAQs, which open with when Clair 1.0 launches. -->
+        <NuxtLink
+          :to="localePath('/faqs')"
+          class="mb-4 shrink-0 rounded-md bg-ink/6 px-1.5 py-0.5 text-xs font-bold tracking-wide text-ink-soft transition duration-300 hover:bg-ink/10"
+        >
+          {{ $t("nav.beta") }}
+        </NuxtLink>
+      </div>
 
       <nav :aria-label="$t('nav.label')" class="flex min-w-0 items-center sm:gap-1.5">
         <Transition

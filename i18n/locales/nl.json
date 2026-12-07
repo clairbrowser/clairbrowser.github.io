@@ -8,6 +8,7 @@
     "label": "Website",
     "home": "Clair-startpagina",
     "faqs": "FAQ",
+    "beta": "Bèta",
     "download": "Download voor Mac",
     "back": "Terug naar de startpagina van Clair",
     "switchTo": "Overschakelen naar Nederlands"
@@ -61,8 +62,12 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Antwoorden over Clair: wat er gepland is, hoe je een bug of een kwetsbaarheid meldt, wat Clair verzamelt en hoe het wordt ontwikkeld.",
+    "description": "Antwoorden over Clair: wanneer Clair 1.0 verschijnt, wat er gepland is, hoe je bugs of kwetsbaarheden meldt, welke gegevens Clair verzamelt en hoe het wordt ontwikkeld.",
     "updated": "Bijgewerkt in december 2026",
+    "release": {
+      "question": "Wanneer verschijnt Clair 1.0?",
+      "answer": "Clair 1.0 verschijnt in januari 2027. De meeste functies zijn al klaar, en de focus ligt nu op afwerking en het oplossen van bugs."
+    },
     "planned": {
       "question": "Welke andere functies zijn gepland?",
       "items": {

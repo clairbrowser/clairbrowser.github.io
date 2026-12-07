@@ -8,6 +8,7 @@
     "label": "Website",
     "home": "Clair-Startseite",
     "faqs": "FAQ",
+    "beta": "Beta",
     "download": "Für Mac herunterladen",
     "back": "Zurück zur Startseite von Clair",
     "switchTo": "Zu Deutsch wechseln"
@@ -61,8 +62,12 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Antworten rund um Clair: was geplant ist, wie du einen Fehler oder eine Sicherheitslücke meldest, was Clair erfasst und wie es entwickelt wird.",
+    "description": "Antworten rund um Clair: wann Clair 1.0 erscheint, was geplant ist, wie du Fehler oder Sicherheitslücken meldest, welche Daten Clair erfasst und wie es entwickelt wird.",
     "updated": "Aktualisiert im Dezember 2026",
+    "release": {
+      "question": "Wann erscheint Clair 1.0?",
+      "answer": "Clair 1.0 erscheint im Januar 2027. Die meisten Funktionen sind bereits fertig, und jetzt geht es um den Feinschliff und das Beheben von Fehlern."
+    },
     "planned": {
       "question": "Welche weiteren Funktionen sind geplant?",
       "items": {

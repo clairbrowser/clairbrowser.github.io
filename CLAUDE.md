@@ -42,6 +42,18 @@ The package manager is pnpm, pinned in `package.json`. The Node version is pinne
 - 2-space indent, LF line endings, final newline, no trailing whitespace, as set in `.editorconfig`.
 - **Use the Oxford comma** in English text: "red, green, and blue", never "red, green and blue". This covers the copy in `en.json`, comments, documentation, commit messages, and pull request titles. Other languages follow their own punctuation.
 
+## Writing style
+
+- **Use present tense by default.** Describe behavior, sequences, and cause-and-effect in present simple—avoid `will`.
+  - Do: "If `noWait` is true, playback stops and control returns to the caller."
+  - Don't: "If `noWait` is true, playback will stop and control will return to the caller."
+- **Reserve future tense for unreleased items.** Use `will` only when referring to a product, feature, or release that is not yet available (e.g., "Clair 1.0 will launch in January 2027").
+- **Prevent tense drift.** Keep sequences of steps or events consistently in present tense instead of shifting to future tense mid-sentence.
+- **Prefer active voice.** Make the actor the subject; avoid passive constructions unless the actor is unknown or irrelevant.
+  - Do: "The app validates the config before starting."
+  - Don't: "The config is validated by the app before starting."
+- **Write a version as "Clair 1.0"**, never "v1.0", "version 1.0", or a bare "1.0".
+
 ## Dependencies
 
 - TypeScript is held at 6.0, because `vue-tsc` and `typescript-eslint` don't support 6.1 or 7 yet. Dependabot is told to skip newer versions. Raise it only once `pnpm peers check` passes.
