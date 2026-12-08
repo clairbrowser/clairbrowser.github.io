@@ -25,6 +25,7 @@
     "requirements": "macOS 15.6 以降（Apple シリコン）",
     "stageAlt": "Clair のウィンドウ。ページの横のサイドバーにタブが並んでいます。",
     "featuresHeading": "機能",
+    "sponsors": "スポンサー",
     "features": {
       "chromium": {
         "title": "Chromium",

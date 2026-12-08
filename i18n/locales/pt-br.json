@@ -25,6 +25,7 @@
     "requirements": "macOS 15.6 ou posterior (Apple Silicon)",
     "stageAlt": "A janela do Clair, com as guias em uma barra lateral ao lado da página.",
     "featuresHeading": "Recursos",
+    "sponsors": "Nossos patrocinadores",
     "features": {
       "chromium": {
         "title": "Chromium",

@@ -1,7 +1,7 @@
 <!-- The small interface icons, drawn on a 24px grid in one 2.25px round stroke. -->
 <script setup lang="ts">
 defineProps<{
-  name: "faqs" | "code" | "home" | "mac" | "document" | "lock" | "globe";
+  name: "faqs" | "code" | "home" | "mac" | "document" | "lock" | "globe" | "heart";
 }>();
 </script>
 
@@ -65,6 +65,9 @@ defineProps<{
     <template v-else-if="name === 'globe'">
       <circle cx="12" cy="12" r="9" />
       <path d="M3 12h18M12 3c-2.4 2.5-3.6 5.5-3.6 9s1.2 6.5 3.6 9c2.4-2.5 3.6-5.5 3.6-9S14.4 5.5 12 3Z" />
+    </template>
+    <template v-else-if="name === 'heart'">
+      <path d="M12 20.5s-8.5-5-8.5-11A4.75 4.75 0 0 1 12 6.8a4.75 4.75 0 0 1 8.5 2.7c0 6-8.5 11-8.5 11Z" />
     </template>
     <template v-else-if="name === 'document'">
       <path d="M8.5 3h5L19 8.5v9a3.5 3.5 0 0 1-3.5 3.5h-7A3.5 3.5 0 0 1 5 17.5v-11A3.5 3.5 0 0 1 8.5 3Z" />

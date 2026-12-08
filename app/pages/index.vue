@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import getmacDark from "~/assets/images/sponsors/getmac-dark.svg";
+import getmacWhite from "~/assets/images/sponsors/getmac-white.svg";
 import type { FeatureName } from "~/components/FeatureIcon.vue";
 
 // What Clair is, then how you browse with it: one row each on a wide screen.
@@ -15,7 +17,7 @@ const features: FeatureName[] = [
 </script>
 
 <template>
-  <main class="flex flex-1 flex-col items-center px-6 pt-8 pb-20 sm:px-8 sm:pt-12 sm:pb-28 xl:px-36">
+  <main class="flex flex-1 flex-col items-center px-6 pt-8 pb-14 sm:px-8 sm:pt-12 sm:pb-20 xl:px-36">
     <section class="w-full max-w-5xl text-center">
       <h1
         class="text-[clamp(2.25rem,11.2vw,6rem)] leading-[1.05] font-bold tracking-tight motion-safe:animate-rise sm:leading-none sm:tracking-[-0.035em]"
@@ -48,7 +50,7 @@ const features: FeatureName[] = [
             </span>
           </a>
         </div>
-        <SystemRequirements class="mt-5" />
+        <SystemRequirements class="mt-6" />
       </div>
     </section>
 
@@ -72,9 +74,30 @@ const features: FeatureName[] = [
       </ul>
     </section>
 
-    <section class="mt-24 flex flex-col items-center sm:mt-28">
+    <section class="mt-20 flex flex-col items-center sm:mt-24">
       <DownloadButton />
-      <SystemRequirements class="mt-7" />
+      <SystemRequirements class="mt-6" />
+    </section>
+
+    <!-- The logos are the sponsor's own files, served by the site so that a
+         page load never contacts the sponsor. The browser fetches only the
+         one that suits the colour scheme. -->
+    <section aria-labelledby="sponsors-heading" class="mt-16 flex flex-col items-center sm:mt-20">
+      <h2 id="sponsors-heading" class="flex items-center gap-2 text-sm font-bold text-ink-faint">
+        <UiIcon name="heart" class="size-5" />
+        {{ $t("home.sponsors") }}
+      </h2>
+      <a
+        :href="clair.getmac"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mt-2 rounded-lg opacity-80 transition duration-300 ease-out-expo hover:opacity-100"
+      >
+        <picture>
+          <source :srcset="getmacWhite" media="(prefers-color-scheme: dark)" />
+          <img :src="getmacDark" alt="GetMac" width="1661" height="514" class="h-10 w-auto sm:h-12" />
+        </picture>
+      </a>
     </section>
   </main>
 </template>

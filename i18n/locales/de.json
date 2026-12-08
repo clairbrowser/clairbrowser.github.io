@@ -25,6 +25,7 @@
     "requirements": "macOS 15.6 oder neuer (Apple Silicon)",
     "stageAlt": "Das Fenster von Clair, mit Tabs in einer Seitenleiste neben der Seite.",
     "featuresHeading": "Funktionen",
+    "sponsors": "Unsere Sponsoren",
     "features": {
       "chromium": {
         "title": "Chromium",

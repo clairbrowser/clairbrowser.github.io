@@ -25,6 +25,7 @@
     "requirements": "macOS 15.6 o posterior (Apple Silicon)",
     "stageAlt": "La ventana de Clair, con las pestañas en una barra lateral junto a la página.",
     "featuresHeading": "Funciones",
+    "sponsors": "Nuestros patrocinadores",
     "features": {
       "chromium": {
         "title": "Chromium",

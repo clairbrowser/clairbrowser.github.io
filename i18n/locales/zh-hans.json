@@ -25,6 +25,7 @@
     "requirements": "macOS 15.6 或更高版本（Apple 芯片）",
     "stageAlt": "Clair 的窗口，标签页位于页面旁的侧边栏中。",
     "featuresHeading": "功能",
+    "sponsors": "我们的赞助商",
     "features": {
       "chromium": {
         "title": "Chromium",

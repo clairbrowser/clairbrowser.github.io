@@ -14,4 +14,6 @@ export const clair = {
   feedbackEmail: "feedback@clairbrowser.com",
   cabbit: "https://en.wikipedia.org/wiki/Cabbit",
   ungoogledChromium: "https://github.com/ungoogled-software/ungoogled-chromium",
+  // Clair's sponsor, whose Macs run Clair's builds.
+  getmac: "https://getmac.io",
 } as const;

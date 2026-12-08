@@ -25,6 +25,7 @@
     "requirements": "macOS 15.6 или новее (Apple Silicon)",
     "stageAlt": "Окно Clair: вкладки на боковой панели рядом со страницей.",
     "featuresHeading": "Возможности",
+    "sponsors": "Наши спонсоры",
     "features": {
       "chromium": {
         "title": "Chromium",
