@@ -24,6 +24,19 @@
     "license": "GPLv3",
     "requirements": "macOS 15.6 이상 (Apple 실리콘)",
     "stageAlt": "페이지 옆 사이드바에 탭이 있는 Clair의 창.",
+    "stagePause": "애니메이션 일시 정지",
+    "stagePlay": "애니메이션 재생",
+    "stageReplay": "애니메이션 다시 재생",
+    "demo": {
+      "home": "홈",
+      "work": "업무",
+      "newTab": "새 탭",
+      "clear": "지우기",
+      "moveLeft": "왼쪽으로 이동",
+      "moveRight": "오른쪽으로 이동",
+      "separate": "탭 분리",
+      "closeTab": "이 탭 닫기"
+    },
     "featuresHeading": "기능",
     "sponsors": "후원사",
     "features": {

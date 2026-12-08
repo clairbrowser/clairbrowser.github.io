@@ -24,6 +24,19 @@
     "license": "GPLv3",
     "requirements": "macOS 15.6 ou posterior (Apple Silicon)",
     "stageAlt": "A janela do Clair, com as guias em uma barra lateral ao lado da página.",
+    "stagePause": "Pausar a animação",
+    "stagePlay": "Reproduzir a animação",
+    "stageReplay": "Reproduzir a animação novamente",
+    "demo": {
+      "home": "Início",
+      "work": "Trabalho",
+      "newTab": "Nova guia",
+      "clear": "Limpar",
+      "moveLeft": "Mover para a esquerda",
+      "moveRight": "Mover para a direita",
+      "separate": "Separar visualizações",
+      "closeTab": "Fechar esta guia"
+    },
     "featuresHeading": "Recursos",
     "sponsors": "Nossos patrocinadores",
     "features": {

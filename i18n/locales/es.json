@@ -24,6 +24,19 @@
     "license": "GPLv3",
     "requirements": "macOS 15.6 o posterior (Apple Silicon)",
     "stageAlt": "La ventana de Clair, con las pestañas en una barra lateral junto a la página.",
+    "stagePause": "Pausar la animación",
+    "stagePlay": "Reproducir la animación",
+    "stageReplay": "Reproducir la animación de nuevo",
+    "demo": {
+      "home": "Inicio",
+      "work": "Trabajo",
+      "newTab": "Nueva pestaña",
+      "clear": "Borrar",
+      "moveLeft": "Mover a la izquierda",
+      "moveRight": "Mover a la derecha",
+      "separate": "Separar vistas",
+      "closeTab": "Cerrar esta pestaña"
+    },
     "featuresHeading": "Funciones",
     "sponsors": "Nuestros patrocinadores",
     "features": {

@@ -24,6 +24,19 @@
     "license": "GPLv3",
     "requirements": "macOS 15.6 或更高版本（Apple 芯片）",
     "stageAlt": "Clair 的窗口，标签页位于页面旁的侧边栏中。",
+    "stagePause": "暂停动画",
+    "stagePlay": "播放动画",
+    "stageReplay": "重新播放动画",
+    "demo": {
+      "home": "主页",
+      "work": "工作",
+      "newTab": "新标签页",
+      "clear": "清除",
+      "moveLeft": "向左移动",
+      "moveRight": "向右移动",
+      "separate": "分开标签页",
+      "closeTab": "关闭此标签页"
+    },
     "featuresHeading": "功能",
     "sponsors": "我们的赞助商",
     "features": {

@@ -24,6 +24,19 @@
     "license": "GPLv3",
     "requirements": "macOS 15.6 oder neuer (Apple Silicon)",
     "stageAlt": "Das Fenster von Clair, mit Tabs in einer Seitenleiste neben der Seite.",
+    "stagePause": "Animation anhalten",
+    "stagePlay": "Animation abspielen",
+    "stageReplay": "Animation erneut abspielen",
+    "demo": {
+      "home": "Start",
+      "work": "Arbeit",
+      "newTab": "Neuer Tab",
+      "clear": "Leeren",
+      "moveLeft": "Nach links verschieben",
+      "moveRight": "Nach rechts verschieben",
+      "separate": "Ansichten trennen",
+      "closeTab": "Diesen Tab schließen"
+    },
     "featuresHeading": "Funktionen",
     "sponsors": "Unsere Sponsoren",
     "features": {

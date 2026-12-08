@@ -1,7 +1,7 @@
 <!-- The small interface icons, drawn on a 24px grid in one 2.25px round stroke. -->
 <script setup lang="ts">
 defineProps<{
-  name: "faqs" | "code" | "home" | "mac" | "document" | "lock" | "globe" | "heart";
+  name: "faqs" | "code" | "home" | "mac" | "document" | "lock" | "globe" | "heart" | "pause" | "play" | "replay";
 }>();
 </script>
 
@@ -69,6 +69,19 @@ defineProps<{
     <template v-else-if="name === 'heart'">
       <path d="M12 20.5s-8.5-5-8.5-11A4.75 4.75 0 0 1 12 6.8a4.75 4.75 0 0 1 8.5 2.7c0 6-8.5 11-8.5 11Z" />
     </template>
+    <template v-else-if="name === 'pause'">
+      <rect x="6.5" y="5.5" width="3.5" height="13" rx="1.25" fill="currentColor" />
+      <rect x="14" y="5.5" width="3.5" height="13" rx="1.25" fill="currentColor" />
+    </template>
+    <!-- Under the pointer of a group, the triangle grows where it is. -->
+    <template v-else-if="name === 'play'">
+      <path d="M8.5 6v12l9.5-6Z" fill="currentColor" class="icon-part motion-safe:group-hover:scale-115" />
+    </template>
+    <!-- Under the pointer of a group, the arrow winds back a quarter turn. -->
+    <g v-else-if="name === 'replay'" class="icon-part motion-safe:group-hover:-rotate-90">
+      <path d="M3.5 12a8.5 8.5 0 1 0 8.5-8.5c-2.4 0-4.65.95-6.37 2.59L3.5 8.25" />
+      <path d="M3.5 3.5v4.75h4.75" />
+    </g>
     <template v-else-if="name === 'document'">
       <path d="M8.5 3h5L19 8.5v9a3.5 3.5 0 0 1-3.5 3.5h-7A3.5 3.5 0 0 1 5 17.5v-11A3.5 3.5 0 0 1 8.5 3Z" />
       <path d="M13.5 3v4.5a1 1 0 0 0 1 1H19M9 13h6M9 16.5h4" />

@@ -24,6 +24,19 @@
     "license": "GPLv3",
     "requirements": "macOS 15.6 of nieuwer (Apple Silicon)",
     "stageAlt": "Het venster van Clair, met tabbladen in een zijbalk naast de pagina.",
+    "stagePause": "Animatie pauzeren",
+    "stagePlay": "Animatie afspelen",
+    "stageReplay": "Animatie opnieuw afspelen",
+    "demo": {
+      "home": "Home",
+      "work": "Werk",
+      "newTab": "Nieuw tabblad",
+      "clear": "Wissen",
+      "moveLeft": "Naar links verplaatsen",
+      "moveRight": "Naar rechts verplaatsen",
+      "separate": "Tabbladen scheiden",
+      "closeTab": "Dit tabblad sluiten"
+    },
     "featuresHeading": "Functies",
     "sponsors": "Onze sponsors",
     "features": {

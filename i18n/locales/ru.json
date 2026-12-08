@@ -24,6 +24,19 @@
     "license": "GPLv3",
     "requirements": "macOS 15.6 или новее (Apple Silicon)",
     "stageAlt": "Окно Clair: вкладки на боковой панели рядом со страницей.",
+    "stagePause": "Приостановить анимацию",
+    "stagePlay": "Воспроизвести анимацию",
+    "stageReplay": "Воспроизвести анимацию снова",
+    "demo": {
+      "home": "Главный",
+      "work": "Работа",
+      "newTab": "Новая вкладка",
+      "clear": "Очистить",
+      "moveLeft": "Переместить влево",
+      "moveRight": "Переместить вправо",
+      "separate": "Разделить вкладки",
+      "closeTab": "Закрыть эту вкладку"
+    },
     "featuresHeading": "Возможности",
     "sponsors": "Наши спонсоры",
     "features": {

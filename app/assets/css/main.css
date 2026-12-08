@@ -45,6 +45,33 @@
   --animate-rise: rise 0.8s var(--ease-out-expo) both;
   --animate-swipe: swipe 0.7s var(--ease-out-expo) 0.55s both;
 
+  /* In the window on the stage, a split's panes arrive where a tab is dropped:
+     the dragged tab's image dissolves, the dropped page fades in beneath it,
+     and each pane's header slides down into place. */
+  --animate-demo-arrive: demo-arrive 0.24s var(--ease-out-expo) both;
+  --animate-demo-header: demo-header 0.24s var(--ease-out-expo) both;
+
+  --animate-demo-leave: demo-leave 0.24s var(--ease-out-expo) both;
+
+  @keyframes demo-leave {
+    to {
+      opacity: 0;
+      scale: 1.05;
+    }
+  }
+
+  @keyframes demo-arrive {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes demo-header {
+    from {
+      margin-top: -32px;
+    }
+  }
+
   @keyframes rise {
     from {
       opacity: 0;

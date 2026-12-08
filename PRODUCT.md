@@ -38,6 +38,8 @@ The site's one-line description is "Clair is an open-source browser for Mac." Be
 
 Clair is in beta, and the header says so beside the name. The FAQs open with its release: Clair 1.0 launches in January 2027, most features are already built, and the focus is now on polish and bug fixes (owner, 2026-12-06).
 
+Under the headline, the home page shows Clair's window, drawn in code, with a pointer that switches tabs, makes a split view, and switches Spaces (owner, 2026-12-08). The window shows the owner's sample pages, the Wikipedia articles on the cat and the rabbit, with Gmail, Google Calendar, and Slack as favorites, and Clair's own site in a second Space.
+
 Below the closing download button, the home page credits Clair's sponsor, GetMac, with its logo (owner, 2026-12-07).
 
 The FAQs add that Clair does not collect or transfer personal information off the Mac, and the privacy policy says Clair collects no data and no personal information.
@@ -76,7 +78,9 @@ All paths are in the sibling clair repository (`../clair`).
 - Releases: GitHub releases of `clairbrowser/clair`.
 - Licence terms: `LICENSE` (GPLv3), `resources/icon/LICENSE` (artwork), `CREDITS.md`.
 
-Absent, and not to be fabricated: screenshots or recordings of Clair (none are in this repository; they must be captured from the real app), testimonials, user or download counts, benchmarks, press coverage, and any comparison data against other browsers.
+- The window on the stage: drawn from `native/ClairUI/` (`Metrics.swift`, `Fills.swift`, `WindowLayout.swift`), the specs in `openspec/specs/`, and captures of the running app in Light and Dark Mode (2026-12-08). Its strings are from `native/ClairUI/Localizable.xcstrings`.
+
+Absent, and not to be fabricated: testimonials, user or download counts, benchmarks, press coverage, and any comparison data against other browsers.
 
 ## Product Principles
 
