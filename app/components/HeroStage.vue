@@ -28,7 +28,7 @@ const label = computed(() => {
 
 <template>
   <div
-    class="wallpaper @container relative w-full overflow-hidden rounded-3xl p-[4%] select-none sm:rounded-4xl sm:p-[6%] lg:rounded-5xl"
+    class="wallpaper relative w-full overflow-hidden rounded-3xl p-[4%] select-none sm:rounded-4xl sm:p-[6%] lg:rounded-5xl"
   >
     <DemoWindow
       :playing="status === 'playing'"
@@ -39,15 +39,20 @@ const label = computed(() => {
       @progress="showProgress"
     />
 
-    <!-- The bar sits in the middle of the margin under the window. The margin
-         is a share of the stage's whole width, and cqw a share of the width
-         inside it, which is why the numbers are not 2 and 3. -->
+    <!-- The bar sits in the middle of the margin under the window. Its holder
+         is that margin: no height of its own, and half the margin as padding
+         above and below, which is a share of the stage's width as the margin
+         is. -->
     <div
       aria-hidden="true"
-      class="pointer-events-none absolute inset-x-0 bottom-[calc(2.17cqw-1.5px)] mx-auto h-[3px] w-14 overflow-hidden rounded-full bg-ground/30 transition-opacity duration-300 ease-out-expo sm:bottom-[calc(3.41cqw-2px)] sm:h-1 sm:w-24 dark:bg-ink/30"
+      class="pointer-events-none absolute inset-x-0 bottom-0 box-content h-0 py-[2%] transition-opacity duration-300 ease-out-expo sm:py-[3%]"
       :class="status === 'playing' || status === 'paused' ? '' : 'opacity-0'"
     >
-      <div ref="bar" class="h-full origin-left scale-x-0 rounded-full bg-ground dark:bg-ink" />
+      <div
+        class="mx-auto h-[3px] w-14 -translate-y-1/2 overflow-hidden rounded-full bg-ground/30 sm:h-1 sm:w-24 dark:bg-ink/30"
+      >
+        <div ref="bar" class="h-full origin-left scale-x-0 rounded-full bg-ground dark:bg-ink" />
+      </div>
     </div>
 
     <!-- The one control. While the scene plays it steps aside, and shows only
