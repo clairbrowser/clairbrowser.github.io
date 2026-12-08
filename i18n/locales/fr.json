@@ -85,11 +85,11 @@
     },
     "import": {
       "question": "Puis-je importer mes données depuis un autre navigateur ?",
-      "answer": "Oui. Choisissez Clair › Import from Another Browser… pour importer depuis Arc, Dia, Google Chrome ou Safari. Depuis Arc et Dia, Clair reprend vos Spaces, favoris, onglets épinglés, signets, historique et extensions ; depuis Chrome, vos onglets épinglés, signets, historique et extensions ; et depuis Safari, vos signets et votre historique."
+      "answer": "Oui. Choisissez Clair › Importer depuis un autre navigateur… pour importer depuis Arc, Dia, Google Chrome ou Safari. Depuis Arc et Dia, Clair reprend vos Spaces, raccourcis, onglets épinglés, favoris, historique et extensions ; depuis Chrome, vos onglets épinglés, favoris, historique et extensions ; et depuis Safari, vos favoris et votre historique."
     },
     "private": {
       "question": "Comment Clair protège-t-il ma navigation ?",
-      "answer": "Clair repose sur {ungoogled}, qui retire de Chromium les services de Google et les requêtes en arrière-plan. Il conserve ces réglages de confidentialité par défaut — comme le blocage des cookies tiers — tout en rétablissant la prise en charge du Chrome Web Store, sans compromis sur la confidentialité. Les extensions s’installent et se mettent à jour automatiquement, et les vérifications de mise à jour n’envoient que l’essentiel (comme les identifiants et les versions des extensions), jamais de détails matériels, d’identifiants d’installation ni de données d’utilisation.",
+      "answer": "Clair repose sur {ungoogled}, qui retire de Chromium les services de Google et les requêtes en arrière-plan. Il conserve ces paramètres de confidentialité par défaut — comme le blocage des cookies tiers — tout en rétablissant la prise en charge du Chrome Web Store, sans compromis sur la confidentialité. Les extensions s’installent et se mettent à jour automatiquement, et les vérifications de mise à jour n’envoient que l’essentiel (comme les identifiants et les versions des extensions), jamais de détails matériels, d’identifiants d’installation ni de données d’utilisation.",
       "ungoogled": "ungoogled-chromium"
     },
     "bug": {

@@ -23,7 +23,7 @@
     "source": "Bekijk de broncode",
     "license": "GPLv3",
     "requirements": "macOS 15.6 of nieuwer (Apple Silicon)",
-    "stageAlt": "Het venster van Clair, met tabbladen in een navigatiekolom naast de pagina.",
+    "stageAlt": "Het venster van Clair, met tabbladen in een zijbalk naast de pagina.",
     "featuresHeading": "Functies",
     "features": {
       "chromium": {
@@ -44,7 +44,7 @@
       },
       "verticalTabs": {
         "title": "Verticale tabbladen",
-        "body": "Houd tabbladen in een navigatiekolom die verdwijnt als je ruimte nodig hebt."
+        "body": "Houd tabbladen in een zijbalk die verdwijnt als je ruimte nodig hebt."
       },
       "spaces": {
         "title": "Spaces",
@@ -85,7 +85,7 @@
     },
     "import": {
       "question": "Kan ik mijn gegevens uit een andere browser meenemen?",
-      "answer": "Ja. Kies Clair › Import from Another Browser… om te importeren uit Arc, Dia, Google Chrome of Safari. Uit Arc en Dia neemt Clair je Spaces, favorieten, vastgezette tabbladen, bladwijzers, geschiedenis en extensies mee; uit Chrome je vastgezette tabbladen, bladwijzers, geschiedenis en extensies; en uit Safari je bladwijzers en geschiedenis."
+      "answer": "Ja. Kies ‘Clair’ › ‘Importeren uit andere browser…’ om te importeren uit Arc, Dia, Google Chrome of Safari. Uit Arc en Dia neemt Clair je Spaces, favorieten, vastgezette tabbladen, bookmarks, geschiedenis en extensies mee; uit Chrome je vastgezette tabbladen, bookmarks, geschiedenis en extensies; en uit Safari je bookmarks en geschiedenis."
     },
     "private": {
       "question": "Hoe houdt Clair mijn surfgedrag privé?",

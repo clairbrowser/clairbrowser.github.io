@@ -48,11 +48,11 @@
       },
       "spaces": {
         "title": "Spaces",
-        "body": "Separa la navigazione di lavoro da quella personale, ognuna con le proprie schede e i propri accessi."
+        "body": "Separa la navigazione di lavoro da quella personale, ognuna con le proprie schede e i propri dati di accesso."
       },
       "peek": {
         "title": "Peek",
-        "body": "Fai clic su un link tenendo premuto Maiuscole per vederne l’anteprima senza lasciare la pagina."
+        "body": "Fai clic su un link tenendo premuto Maiusc per vederne l’anteprima senza lasciare la pagina."
       },
       "splitView": {
         "title": "Visualizzazione divisa",
@@ -85,7 +85,7 @@
     },
     "import": {
       "question": "Posso portare i miei dati da un altro browser?",
-      "answer": "Sì. Scegli Clair › Import from Another Browser… per importare da Arc, Dia, Google Chrome o Safari. Da Arc e Dia, Clair porta i tuoi Spaces, preferiti, schede fissate, segnalibri, cronologia ed estensioni; da Chrome, le tue schede fissate, segnalibri, cronologia ed estensioni; e da Safari, i tuoi segnalibri e la cronologia."
+      "answer": "Sì. Scegli Clair › Importa da un altro browser… per importare da Arc, Dia, Google Chrome o Safari. Da Arc e Dia, Clair porta i tuoi Spaces, scorciatoie, schede fissate, preferiti, cronologia ed estensioni; da Chrome, le tue schede fissate, preferiti, cronologia ed estensioni; e da Safari, i tuoi preferiti e la cronologia."
     },
     "private": {
       "question": "Come protegge Clair la mia navigazione?",

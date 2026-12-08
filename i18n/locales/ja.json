@@ -23,7 +23,7 @@
     "source": "ソースを見る",
     "license": "GPLv3",
     "requirements": "macOS 15.6 以降（Apple シリコン）",
-    "stageAlt": "Clair のウインドウ。ページの横のサイドバーにタブが並んでいます。",
+    "stageAlt": "Clair のウィンドウ。ページの横のサイドバーにタブが並んでいます。",
     "featuresHeading": "機能",
     "features": {
       "chromium": {
@@ -48,7 +48,7 @@
       },
       "spaces": {
         "title": "Spaces",
-        "body": "仕事とプライベートのブラウジングを分けて、それぞれ専用のタブとログインで使えます。"
+        "body": "仕事とプライベートのブラウジングを分けて、それぞれ専用のタブとログイン情報で使えます。"
       },
       "peek": {
         "title": "Peek",
@@ -56,13 +56,13 @@
       },
       "splitView": {
         "title": "分割ビュー",
-        "body": "同じウインドウで 2 つのタブを並べて表示できます。"
+        "body": "同じウィンドウで 2 つのタブを並べて表示できます。"
       }
     }
   },
   "faqs": {
     "title": "よくある質問",
-    "description": "Clair についての回答：Clair 1.0 のリリース時期、今後の予定、アカウントの要否、ほかのブラウザからの読み込み方法、Clair がブラウジングのプライバシーを守るしくみ、バグや脆弱性の報告方法、Clair が収集するデータ、開発の進め方。",
+    "description": "Clair についての回答：Clair 1.0 のリリース時期、今後の予定、アカウントの要否、ほかのブラウザからのインポート方法、Clair がブラウジングのプライバシーを守るしくみ、バグや脆弱性の報告方法、Clair が収集するデータ、開発の進め方。",
     "updated": "2026 年 12 月更新",
     "release": {
       "question": "Clair 1.0 はいつリリースされますか？",
@@ -74,7 +74,7 @@
         "sync": "iCloud によるタブの同期",
         "theme": "Space ごとのテーマカラー",
         "groups": "タブの自動グループ化",
-        "sendTo": "スマートフォン用の「Clair に送る」App",
+        "sendTo": "スマートフォン用の「Clair に送る」アプリ",
         "widevine": "Widevine DRM への対応",
         "languages": "対応言語の追加"
       }
@@ -85,7 +85,7 @@
     },
     "import": {
       "question": "ほかのブラウザからデータを移せますか？",
-      "answer": "はい。Clair › Import from Another Browser… を選ぶと、Arc、Dia、Google Chrome、Safari から読み込めます。Arc と Dia からは Spaces、お気に入り、固定したタブ、ブックマーク、履歴、拡張機能を、Chrome からは固定したタブ、ブックマーク、履歴、拡張機能を、Safari からはブックマークと履歴を読み込みます。"
+      "answer": "はい。「Clair」›「別のブラウザからインポート…」を選ぶと、Arc、Dia、Google Chrome、Safari からインポートできます。Arc と Dia からは Spaces、お気に入り、固定タブ、ブックマーク、履歴、拡張機能を、Chrome からは固定タブ、ブックマーク、履歴、拡張機能を、Safari からはブックマークと履歴をインポートします。"
     },
     "private": {
       "question": "Clair はどのようにブラウジングのプライバシーを守っていますか？",

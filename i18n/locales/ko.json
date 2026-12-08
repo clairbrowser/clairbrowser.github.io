@@ -28,14 +28,14 @@
     "features": {
       "chromium": {
         "title": "Chromium",
-        "body": "Chromium 기반에 개인정보 보호를 강화했습니다."
+        "body": "Chromium 기반에 개인 정보 보호를 강화했습니다."
       },
       "fast": {
         "title": "빠른 속도",
         "body": "Swift와 AppKit으로 macOS를 위해 만들었습니다."
       },
       "private": {
-        "title": "개인정보 보호",
+        "title": "개인 정보 보호",
         "body": "추적 없음, 가입 없음, AI 없음."
       },
       "languages": {
@@ -48,7 +48,7 @@
       },
       "spaces": {
         "title": "Spaces",
-        "body": "업무와 개인 브라우징을 나누어 각각 고유한 탭과 로그인으로 사용하세요."
+        "body": "업무와 개인 브라우징을 나누어 각각 고유한 탭과 로그인 정보로 사용하세요."
       },
       "peek": {
         "title": "Peek",
@@ -74,7 +74,7 @@
         "sync": "iCloud를 통한 탭 동기화",
         "theme": "Space마다 지정하는 테마 색상",
         "groups": "자동 탭 그룹",
-        "sendTo": "휴대폰용 'Clair로 보내기' 앱",
+        "sendTo": "휴대폰용 ‘Clair로 보내기’ 앱",
         "widevine": "Widevine DRM 지원",
         "languages": "더 많은 언어"
       }
@@ -85,7 +85,7 @@
     },
     "import": {
       "question": "다른 브라우저의 데이터를 가져올 수 있나요?",
-      "answer": "네. Clair › Import from Another Browser…를 선택하면 Arc, Dia, Google Chrome, Safari에서 가져올 수 있습니다. Arc와 Dia에서는 Spaces, 즐겨찾기, 고정된 탭, 북마크, 방문 기록, 확장 프로그램을, Chrome에서는 고정된 탭, 북마크, 방문 기록, 확장 프로그램을, Safari에서는 북마크와 방문 기록을 가져옵니다."
+      "answer": "네. ‘Clair’ › ‘다른 브라우저에서 가져오기…’를 선택하면 Arc, Dia, Google Chrome, Safari에서 가져올 수 있습니다. Arc와 Dia에서는 Spaces, 즐겨찾기, 고정 탭, 북마크, 방문 기록, 확장 프로그램을, Chrome에서는 고정 탭, 북마크, 방문 기록, 확장 프로그램을, Safari에서는 북마크와 방문 기록을 가져옵니다."
     },
     "private": {
       "question": "Clair는 브라우징 개인 정보를 어떻게 보호하나요?",

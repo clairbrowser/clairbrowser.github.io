@@ -85,7 +85,7 @@
     },
     "import": {
       "question": "Posso trazer meus dados de outro navegador?",
-      "answer": "Sim. Escolha Clair › Import from Another Browser… para importar do Arc, do Dia, do Google Chrome ou do Safari. Do Arc e do Dia, o Clair traz seus Spaces, favoritos, guias fixadas, marcadores, histórico e extensões; do Chrome, suas guias fixadas, marcadores, histórico e extensões; e do Safari, seus marcadores e histórico."
+      "answer": "Sim. Escolha Clair › Importar de outro navegador… para importar do Arc, do Dia, do Google Chrome ou do Safari. Do Arc e do Dia, o Clair traz seus Spaces, Preferidos, guias fixadas, favoritos, histórico e extensões; do Chrome, suas guias fixadas, favoritos, histórico e extensões; e do Safari, seus favoritos e histórico."
     },
     "private": {
       "question": "Como o Clair mantém minha navegação privada?",
