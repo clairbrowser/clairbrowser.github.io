@@ -24,6 +24,19 @@
     "license": "GPLv3",
     "requirements": "macOS 15.6 以降（Apple シリコン）",
     "stageAlt": "Clair のウィンドウ。ページの横のサイドバーにタブが並んでいます。",
+    "stagePause": "アニメーションを一時停止",
+    "stagePlay": "アニメーションを再生",
+    "stageReplay": "アニメーションをもう一度再生",
+    "demo": {
+      "home": "ホーム",
+      "work": "仕事",
+      "newTab": "新しいタブ",
+      "clear": "クリア",
+      "moveLeft": "左に移動",
+      "moveRight": "右に移動",
+      "separate": "タブを分離",
+      "closeTab": "このタブを閉じる"
+    },
     "featuresHeading": "機能",
     "sponsors": "スポンサー",
     "features": {

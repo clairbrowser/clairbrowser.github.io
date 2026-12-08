@@ -24,6 +24,19 @@
     "license": "GPLv3",
     "requirements": "macOS 15.6 o versioni successive (Apple Silicon)",
     "stageAlt": "La finestra di Clair, con le schede in una barra laterale accanto alla pagina.",
+    "stagePause": "Metti in pausa l’animazione",
+    "stagePlay": "Riproduci l’animazione",
+    "stageReplay": "Riproduci di nuovo l’animazione",
+    "demo": {
+      "home": "Home",
+      "work": "Lavoro",
+      "newTab": "Nuova scheda",
+      "clear": "Svuota",
+      "moveLeft": "Sposta a sinistra",
+      "moveRight": "Sposta a destra",
+      "separate": "Separa visualizzazioni",
+      "closeTab": "Chiudi questa scheda"
+    },
     "featuresHeading": "Funzioni",
     "sponsors": "I nostri sponsor",
     "features": {

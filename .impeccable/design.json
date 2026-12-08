@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T04:34:42Z",
+  "generatedAt": "2026-12-08T12:24:12Z",
   "title": "Design System: Clair",
   "extensions": {
     "colorMeta": {
@@ -300,8 +300,8 @@
       },
       {
         "name": "stage-window",
-        "value": "0 2rem 4rem -1rem rgb(38 10 58 / 0.55)",
-        "purpose": "Under the window on the stage's wallpaper."
+        "value": "0 32px 64px -16px rgb(38 10 58 / 0.55)",
+        "purpose": "Under the window on the stage's wallpaper, in the window's own px and scaled with it. The shadows inside the window are the app's own depth, part of the picture, and are not site shadows."
       }
     ],
     "motion": [
@@ -328,7 +328,7 @@
       {
         "name": "control-transition",
         "value": "300ms",
-        "purpose": "Hover and press transitions on buttons and links, the header taking its backdrop, the app icon swapping to the home icon, and a sponsor logo coming to full opacity."
+        "purpose": "Hover and press transitions on buttons and links, the header taking its backdrop, the app icon swapping to the home icon, a sponsor logo coming to full opacity, and the stage's button filling on hover."
       },
       {
         "name": "page-transition",
@@ -338,7 +338,7 @@
       {
         "name": "icon-part",
         "value": "transform, translate, scale, and rotate 0.5s ease-out-expo, about the part's own centre",
-        "purpose": "The moving parts of a feature icon while its item is hovered: the Chromium mark turning, the globe's meridian flipping, tabs and Spaces changing places, the peeked page coming forward, the split pages parting."
+        "purpose": "The moving parts of a feature icon while its item is hovered: the Chromium mark turning, the globe's meridian flipping, tabs and Spaces changing places, the peeked page coming forward, the split pages parting. Also the icon on the stage's button: the replay arrow winding back a quarter turn."
       },
       {
         "name": "strike",
@@ -358,12 +358,42 @@
       {
         "name": "reduced-motion",
         "value": "animation-duration and transition-duration 0.01ms on everything",
-        "purpose": "The global rule under prefers-reduced-motion: reduce. The load animations are also behind the no-preference check, and the FAQ script skips its animation."
+        "purpose": "The global rule under prefers-reduced-motion: reduce. The load animations are also behind the no-preference check, and the FAQ script skips its animation. The stage needs no check on load, because its scene plays for no one unasked; once the visitor presses play, the window turns its own transitions off, so each change lands whole in one frame."
       },
       {
         "name": "language-offer",
         "value": "opacity 0 and blur(4px) to clear, 500ms ease-out-expo; leaving, fade over 200ms",
         "purpose": "The header's offer to switch to the visitor's chosen language arriving."
+      },
+      {
+        "name": "stage-scene",
+        "value": "about 18s, once, on the visitor's press; then it stops and offers replay. Once started it runs only while not paused, at least 35% of the window is on screen, and the browser tab is visible",
+        "purpose": "A Mac pointer using the window on the stage: it switches tabs, drags a tab onto the page to split it, switches Spaces and back, and separates the split from its pane's menu, which leaves the window as it started. It never plays by itself, for any visitor. Pausing stops the pointer where it is, and playing carries on from there. Coming on screen never starts the scene or restarts it."
+      },
+      {
+        "name": "stage-button-aside",
+        "value": "opacity to 0 and scale to 0.9 over 300ms ease-out-expo, with no pointer events; back to full on keyboard focus",
+        "purpose": "The stage's button stepping aside while the scene plays, so that it never covers what it plays. It returns with the play icon when the scene is paused, and with the replay icon when it has ended."
+      },
+      {
+        "name": "stage-pointer",
+        "value": "420ms to 1050ms by distance, along a slight arc, ease-in-out; scale 0.86 over 100ms while pressed",
+        "purpose": "The pointer's moves in the stage's scene: it starts quickly and takes its time arriving."
+      },
+      {
+        "name": "stage-space-slide",
+        "value": "transform 350ms ease-out-expo",
+        "purpose": "The window's Spaces sliding from one to the other."
+      },
+      {
+        "name": "stage-split-drop",
+        "value": "page left and width, drop zone opacity, and the dragged tab's image, each 240ms ease-out-expo",
+        "purpose": "While a tab is dragged over the page in the window: the page moves aside, the drop zone fades in, and the dragged tab's image grows from a row into a card."
+      },
+      {
+        "name": "stage-drop",
+        "value": "demo-leave (to opacity 0, scale 1.05), demo-arrive (from opacity 0), and demo-header (from margin-top -32px), each 0.24s ease-out-expo",
+        "purpose": "The drop, as one beat: the dragged tab's image dissolves, the dropped page fades in beneath it, and each pane's header slides down into place."
       }
     ],
     "breakpoints": [
@@ -421,9 +451,9 @@
       "name": "Stage",
       "kind": "custom",
       "refersTo": "stage",
-      "description": "The icon's colour field as a wallpaper, holding the window: a real screenshot, or a frosted pane until one exists.",
-      "html": "<div class=\"ds-stage\"><div class=\"ds-stage-window\"><div class=\"ds-stage-pane\"></div></div></div>",
-      "css": ".ds-stage { position: relative; aspect-ratio: 2 / 1; width: 100%; overflow: hidden; border-radius: 2.5rem; background-color: #7b52f2; background-image: radial-gradient(ellipse 48.5% 48.5% at 92.2% 97%, #1fb2f0, #1fb2f000), radial-gradient(ellipse 53.4% 53.4% at 8.5% 98.3%, #4338c4, #4338c400), radial-gradient(ellipse 63% 63% at 85% 13.3%, #ffae12, #ff8a1cd9 45%, #ff7a2a00), radial-gradient(ellipse 52% 52% at 98.3% 61.9%, #a44bff, #a44bff00), radial-gradient(ellipse 52% 52% at 13.3% 10.9%, #ff2c9c, #ff2c9c00), radial-gradient(ellipse 43.7% 43.7% at 1.2% 51%, #ff3048, #ff304800), radial-gradient(ellipse 40% 40% at 50% 53.4%, #e23ad2bf, #e23ad200), linear-gradient(135deg, #ff4a8d, #7b52f2); } .ds-stage-window { position: absolute; top: 11%; left: 8%; width: 84%; overflow: hidden; border-radius: 1rem; box-shadow: 0 2rem 4rem -1rem rgb(38 10 58 / 0.55); } .ds-stage-pane { aspect-ratio: 16 / 10; background: color-mix(in oklab, var(--ground) 75%, transparent); backdrop-filter: blur(40px); }"
+      "description": "The icon's colour field as a wallpaper with an even margin, holding Clair's window, drawn in code from the app's own measurements and fills, and one button centred over it. Nothing plays until the visitor presses the button or the window; the scene then plays once and ends on replay, and the button steps aside while it plays. The sketch shows the window at rest, waiting, without its pointer; inside it the colours, type, and shadows are the app's, not the site's.",
+      "html": "<div class=\"ds-stage\"><div class=\"ds-stage-window\" role=\"img\" aria-label=\"Clair's window, with tabs in a sidebar beside the page.\"><div class=\"ds-stage-side\"><div class=\"ds-stage-lights\"><i></i><i></i><i></i></div><div class=\"ds-stage-url\">en.wikipedia.org</div><div class=\"ds-stage-tab ds-stage-tab-current\">Cat - Wikipedia</div><div class=\"ds-stage-tab\">Rabbit - Wikipedia</div><div class=\"ds-stage-tab\">Cabbit - Wikipedia</div></div><div class=\"ds-stage-page\"></div></div><button class=\"ds-stage-button\" type=\"button\" aria-label=\"Play the animation\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"ds-stage-play\" d=\"M8.5 6v12l9.5-6Z\" fill=\"currentColor\"/></svg></button></div>",
+      "css": ".ds-stage { position: relative; width: 100%; padding: 6%; overflow: hidden; border-radius: 2.5rem; background-color: #7b52f2; background-image: radial-gradient(ellipse 48.5% 48.5% at 92.2% 97%, #1fb2f0, #1fb2f000), radial-gradient(ellipse 53.4% 53.4% at 8.5% 98.3%, #4338c4, #4338c400), radial-gradient(ellipse 63% 63% at 85% 13.3%, #ffae12, #ff8a1cd9 45%, #ff7a2a00), radial-gradient(ellipse 52% 52% at 98.3% 61.9%, #a44bff, #a44bff00), radial-gradient(ellipse 52% 52% at 13.3% 10.9%, #ff2c9c, #ff2c9c00), radial-gradient(ellipse 43.7% 43.7% at 1.2% 51%, #ff3048, #ff304800), radial-gradient(ellipse 40% 40% at 50% 53.4%, #e23ad2bf, #e23ad200), linear-gradient(135deg, #ff4a8d, #7b52f2); } .ds-stage-window { position: relative; cursor: pointer; aspect-ratio: 1000 / 620; overflow: hidden; border-radius: 16px; background: rgb(241 241 241 / 0.85); backdrop-filter: blur(40px) saturate(1.5); box-shadow: 0 32px 64px -16px rgb(38 10 58 / 0.55); font-family: system-ui, -apple-system, sans-serif; font-size: 14px; color: rgb(0 0 0 / 0.85); } .ds-stage-side { position: absolute; inset: 0 auto 0 0; width: 228px; padding: 46px 8px 0; } .ds-stage-lights { position: absolute; top: 17px; left: 16px; display: flex; gap: 8px; } .ds-stage-lights i { width: 14px; height: 14px; border-radius: 50%; background: #ff5f57; box-shadow: inset 0 0 0 0.5px rgb(0 0 0 / 0.15); } .ds-stage-lights i:nth-child(2) { background: #febc2e; } .ds-stage-lights i:nth-child(3) { background: #28c840; } .ds-stage-url { display: flex; align-items: center; height: 36px; margin-bottom: 12px; padding-left: 12px; border-radius: 10px; background: rgb(0 0 0 / 0.045); font-size: 13px; } .ds-stage-tab { display: flex; align-items: center; height: 36px; margin-top: 5px; padding-left: 9px; border-radius: 10px; white-space: nowrap; overflow: hidden; } .ds-stage-tab-current { background: rgb(255 255 255 / 0.9); box-shadow: 0 1px 2px rgb(0 0 0 / 0.12); } .ds-stage-page { position: absolute; inset: 10px 10px 10px 228px; border-radius: 8px; background: #fff; box-shadow: 0 1px 6px rgb(0 0 0 / 0.18); } .ds-stage-button { position: absolute; inset: 0; margin: auto; display: grid; place-items: center; width: 5rem; height: 5rem; padding: 0; border: 4px solid currentColor; border-radius: 2rem; background: color-mix(in oklab, var(--ink) 85%, transparent); backdrop-filter: blur(24px); color: var(--ground); cursor: pointer; transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-stage-button svg { width: 2.5rem; height: 2.5rem; } .ds-stage-play { transform-box: fill-box; transform-origin: center; transition: translate 0.5s cubic-bezier(0.16, 1, 0.3, 1), scale 0.5s cubic-bezier(0.16, 1, 0.3, 1); } .ds-stage-button:hover { background: var(--ink); } .ds-stage-button:active { transform: scale(0.98); } .ds-stage-button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; } @media (prefers-color-scheme: dark) { .ds-stage-window { background: #0d0e13; backdrop-filter: none; color: rgb(255 255 255 / 0.85); } .ds-stage-url { background: rgb(255 255 255 / 0.15); } .ds-stage-tab-current { background: rgb(255 255 255 / 0.24); box-shadow: none; } .ds-stage-page { background: #101418; } } @media (prefers-reduced-motion: reduce) { .ds-stage-button, .ds-stage-play { transition-duration: 0.01ms; } }"
     },
     {
       "name": "Requirements Line",
@@ -464,24 +494,24 @@
   ],
   "narrative": {
     "northStar": "The Icon Tile",
-    "overview": "The site is Clair's app icon opened up into a page. The cabbit's lilac fur is the ground, the plum of its eyes is the ink, the tile's apricot is a highlighter behind one word of the headline, and the tile's whole colour field is stretched across the stage as a wallpaper. Nothing on the site is coloured from anywhere else, except a sponsor's own logo.\n\nThe mood is warm, playful, and sure. The page says what Clair is in one bold line and shows it without hedging. Then it plays: each feature icon acts out its feature under the pointer, the highlighter swipes in behind \"home\", the download arrow drops into its tray, and the name closes every page as a giant wordmark fading into the ground. The play is in motion and in drawing, never in extra colour, extra shapes, or extra copy.\n\nThe landing page is one centred column: headline, stage, eight features, a download, the sponsors. The FAQs and the privacy policy are single left-aligned reading columns in the same ground, ink, and type. Every page follows the Mac's light or dark appearance through one set of tokens.",
+    "overview": "The site is Clair's app icon opened up into a page. The cabbit's lilac fur is the ground, the plum of its eyes is the ink, the tile's apricot is a highlighter behind one word of the headline, and the tile's whole colour field is stretched across the stage as a wallpaper. Nothing on the site is coloured from anywhere else, except a sponsor's own logo and the inside of the window on the stage, which is a picture of Clair in the app's own colours.\n\nThe mood is warm, playful, and sure. The page says what Clair is in one bold line and shows it without hedging: on the stage, a pointer uses Clair's window, drawn in code, once the visitor presses play. Then it plays: each feature icon acts out its feature under the pointer, the highlighter swipes in behind \"home\", the download arrow drops into its tray, and the name closes every page as a giant wordmark fading into the ground. The play is in motion and in drawing, never in extra colour, extra shapes, or extra copy.\n\nThe landing page is one centred column: headline, stage, eight features, a download, the sponsors. The FAQs and the privacy policy are single left-aligned reading columns in the same ground, ink, and type. Every page follows the Mac's light or dark appearance through one set of tokens, and the window on the stage follows it as the app does.",
     "keyCharacteristics": [
       "One ground, one ink at three strengths, one highlighter, one wallpaper.",
       "The system font only: 700 for anything that is not running copy, 600 for links, 400 or 500 for copy.",
       "Big, soft, lively controls: 3.75rem tall, 1rem corners, an icon before the label, and motion that acts out what they do.",
       "Flat surfaces told apart by ink tints. Two things cast a shadow: the solid download button and the stage's window.",
-      "Motion on load, on hover, and between pages. Scrolling moves nothing; it only gives the header its backdrop.",
+      "Motion on load, on hover, between pages, and in the stage's scene, which waits for the visitor to press play. Scrolling moves nothing; it only gives the header its backdrop, and the scene pauses while the stage is off screen.",
       "Light and dark are the same design with the tokens swapped."
     ],
     "rules": [
       {
         "name": "The Icon Rule",
-        "body": "A colour belongs on the site only if it is in the app icon. New surfaces use the existing tokens and take no hue from anywhere else.",
+        "body": "A colour belongs on the site only if it is in the app icon. New surfaces use the existing tokens and take no hue from anywhere else. There are two exceptions: a sponsor's logo (the Guest Rule), and the inside of the stage's window. There the colours are the app's, macOS's (the traffic lights and the system accent blue), and the shown web pages' (Wikipedia's palette, the favicons, and the photographs), because the window is a picture of Clair. The site's own surfaces, the stage's button included, still follow the rule.",
         "section": "colors"
       },
       {
         "name": "The One Word Rule",
-        "body": "The highlighter marks one word in the landing headline. It is not a button colour, a background, or a second accent.",
+        "body": "The highlighter marks one word in the landing headline. It is not a button colour, a background, or a second accent. The window on the stage shows a small picture of the home page in its second Space, and the highlighter is on the same word there; that is the same page pictured, not a second use.",
         "section": "colors"
       },
       {
@@ -491,12 +521,12 @@
       },
       {
         "name": "The Guest Rule",
-        "body": "A sponsor's logo is the sponsor's, shown as they supply it: unaltered, in their colours and gradients, in the version they make for a light ground and the one for a dark ground. It is the one exception to the Icon and Wallpaper Rules. Never tint, recolour, or redraw it; if a single-colour version is wanted, ask the sponsor for one.",
+        "body": "A sponsor's logo is the sponsor's, shown as they supply it: unaltered, in their colours and gradients, in the version they make for a light ground and the one for a dark ground. It is the one exception to the Wallpaper Rule, and one of the two to the Icon Rule. Never tint, recolour, or redraw it; if a single-colour version is wanted, ask the sponsor for one.",
         "section": "colors"
       },
       {
         "name": "The Weight Rule",
-        "body": "Headings, labels, captions, and badges are 700; links are 600; running copy is 400 on the reading pages and 500 on the landing page. No other weights.",
+        "body": "Headings, labels, captions, and badges are 700; links are 600; running copy is 400 on the reading pages and 500 on the landing page. No other weights. The rule binds the site's own surfaces: inside the stage's window the type is the app's and the shown pages', in their own weights and faces.",
         "section": "typography"
       },
       {
@@ -506,7 +536,7 @@
       },
       {
         "name": "The Two Shadows Rule",
-        "body": "Only the solid download button and the stage's window cast a shadow. Tinted buttons, badges, the header, the sponsors, and reading-page content stay flat.",
+        "body": "Only the solid download button and the stage's window cast a shadow. Tinted buttons, badges, the header, the stage's button, the sponsors, and reading-page content stay flat. The rule binds the site's own surfaces. The shadows inside the window (under the page's card, the current tab's pill, the menu, the dragged tab's image, and the pointer) are the app's own depth, drawn as part of the picture; they are not site shadows, and no site surface borrows them.",
         "section": "elevation"
       }
     ],
@@ -520,21 +550,23 @@
       "Do head a short group at the foot of a page with a small heading: an interface icon and Caption type in Faint Ink.",
       "Do make hover motion act out what the thing does, on the ease-out-expo curve, within 300ms to 600ms.",
       "Do keep every animation under the reduced-motion check or the global reduced-motion rule, as the shipped ones are.",
-      "Do keep reading copy within 42rem."
+      "Do keep reading copy within 42rem.",
+      "Do draw the stage's window from the app's own measurements, fills, and strings, and match it again when the app's window changes."
     ],
     "donts": [
-      "Don't add a hue that is not in the app icon. A sponsor's own logo is the one exception.",
+      "Don't add a hue that is not in the app icon. A sponsor's own logo and the inside of the stage's window are the two exceptions.",
       "Don't tint, recolour, or redraw a sponsor's logo, or load it from the sponsor's site.",
       "Don't use the highlighter on more than one word of a page, or as a fill for a control.",
       "Don't use the wallpaper, or any other colour gradient of the site's own, outside the stage.",
-      "Don't add shadows beyond the solid button and the stage's window.",
-      "Don't outline controls or put content in bordered cards. The 2px rules between FAQ items and the hairline under the scrolled header are the only lines.",
-      "Don't show a drawn imitation of Clair's interface. The stage holds a real screenshot or the app icon.",
+      "Don't add shadows beyond the solid button and the stage's window. The shadows inside the window are the app's, part of the picture.",
+      "Don't outline controls or put content in bordered cards. The 2px rules between FAQ items and the hairline under the scrolled header are the only lines, and the stage's button is the one control with a border.",
+      "Don't draw Clair's window loosely, or invent an interface for it. The window on the stage is drawn from the app's own measurements and fills, and it must match the app. Never show a live page in it with an `iframe`.",
       "Don't redraw or recolour the app icon or logo.",
       "Don't put a small label above a heading. A small heading is the group's heading, or it isn't there.",
       "Don't set text in Faint Ink at reduced opacity; below full strength it fails contrast.",
       "Don't load a web font. The system font is the owner's choice.",
-      "Don't animate content on scroll. The header taking its backdrop is the only thing scrolling changes."
+      "Don't animate content on scroll. The header taking its backdrop is the only thing scrolling changes. The stage's scene starts only when the visitor presses play; going off screen pauses it, and coming back carries it on.",
+      "Don't let anything play by itself for longer than a moment. A scene as long as the stage's waits for the visitor, plays once, and ends on replay."
     ]
   }
 }

@@ -24,6 +24,19 @@
     "license": "GPLv3",
     "requirements": "macOS 15.6 or later (Apple Silicon)",
     "stageAlt": "Clair's window, with tabs in a sidebar beside the page.",
+    "stagePause": "Pause the animation",
+    "stagePlay": "Play the animation",
+    "stageReplay": "Replay the animation",
+    "demo": {
+      "home": "Home",
+      "work": "Work",
+      "newTab": "New Tab",
+      "clear": "Clear",
+      "moveLeft": "Move Left",
+      "moveRight": "Move Right",
+      "separate": "Separate Tabs",
+      "closeTab": "Close This Tab"
+    },
     "featuresHeading": "Features",
     "sponsors": "Our sponsors",
     "features": {

@@ -24,6 +24,19 @@
     "license": "GPLv3",
     "requirements": "macOS 15.6 ou ultérieur (Apple Silicon)",
     "stageAlt": "La fenêtre de Clair, avec les onglets dans une barre latérale à côté de la page.",
+    "stagePause": "Mettre l’animation en pause",
+    "stagePlay": "Lire l’animation",
+    "stageReplay": "Relire l’animation",
+    "demo": {
+      "home": "Accueil",
+      "work": "Travail",
+      "newTab": "Nouvel onglet",
+      "clear": "Effacer",
+      "moveLeft": "Déplacer vers la gauche",
+      "moveRight": "Déplacer vers la droite",
+      "separate": "Séparer les onglets",
+      "closeTab": "Fermer cet onglet"
+    },
     "featuresHeading": "Fonctionnalités",
     "sponsors": "Nos sponsors",
     "features": {

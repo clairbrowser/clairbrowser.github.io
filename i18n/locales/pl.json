@@ -24,6 +24,19 @@
     "license": "GPLv3",
     "requirements": "macOS 15.6 lub nowszy (Apple Silicon)",
     "stageAlt": "Okno Clair z kartami na pasku bocznym obok strony.",
+    "stagePause": "Wstrzymaj animację",
+    "stagePlay": "Odtwórz animację",
+    "stageReplay": "Odtwórz animację ponownie",
+    "demo": {
+      "home": "Główny",
+      "work": "Praca",
+      "newTab": "Nowa karta",
+      "clear": "Wyczyść",
+      "moveLeft": "Przenieś w lewo",
+      "moveRight": "Przenieś w prawo",
+      "separate": "Rozdziel karty",
+      "closeTab": "Zamknij tę kartę"
+    },
     "featuresHeading": "Funkcje",
     "sponsors": "Nasi sponsorzy",
     "features": {

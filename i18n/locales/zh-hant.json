@@ -24,6 +24,19 @@
     "license": "GPLv3",
     "requirements": "macOS 15.6 或以上版本（Apple 晶片）",
     "stageAlt": "Clair 的視窗，分頁位於頁面旁的側邊欄。",
+    "stagePause": "暫停動畫",
+    "stagePlay": "播放動畫",
+    "stageReplay": "重新播放動畫",
+    "demo": {
+      "home": "首頁",
+      "work": "工作",
+      "newTab": "新分頁",
+      "clear": "清除",
+      "moveLeft": "向左移動",
+      "moveRight": "向右移動",
+      "separate": "分開分頁",
+      "closeTab": "關閉這個分頁"
+    },
     "featuresHeading": "功能",
     "sponsors": "我們的贊助商",
     "features": {
