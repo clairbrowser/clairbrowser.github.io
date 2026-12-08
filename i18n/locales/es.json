@@ -52,7 +52,7 @@
       },
       "peek": {
         "title": "Peek",
-        "body": "Haz clic en un enlace con Mayúsculas pulsada para verlo sin salir de la página."
+        "body": "Haz clic en un enlace con Mayús pulsada para verlo sin salir de la página."
       },
       "splitView": {
         "title": "Vista dividida",
@@ -74,7 +74,7 @@
         "sync": "Sincronización de pestañas por iCloud",
         "theme": "Un color de tema propio para cada Space",
         "groups": "Grupos de pestañas automáticos",
-        "sendTo": "Una app «Enviar a Clair» para tu teléfono",
+        "sendTo": "Una aplicación «Enviar a Clair» para tu teléfono",
         "widevine": "Compatibilidad con Widevine DRM",
         "languages": "Más idiomas"
       }
@@ -85,11 +85,11 @@
     },
     "import": {
       "question": "¿Puedo traer mis datos desde otro navegador?",
-      "answer": "Sí. Elige Clair › Import from Another Browser… para importar desde Arc, Dia, Google Chrome o Safari. De Arc y Dia, Clair trae tus Spaces, favoritos, pestañas fijadas, marcadores, historial y extensiones; de Chrome, tus pestañas fijadas, marcadores, historial y extensiones; y de Safari, tus marcadores e historial."
+      "answer": "Sí. Elige Clair › Importar desde otro navegador… para importar desde Arc, Dia, Google Chrome o Safari. De Arc y Dia, Clair trae tus Spaces, favoritos, pestañas fijas, marcadores, historial y extensiones; de Chrome, tus pestañas fijas, marcadores, historial y extensiones; y de Safari, tus marcadores e historial."
     },
     "private": {
       "question": "¿Cómo protege Clair la privacidad de mi navegación?",
-      "answer": "Clair se basa en {ungoogled}, que elimina de Chromium los servicios de Google y las solicitudes en segundo plano. Conserva esos ajustes de privacidad predeterminados —como el bloqueo de cookies de terceros— y recupera la compatibilidad con Chrome Web Store sin sacrificar la privacidad. Las extensiones se instalan y actualizan automáticamente, y las comprobaciones de actualizaciones envían solo lo esencial (como los ID y las versiones de las extensiones), nunca detalles del hardware, ID de instalación ni datos de uso.",
+      "answer": "Clair se basa en {ungoogled}, que elimina de Chromium los servicios de Google y las solicitudes en segundo plano. Conserva esa configuración de privacidad predeterminada —como el bloqueo de cookies de terceros— y recupera la compatibilidad con Chrome Web Store sin sacrificar la privacidad. Las extensiones se instalan y actualizan automáticamente, y las comprobaciones de actualizaciones envían solo lo esencial (como los ID y las versiones de las extensiones), nunca detalles del hardware, ID de instalación ni datos de uso.",
       "ungoogled": "ungoogled-chromium"
     },
     "bug": {

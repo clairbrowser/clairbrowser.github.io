@@ -48,7 +48,7 @@
       },
       "spaces": {
         "title": "Spaces",
-        "body": "Trenne Arbeit und Privates beim Surfen, jeweils mit eigenen Tabs und Anmeldungen."
+        "body": "Trenne Arbeit und Privates beim Surfen, jeweils mit eigenen Tabs und Anmeldedaten."
       },
       "peek": {
         "title": "Peek",
@@ -85,7 +85,7 @@
     },
     "import": {
       "question": "Kann ich meine Daten aus einem anderen Browser übernehmen?",
-      "answer": "Ja. Wähle Clair › Import from Another Browser…, um aus Arc, Dia, Google Chrome oder Safari zu importieren. Aus Arc und Dia übernimmt Clair deine Spaces, Favoriten, angehefteten Tabs, Lesezeichen, den Verlauf und Erweiterungen; aus Chrome deine angehefteten Tabs, Lesezeichen, den Verlauf und Erweiterungen; und aus Safari deine Lesezeichen und den Verlauf."
+      "answer": "Ja. Wähle „Clair“ › „Aus anderem Browser importieren…“, um aus Arc, Dia, Google Chrome oder Safari zu importieren. Aus Arc und Dia übernimmt Clair deine Spaces, Favoriten, angepinnten Tabs, Lesezeichen, den Verlauf und Erweiterungen; aus Chrome deine angepinnten Tabs, Lesezeichen, den Verlauf und Erweiterungen; und aus Safari deine Lesezeichen und den Verlauf."
     },
     "private": {
       "question": "Wie hält Clair mein Surfen privat?",

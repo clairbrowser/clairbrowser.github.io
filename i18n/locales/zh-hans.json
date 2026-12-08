@@ -17,13 +17,13 @@
     "languages": "语言"
   },
   "home": {
-    "headline": "欢迎来到你的{break}新{mark}。",
+    "headline": "欢迎来到您的{break}新{mark}。",
     "headlineMark": "家",
     "lede": "Clair 是一款开源的 Mac 浏览器。",
     "source": "查看源代码",
     "license": "GPLv3",
     "requirements": "macOS 15.6 或更高版本（Apple 芯片）",
-    "stageAlt": "Clair 的窗口，标签页位于页面旁的边栏中。",
+    "stageAlt": "Clair 的窗口，标签页位于页面旁的侧边栏中。",
     "featuresHeading": "功能",
     "features": {
       "chromium": {
@@ -44,15 +44,15 @@
       },
       "verticalTabs": {
         "title": "垂直标签页",
-        "body": "标签页放在边栏中，需要空间时可以将边栏隐藏。"
+        "body": "标签页放在侧边栏中，需要空间时可以将侧边栏隐藏。"
       },
       "spaces": {
         "title": "Spaces",
-        "body": "将工作和个人浏览分开，每个都有自己的标签页和登录状态。"
+        "body": "将工作和个人浏览分开，每个都有自己的标签页和登录信息。"
       },
       "peek": {
         "title": "Peek",
-        "body": "按住 Shift 键点按链接，无需离开当前页面即可预览。"
+        "body": "按住 Shift 键点击链接，无需离开当前页面即可预览。"
       },
       "splitView": {
         "title": "拆分视图",
@@ -62,7 +62,7 @@
   },
   "faqs": {
     "title": "常见问题",
-    "description": "关于 Clair 的解答：Clair 1.0 何时发布、未来计划、是否需要账户、如何从其他浏览器导入、Clair 如何保护你的浏览隐私、如何报告错误或漏洞、Clair 收集哪些数据，以及它是如何开发的。",
+    "description": "关于 Clair 的解答：Clair 1.0 何时发布、未来计划、是否需要账号、如何从其他浏览器导入、Clair 如何保护您的浏览隐私、如何报告错误或漏洞、Clair 收集哪些数据，以及它是如何开发的。",
     "updated": "更新于 2026 年 12 月",
     "release": {
       "question": "Clair 1.0 何时发布？",
@@ -74,18 +74,18 @@
         "sync": "通过 iCloud 同步标签页",
         "theme": "为每个 Space 自定义主题颜色",
         "groups": "自动标签页分组",
-        "sendTo": "手机上的“发送到 Clair” App",
+        "sendTo": "手机上的“发送到 Clair”应用",
         "widevine": "支持 Widevine DRM",
         "languages": "更多语言"
       }
     },
     "account": {
-      "question": "使用 Clair 需要账户吗？",
-      "answer": "不需要。Clair 没有账户，也无需注册。下载、打开，就可以开始浏览。"
+      "question": "使用 Clair 需要账号吗？",
+      "answer": "不需要。Clair 没有账号，也无需注册。下载、打开，就可以开始浏览。"
     },
     "import": {
       "question": "可以从其他浏览器导入数据吗？",
-      "answer": "可以。选择 Clair › Import from Another Browser…，即可从 Arc、Dia、Google Chrome 或 Safari 导入。从 Arc 和 Dia 可导入 Spaces、收藏、固定标签页、书签、历史记录和扩展程序；从 Chrome 可导入固定标签页、书签、历史记录和扩展程序；从 Safari 可导入书签和历史记录。"
+      "answer": "可以。选择“Clair”›“从其他浏览器导入…”，即可从 Arc、Dia、Google Chrome 或 Safari 导入。从 Arc 和 Dia 可导入 Spaces、个人收藏、固定的标签页、书签、历史记录和扩展程序；从 Chrome 可导入固定的标签页、书签、历史记录和扩展程序；从 Safari 可导入书签和历史记录。"
     },
     "private": {
       "question": "Clair 如何保护我的浏览隐私？",
@@ -94,12 +94,12 @@
     },
     "bug": {
       "question": "遇到错误该怎么办？",
-      "answer": "如果你在使用 Clair 时遇到任何问题，请{email}告诉我们。",
+      "answer": "如果您在使用 Clair 时遇到任何问题，请{email}告诉我们。",
       "email": "发送电子邮件"
     },
     "security": {
       "question": "如何报告安全漏洞？",
-      "answer": "如果你是安全研究人员，并在 Clair 中发现了漏洞，请{advisory}，不要公开提交 issue，我们会与你一起解决问题。详情请参阅{policy}。",
+      "answer": "如果您是安全研究人员，并在 Clair 中发现了漏洞，请{advisory}，不要公开提交 issue，我们会与您一起解决问题。详情请参阅{policy}。",
       "advisory": "在 GitHub 上提交私密安全公告",
       "policy": "安全策略"
     },
@@ -116,12 +116,12 @@
     },
     "data": {
       "question": "Clair 会收集数据吗？",
-      "answer": "不会。Clair 不会收集你的个人信息，也不会将其传出你的 Mac。请参阅{policy}。",
+      "answer": "不会。Clair 不会收集您的个人信息，也不会将其传出您的 Mac。请参阅{policy}。",
       "policy": "隐私政策"
     },
     "more": {
       "question": "还有其他问题？",
-      "answer": "如果你还有其他问题，欢迎随时{contact}。",
+      "answer": "如果您还有其他问题，欢迎随时{contact}。",
       "contact": "联系我们"
     }
   },
@@ -130,10 +130,10 @@
     "description": "Clair 不收集任何数据，也不收集任何个人信息。",
     "updated": "更新于 2026 年 12 月",
     "lead": "Clair 不收集任何数据，也不收集任何个人信息。",
-    "detail": "Clair 没有遥测、没有分析、没有账户，也没有 AI 功能。关于你或你浏览内容的任何信息都不会发送给我们。",
+    "detail": "Clair 没有遥测、没有分析、没有账号，也没有 AI 功能。关于您或您浏览内容的任何信息都不会发送给我们。",
     "questions": {
       "heading": "有问题？",
-      "body": "如果你对本隐私政策有任何问题或建议，欢迎随时{contact}。",
+      "body": "如果您对本隐私政策有任何问题或建议，欢迎随时{contact}。",
       "contact": "联系我们"
     }
   }

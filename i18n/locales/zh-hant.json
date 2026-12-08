@@ -48,11 +48,11 @@
       },
       "spaces": {
         "title": "Spaces",
-        "body": "將工作和個人瀏覽分開，每個都有自己的分頁和登入狀態。"
+        "body": "將工作和個人瀏覽分開，每個都有自己的分頁和登入資料。"
       },
       "peek": {
         "title": "Peek",
-        "body": "按住 Shift 鍵按一下連結，無需離開目前頁面即可預覽。"
+        "body": "按住 Shift 鍵並點選連結，無需離開目前頁面即可預覽。"
       },
       "splitView": {
         "title": "分割畫面",
@@ -62,7 +62,7 @@
   },
   "faqs": {
     "title": "常見問題",
-    "description": "關於 Clair 的解答：Clair 1.0 何時發布、未來計畫、是否需要帳號、如何從其他瀏覽器匯入、Clair 如何保護你的瀏覽隱私、如何回報錯誤或漏洞、Clair 收集哪些資料，以及它是如何開發的。",
+    "description": "關於 Clair 的解答：Clair 1.0 何時發布、未來計畫、是否需要帳戶、如何從其他瀏覽器匯入、Clair 如何保護你的瀏覽隱私、如何回報錯誤或漏洞、Clair 收集哪些資料，以及它是如何開發的。",
     "updated": "更新於 2026 年 12 月",
     "release": {
       "question": "Clair 1.0 何時發布？",
@@ -74,18 +74,18 @@
         "sync": "透過 iCloud 同步分頁",
         "theme": "為每個 Space 自訂主題顏色",
         "groups": "自動分頁群組",
-        "sendTo": "手機上的「傳送到 Clair」App",
+        "sendTo": "手機上的「傳送到 Clair」應用程式",
         "widevine": "支援 Widevine DRM",
         "languages": "更多語言"
       }
     },
     "account": {
-      "question": "使用 Clair 需要帳號嗎？",
-      "answer": "不需要。Clair 沒有帳號，也無需註冊。下載、打開，就能開始瀏覽。"
+      "question": "使用 Clair 需要帳戶嗎？",
+      "answer": "不需要。Clair 沒有帳戶，也無需註冊。下載、打開，就能開始瀏覽。"
     },
     "import": {
       "question": "可以從其他瀏覽器匯入資料嗎？",
-      "answer": "可以。選擇 Clair › Import from Another Browser…，即可從 Arc、Dia、Google Chrome 或 Safari 匯入。從 Arc 和 Dia 可匯入 Spaces、收藏、固定分頁、書籤、瀏覽紀錄和擴充功能；從 Chrome 可匯入固定分頁、書籤、瀏覽紀錄和擴充功能；從 Safari 可匯入書籤和瀏覽紀錄。"
+      "answer": "可以。選擇「Clair」›「從其他瀏覽器匯入…」，即可從 Arc、Dia、Google Chrome 或 Safari 匯入。從 Arc 和 Dia 可匯入 Spaces、喜好項目、固定分頁、書籤、歷史記錄和擴充功能；從 Chrome 可匯入固定分頁、書籤、歷史記錄和擴充功能；從 Safari 可匯入書籤和歷史記錄。"
     },
     "private": {
       "question": "Clair 如何保護我的瀏覽隱私？",
@@ -130,7 +130,7 @@
     "description": "Clair 不收集任何資料，也不收集任何個人資訊。",
     "updated": "更新於 2026 年 12 月",
     "lead": "Clair 不收集任何資料，也不收集任何個人資訊。",
-    "detail": "Clair 沒有遙測、沒有分析、沒有帳號，也沒有 AI 功能。關於你或你瀏覽內容的任何資訊都不會傳送給我們。",
+    "detail": "Clair 沒有遙測、沒有分析、沒有帳戶，也沒有 AI 功能。關於你或你瀏覽內容的任何資訊都不會傳送給我們。",
     "questions": {
       "heading": "有問題嗎？",
       "body": "如果你對本隱私權政策有任何問題或建議，歡迎隨時{contact}。",
