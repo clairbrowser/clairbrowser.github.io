@@ -318,6 +318,16 @@ let running = false;
 let onScreen = false;
 let watcher: IntersectionObserver | undefined;
 
+// Whatever in the window is part way through a transition or an animation
+// stops and starts with the pointer, where it is, so a pause holds the whole
+// picture still.
+function holdMotion(held: boolean) {
+  for (const animation of root.value?.getAnimations({ subtree: true }) ?? []) {
+    if (held) animation.pause();
+    else if (animation.playState === "paused") animation.play();
+  }
+}
+
 function sync() {
   if (props.playing && onScreen && !document.hidden) {
     if (!running) {
@@ -328,9 +338,11 @@ function sync() {
         emit("ended");
       });
     }
+    holdMotion(false);
     player.play();
   } else {
     player.pause();
+    holdMotion(true);
   }
 }
 
@@ -349,7 +361,8 @@ onMounted(() => {
   Object.assign(player.point, restingPoint());
   watcher = new IntersectionObserver(
     ([entry]) => {
-      onScreen = entry?.isIntersecting ?? false;
+      // The threshold says when to look; the ratio says how much shows.
+      onScreen = (entry?.intersectionRatio ?? 0) >= 0.35;
       sync();
     },
     { threshold: 0.35 },
