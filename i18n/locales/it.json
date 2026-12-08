@@ -25,6 +25,7 @@
     "requirements": "macOS 15.6 o versioni successive (Apple Silicon)",
     "stageAlt": "La finestra di Clair, con le schede in una barra laterale accanto alla pagina.",
     "featuresHeading": "Funzioni",
+    "sponsors": "I nostri sponsor",
     "features": {
       "chromium": {
         "title": "Chromium",

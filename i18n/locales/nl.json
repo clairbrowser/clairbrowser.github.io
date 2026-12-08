@@ -25,6 +25,7 @@
     "requirements": "macOS 15.6 of nieuwer (Apple Silicon)",
     "stageAlt": "Het venster van Clair, met tabbladen in een zijbalk naast de pagina.",
     "featuresHeading": "Functies",
+    "sponsors": "Onze sponsors",
     "features": {
       "chromium": {
         "title": "Chromium",

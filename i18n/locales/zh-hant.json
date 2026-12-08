@@ -25,6 +25,7 @@
     "requirements": "macOS 15.6 或以上版本（Apple 晶片）",
     "stageAlt": "Clair 的視窗，分頁位於頁面旁的側邊欄。",
     "featuresHeading": "功能",
+    "sponsors": "我們的贊助商",
     "features": {
       "chromium": {
         "title": "Chromium",

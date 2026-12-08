@@ -38,6 +38,8 @@ The site's one-line description is "Clair is an open-source browser for Mac." Be
 
 Clair is in beta, and the header says so beside the name. The FAQs open with its release: Clair 1.0 launches in January 2027, most features are already built, and the focus is now on polish and bug fixes (owner, 2026-12-06).
 
+Below the closing download button, the home page credits Clair's sponsor, GetMac, with its logo (owner, 2026-12-07).
+
 The FAQs add that Clair does not collect or transfer personal information off the Mac, and the privacy policy says Clair collects no data and no personal information.
 
 ## Operating Context

@@ -25,6 +25,7 @@
     "requirements": "macOS 15.6 ou ultérieur (Apple Silicon)",
     "stageAlt": "La fenêtre de Clair, avec les onglets dans une barre latérale à côté de la page.",
     "featuresHeading": "Fonctionnalités",
+    "sponsors": "Nos sponsors",
     "features": {
       "chromium": {
         "title": "Chromium",

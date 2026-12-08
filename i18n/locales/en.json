@@ -25,6 +25,7 @@
     "requirements": "macOS 15.6 or later (Apple Silicon)",
     "stageAlt": "Clair's window, with tabs in a sidebar beside the page.",
     "featuresHeading": "Features",
+    "sponsors": "Our sponsors",
     "features": {
       "chromium": {
         "title": "Chromium",
