@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T22:12:10Z",
+  "generatedAt": "2026-12-08T04:34:42Z",
   "title": "Design System: Clair",
   "extensions": {
     "colorMeta": {
@@ -256,7 +256,7 @@
       },
       "title": {
         "displayName": "Title",
-        "purpose": "FAQ questions, the section heading on the privacy policy, and the name in the header."
+        "purpose": "FAQ questions, the closing question on the FAQs, the privacy policy's section heading, and the name in the header."
       },
       "lede": {
         "displayName": "Lede",
@@ -276,7 +276,15 @@
       },
       "caption": {
         "displayName": "Caption",
-        "purpose": "The requirements line and the licence badge."
+        "purpose": "Small headings and the requirements line in Faint Ink; the licence badge with 0.025em tracking."
+      },
+      "link": {
+        "displayName": "Link",
+        "purpose": "Text links in running copy and the footer's language links, at 600."
+      },
+      "badge": {
+        "displayName": "Badge",
+        "purpose": "The beta badge beside the name, in Soft Ink."
       }
     },
     "shadows": [
@@ -320,7 +328,7 @@
       {
         "name": "control-transition",
         "value": "300ms",
-        "purpose": "Hover and press transitions on buttons and links, the header taking its backdrop, and the logo swapping to the back arrow."
+        "purpose": "Hover and press transitions on buttons and links, the header taking its backdrop, the app icon swapping to the home icon, and a sponsor logo coming to full opacity."
       },
       {
         "name": "page-transition",
@@ -330,17 +338,12 @@
       {
         "name": "icon-part",
         "value": "transform, translate, scale, and rotate 0.5s ease-out-expo, about the part's own centre",
-        "purpose": "The moving parts of a feature icon while its item is hovered."
+        "purpose": "The moving parts of a feature icon while its item is hovered: the Chromium mark turning, the globe's meridian flipping, tabs and Spaces changing places, the peeked page coming forward, the split pages parting."
       },
       {
         "name": "strike",
         "value": "0.6s ease-out-expo, stroke-dashoffset 1 to 0",
         "purpose": "The line through the privacy icon's eye drawing again on hover."
-      },
-      {
-        "name": "turn",
-        "value": "0.9s ease-out-expo, scale 0.08 1 at 50%",
-        "purpose": "The languages icon's globe turning once on hover."
       },
       {
         "name": "faq-marker",
@@ -356,12 +359,21 @@
         "name": "reduced-motion",
         "value": "animation-duration and transition-duration 0.01ms on everything",
         "purpose": "The global rule under prefers-reduced-motion: reduce. The load animations are also behind the no-preference check, and the FAQ script skips its animation."
+      },
+      {
+        "name": "language-offer",
+        "value": "opacity 0 and blur(4px) to clear, 500ms ease-out-expo; leaving, fade over 200ms",
+        "purpose": "The header's offer to switch to the visitor's chosen language arriving."
       }
     ],
     "breakpoints": [
       {
         "name": "sm",
         "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
       },
       {
         "name": "lg",
@@ -394,9 +406,9 @@
       "name": "Header",
       "kind": "nav",
       "refersTo": "nav-link",
-      "description": "The name and header links that fill with a tint on hover. Sticky; once the page scrolls it takes a frosted ground backdrop and a hairline.",
-      "html": "<div class=\"ds-header ds-header-scrolled\"><span class=\"ds-header-name\">Clair</span><a class=\"ds-header-link\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6.5 4h11A3.5 3.5 0 0 1 21 7.5v6a3.5 3.5 0 0 1-3.5 3.5H12l-4.6 3.6V17h-.9A3.5 3.5 0 0 1 3 13.5v-6A3.5 3.5 0 0 1 6.5 4Z\" fill=\"currentColor\"/><path d=\"M8 9h8M8 12.5h5\" stroke=\"var(--ground)\" stroke-width=\"1.75\"/></svg>FAQs</a></div>",
-      "css": ".ds-header { display: flex; align-items: center; justify-content: space-between; padding: 1rem 2rem; font-family: system-ui, -apple-system, sans-serif; color: var(--ink); transition: all 0.3s; } .ds-header-scrolled { background: color-mix(in oklab, var(--ground) 80%, transparent); backdrop-filter: blur(24px); box-shadow: 0 1px 0 0 rgb(0 0 0 / 0.06); } @media (prefers-color-scheme: dark) { .ds-header-scrolled { box-shadow: 0 1px 0 0 rgb(255 255 255 / 0.08); } } .ds-header-name { font-size: 1.5rem; font-weight: 700; } .ds-header-link { display: inline-flex; align-items: center; gap: 0.625rem; height: 3.75rem; padding: 0 1.25rem; border-radius: 1rem; color: var(--ink); font-size: 1.125rem; font-weight: 700; text-decoration: none; transition: all 0.3s; } .ds-header-link svg { width: 1.5rem; height: 1.5rem; } .ds-header-link:hover { background: color-mix(in oklab, var(--ink) 6%, transparent); } .ds-header-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }"
+      "description": "The app icon, the name, and the beta badge, with header links that fill with a tint on hover. Sticky; once the page scrolls it takes a frosted ground backdrop and a hairline.",
+      "html": "<div class=\"ds-header ds-header-scrolled\"><span class=\"ds-header-brand\"><span class=\"ds-header-name\">Clair</span><a class=\"ds-header-beta\" href=\"#\">Beta</a></span><a class=\"ds-header-link\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6.5 4h11A3.5 3.5 0 0 1 21 7.5v6a3.5 3.5 0 0 1-3.5 3.5H12l-4.6 3.6V17h-.9A3.5 3.5 0 0 1 3 13.5v-6A3.5 3.5 0 0 1 6.5 4Z\" fill=\"currentColor\"/><path d=\"M8 9h8M8 12.5h5\" stroke=\"var(--ground)\" stroke-width=\"1.75\"/></svg>FAQs</a></div>",
+      "css": ".ds-header { display: flex; align-items: center; justify-content: space-between; padding: 1rem 2rem; font-family: system-ui, -apple-system, sans-serif; color: var(--ink); transition: all 0.3s; } .ds-header-scrolled { background: color-mix(in oklab, var(--ground) 80%, transparent); backdrop-filter: blur(24px); box-shadow: 0 1px 0 0 rgb(0 0 0 / 0.06); } @media (prefers-color-scheme: dark) { .ds-header-scrolled { box-shadow: 0 1px 0 0 rgb(255 255 255 / 0.08); } } .ds-header-name { font-size: 1.5rem; font-weight: 700; } .ds-header-link { display: inline-flex; align-items: center; gap: 0.625rem; height: 3.75rem; padding: 0 1.25rem; border-radius: 1rem; color: var(--ink); font-size: 1.125rem; font-weight: 700; text-decoration: none; transition: all 0.3s; } .ds-header-link svg { width: 1.5rem; height: 1.5rem; } .ds-header-link:hover { background: color-mix(in oklab, var(--ink) 6%, transparent); } .ds-header-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; } .ds-header-brand { display: flex; align-items: center; gap: 0.25rem; } .ds-header-beta { margin-bottom: 1rem; padding: 0.125rem 0.375rem; border-radius: 0.375rem; background: color-mix(in oklab, var(--ink) 6%, transparent); color: var(--ink-soft); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.025em; text-decoration: none; transition: background 0.3s; } .ds-header-beta:hover { background: color-mix(in oklab, var(--ink) 10%, transparent); }"
     },
     {
       "name": "Highlighter",
@@ -416,7 +428,7 @@
     {
       "name": "Requirements Line",
       "kind": "custom",
-      "description": "The Mac icon and the requirements in Faint Ink, under each download button.",
+      "description": "The Mac icon and the requirements in full Faint Ink, 1.5rem under each download button.",
       "html": "<p class=\"ds-req\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3.5\" width=\"18\" height=\"17\" rx=\"4.5\"/><path d=\"M12.8 3.5c-1.3 2.8-1.9 5.6-1.9 8.3h2.1M8 8.5V10M16.5 8.5V10M7.5 14.5c1.4 1.3 2.9 1.9 4.5 1.9s3.1-.6 4.5-1.9\" stroke-width=\"1.75\"/></svg>Apple Silicon with macOS 15.6 or later</p>",
       "css": ".ds-req { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0; font-family: system-ui, -apple-system, sans-serif; font-size: 0.875rem; font-weight: 700; line-height: 1.429; color: var(--ink-faint); } .ds-req svg { width: 1.25rem; height: 1.25rem; }"
     },
@@ -440,23 +452,31 @@
       "description": "The name closing every page, in the ink at 9%, cut off and fading into the ground.",
       "html": "<div class=\"ds-ghost\" aria-hidden=\"true\">Clair</div>",
       "css": ".ds-ghost { height: 0.6em; overflow: hidden; font-family: system-ui, -apple-system, sans-serif; font-size: 9rem; font-weight: 700; line-height: 1; letter-spacing: -0.05em; text-align: center; color: color-mix(in oklab, var(--ink) 9%, transparent); mask-image: linear-gradient(to bottom, #000 10%, #0000 100%); user-select: none; pointer-events: none; }"
+    },
+    {
+      "name": "Sponsors",
+      "kind": "custom",
+      "refersTo": "sponsor-logo",
+      "description": "The sponsors at the end of the landing page, under a small heading (an interface icon and Caption type in Faint Ink; the footer's Language heading is the same with the globe). Below it, 0.5rem down, each sponsor's own logo, 2.5rem tall, at 80% opacity and full on hover. The placeholder stands in for a sponsor's unaltered logo file.",
+      "html": "<section class=\"ds-sponsors\"><h2 class=\"ds-smallhead\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 20.5s-8.5-5-8.5-11A4.75 4.75 0 0 1 12 6.8a4.75 4.75 0 0 1 8.5 2.7c0 6-8.5 11-8.5 11Z\"/></svg>Our sponsors</h2><a class=\"ds-sponsor\" href=\"#\"><span class=\"ds-sponsor-logo\">Sponsor logo</span></a></section>",
+      "css": ".ds-sponsors { display: flex; flex-direction: column; align-items: center; font-family: system-ui, -apple-system, sans-serif; } .ds-smallhead { display: flex; align-items: center; gap: 0.5rem; margin: 0; font-size: 0.875rem; font-weight: 700; line-height: 1.429; color: var(--ink-faint); } .ds-smallhead svg { width: 1.25rem; height: 1.25rem; } .ds-sponsor { margin-top: 0.5rem; border-radius: 0.5rem; opacity: 0.8; text-decoration: none; transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-sponsor:hover { opacity: 1; } .ds-sponsor:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; } .ds-sponsor-logo { display: flex; align-items: center; height: 2.5rem; padding: 0 1rem; font-size: 1.25rem; font-weight: 700; color: var(--ink); }"
     }
   ],
   "narrative": {
     "northStar": "The Icon Tile",
-    "overview": "Every colour on the site comes from Clair's app icon. The cabbit's lilac fur is the ground, the plum of its eyes is the ink, the tile's orange is a highlighter behind one headline word, and the tile's colour field is stretched across the stage as a wallpaper. Nothing else is coloured. The layout is a one-screen Mac-app page, as the owner asked: a centred headline, a stage, eight short features, a download.\n\nThe type is the system font in bold, tight display sizes. Controls are large rounded rectangles filled with plum or with a faint plum tint, and there are no outlines, cards, or panels. The pages follow the Mac's light or dark appearance through one set of tokens.\n\nThe landing page is centred. The FAQs and the privacy policy are single left-aligned reading columns in the same ground, ink, and type.",
+    "overview": "The site is Clair's app icon opened up into a page. The cabbit's lilac fur is the ground, the plum of its eyes is the ink, the tile's apricot is a highlighter behind one word of the headline, and the tile's whole colour field is stretched across the stage as a wallpaper. Nothing on the site is coloured from anywhere else, except a sponsor's own logo.\n\nThe mood is warm, playful, and sure. The page says what Clair is in one bold line and shows it without hedging. Then it plays: each feature icon acts out its feature under the pointer, the highlighter swipes in behind \"home\", the download arrow drops into its tray, and the name closes every page as a giant wordmark fading into the ground. The play is in motion and in drawing, never in extra colour, extra shapes, or extra copy.\n\nThe landing page is one centred column: headline, stage, eight features, a download, the sponsors. The FAQs and the privacy policy are single left-aligned reading columns in the same ground, ink, and type. Every page follows the Mac's light or dark appearance through one set of tokens.",
     "keyCharacteristics": [
       "One ground, one ink at three strengths, one highlighter, one wallpaper.",
-      "System font only, weight 700 for everything that is not running copy.",
-      "Controls are 3.75rem tall with 1rem corners; the stage has 2.5rem corners.",
-      "Two shadows in the whole system: under the solid download button and under the stage's window.",
-      "Motion happens on load, on hover, and between pages. Scrolling moves nothing; it only gives the header its backdrop.",
+      "The system font only: 700 for anything that is not running copy, 600 for links, 400 or 500 for copy.",
+      "Big, soft, lively controls: 3.75rem tall, 1rem corners, an icon before the label, and motion that acts out what they do.",
+      "Flat surfaces told apart by ink tints. Two things cast a shadow: the solid download button and the stage's window.",
+      "Motion on load, on hover, and between pages. Scrolling moves nothing; it only gives the header its backdrop.",
       "Light and dark are the same design with the tokens swapped."
     ],
     "rules": [
       {
         "name": "The Icon Rule",
-        "body": "A colour belongs on the site only if it is in the app icon. New surfaces use the existing tokens, and take no hue from anywhere else.",
+        "body": "A colour belongs on the site only if it is in the app icon. New surfaces use the existing tokens and take no hue from anywhere else.",
         "section": "colors"
       },
       {
@@ -466,43 +486,53 @@
       },
       {
         "name": "The Wallpaper Rule",
-        "body": "The icon's colour field appears in one place, the stage. It is the only colour gradient on the site.",
+        "body": "The icon's colour field appears in one place, the stage. It is the site's only colour gradient of its own.",
         "section": "colors"
       },
       {
-        "name": "The Two Weights Rule",
-        "body": "Headings, labels, and captions are 700. Running copy is 400 on the reading pages and 500 on the landing page. No other weights are used.",
+        "name": "The Guest Rule",
+        "body": "A sponsor's logo is the sponsor's, shown as they supply it: unaltered, in their colours and gradients, in the version they make for a light ground and the one for a dark ground. It is the one exception to the Icon and Wallpaper Rules. Never tint, recolour, or redraw it; if a single-colour version is wanted, ask the sponsor for one.",
+        "section": "colors"
+      },
+      {
+        "name": "The Weight Rule",
+        "body": "Headings, labels, captions, and badges are 700; links are 600; running copy is 400 on the reading pages and 500 on the landing page. No other weights.",
         "section": "typography"
       },
       {
         "name": "The Wrap Rule",
-        "body": "Headings wrap balanced and paragraphs wrap pretty. This is set once in the base layer.",
+        "body": "Headings wrap balanced and paragraphs wrap pretty, set once in the base layer. A word too long for the line, such as German \"Datenschutzrichtlinie\" at display size, breaks rather than pushing the page sideways. Korean breaks between words only.",
         "section": "typography"
       },
       {
         "name": "The Two Shadows Rule",
-        "body": "Only the solid download button and the stage's window cast a shadow. Tinted buttons, badges, the header, and reading-page content stay flat.",
+        "body": "Only the solid download button and the stage's window cast a shadow. Tinted buttons, badges, the header, the sponsors, and reading-page content stay flat.",
         "section": "elevation"
       }
     ],
     "dos": [
       "Do take every colour from the tokens in `app/assets/css/main.css`, so that light and dark stay in step.",
-      "Do use weight 700 for headings, labels, and captions, and Soft Ink for running copy.",
+      "Do use weight 700 for headings, labels, captions, and badges, 600 for links, and Soft Ink for running copy.",
+      "Do use Faint Ink at full strength; it is the lightest text the ground allows at 4.5:1.",
       "Do keep one solid button per view, and make every other control tinted or unfilled.",
       "Do tell surfaces apart with the ink tints (6% at rest, 10% on hover), and draw rules in the ink at 8%.",
       "Do draw new icons in the existing sets: round caps and joins, 3.5px on a 48px grid or 2.25px on a 24px grid.",
+      "Do head a short group at the foot of a page with a small heading: an interface icon and Caption type in Faint Ink.",
+      "Do make hover motion act out what the thing does, on the ease-out-expo curve, within 300ms to 600ms.",
       "Do keep every animation under the reduced-motion check or the global reduced-motion rule, as the shipped ones are.",
-      "Do make hover motion act out what the thing does, on the ease-out-expo curve, within 300ms to 900ms.",
       "Do keep reading copy within 42rem."
     ],
     "donts": [
-      "Don't add a hue that is not in the app icon.",
+      "Don't add a hue that is not in the app icon. A sponsor's own logo is the one exception.",
+      "Don't tint, recolour, or redraw a sponsor's logo, or load it from the sponsor's site.",
       "Don't use the highlighter on more than one word of a page, or as a fill for a control.",
-      "Don't use the wallpaper, or any other colour gradient, outside the stage.",
+      "Don't use the wallpaper, or any other colour gradient of the site's own, outside the stage.",
       "Don't add shadows beyond the solid button and the stage's window.",
       "Don't outline controls or put content in bordered cards. The 2px rules between FAQ items and the hairline under the scrolled header are the only lines.",
       "Don't show a drawn imitation of Clair's interface. The stage holds a real screenshot or the app icon.",
       "Don't redraw or recolour the app icon or logo.",
+      "Don't put a small label above a heading. A small heading is the group's heading, or it isn't there.",
+      "Don't set text in Faint Ink at reduced opacity; below full strength it fails contrast.",
       "Don't load a web font. The system font is the owner's choice.",
       "Don't animate content on scroll. The header taking its backdrop is the only thing scrolling changes."
     ]
