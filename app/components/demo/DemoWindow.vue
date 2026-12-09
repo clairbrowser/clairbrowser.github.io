@@ -18,12 +18,12 @@
      or plays the scene. -->
 <script setup lang="ts">
 import apnews from "~/assets/images/demo/apnews.png";
-import arstechnica from "~/assets/images/demo/arstechnica.png";
 import calendar from "~/assets/images/demo/calendar.png";
 import gmail from "~/assets/images/demo/gmail.png";
 import slack from "~/assets/images/demo/slack.png";
-import theverge from "~/assets/images/demo/theverge.png";
+import spotify from "~/assets/images/demo/spotify.png";
 import wikipedia from "~/assets/images/demo/wikipedia.png";
+import youtube from "~/assets/images/demo/youtube.png";
 import type { DemoPoint } from "~/composables/useDemoPlayer";
 
 const props = defineProps<{ playing: boolean; label: string }>();
@@ -75,7 +75,7 @@ const spaces = computed<Space[]>(() => [
     id: "home",
     icon: "🏠",
     name: t("home.demo.home"),
-    favorites: [apnews, arstechnica, theverge],
+    favorites: [apnews, spotify, youtube],
     rows: state.split
       ? [
           { kind: "split", ids: ["cat", "rabbit"] },
