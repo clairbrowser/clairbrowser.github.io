@@ -8,7 +8,7 @@ export const clair = {
   download: `${repo}/releases/latest`,
   latestRelease: "https://api.github.com/repos/clairbrowser/clair/releases/latest",
   specs: `${repo}/tree/main/openspec/specs`,
-  adrs: `${repo}/tree/main/docs/adr`,
+  adrs: `${repo}/blob/main/docs/adrs/README.md`,
   securityPolicy: `${repo}/security/policy`,
   securityAdvisory: `${repo}/security/advisories/new`,
   feedbackEmail: "feedback@clairbrowser.com",
