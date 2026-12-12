@@ -1,6 +1,6 @@
 # clairbrowser.com
 
-The website for [Clair](https://github.com/clairbrowser/clair), a native web browser for macOS. Built with [Nuxt](https://nuxt.com) and deployed to GitHub Pages at [clairbrowser.com](https://clairbrowser.com).
+The website for [Clair](https://github.com/clairbrowser/clair), an open-source browser for macOS. Built with [Nuxt](https://nuxt.com) and deployed to GitHub Pages at [clairbrowser.com](https://clairbrowser.com).
 
 ## Development
 
