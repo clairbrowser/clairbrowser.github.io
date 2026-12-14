@@ -76,7 +76,7 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Antworten rund um Clair: wann Clair 1.0 erscheint, was geplant ist, ob du ein Konto brauchst, wie du Daten aus einem anderen Browser importierst, wie Clair dein Surfen privat hält, wie du Fehler oder Sicherheitslücken meldest, welche Daten Clair erfasst und wie es entwickelt wird.",
+    "description": "Antworten rund um Clair: wann Clair 1.0 erscheint, was geplant ist, ob du ein Konto brauchst, wie du Daten aus einem anderen Browser importierst, warum DRM-geschützte Inhalte derzeit nicht abgespielt werden, wie Clair dein Surfen privat hält, wie du Fehler oder Sicherheitslücken meldest, welche Daten Clair erfasst und wie es entwickelt wird.",
     "updated": "Aktualisiert im Dezember 2026",
     "release": {
       "question": "Wann erscheint Clair 1.0?",
@@ -100,6 +100,15 @@
     "import": {
       "question": "Kann ich meine Daten aus einem anderen Browser übernehmen?",
       "answer": "Ja. Wähle „Clair“ › „Aus anderem Browser importieren…“, um aus Arc, Dia, Google Chrome oder Safari zu importieren. Aus Arc und Dia übernimmt Clair deine Spaces, Favoriten, angepinnten Tabs, Lesezeichen, den Verlauf und Erweiterungen; aus Chrome deine angepinnten Tabs, Lesezeichen, den Verlauf und Erweiterungen; und aus Safari deine Lesezeichen und den Verlauf."
+    },
+    "drm": {
+      "question": "Warum kann ich keine DRM-geschützten Inhalte abspielen?",
+      "answer": "Clair enthält standardmäßig kein Widevine CDM, daher werden DRM-geschützte Audio- und Videoinhalte nicht abgespielt. Das betrifft Websites wie Netflix, Spotify, Disney+, Amazon Prime Video, Apple Music und andere. Fortgeschrittene Nutzerinnen und Nutzer können Widevine CDM manuell hinzufügen, indem sie es aus einer passenden Hauptversion von Google Chrome für macOS kopieren."
+    },
+    "domainSubstitution": {
+      "question": "Warum gibt es URLs mit der Domain {domain}?",
+      "answer": "{domain} ist der Top-Level-Domainname, den ungoogled-chromium für die Domain-Substitution verwendet. Dadurch werden unerwünschte Anfragen deaktiviert und du wirst benachrichtigt, falls eine dieser URLs eine Verbindung versucht, ohne dass jede Änderung in Chromium nachverfolgt werden muss. Details stehen in der {faq}.",
+      "faq": "FAQ von ungoogled-chromium"
     },
     "private": {
       "question": "Wie hält Clair mein Surfen privat?",

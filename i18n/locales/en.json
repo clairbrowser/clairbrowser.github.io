@@ -76,7 +76,7 @@
   },
   "faqs": {
     "title": "FAQs",
-    "description": "Answers about Clair: when Clair 1.0 launches, what is planned, whether you need an account, how to import from another browser, how Clair keeps your browsing private, how to report bugs or vulnerabilities, what data Clair collects, and how it is developed.",
+    "description": "Answers about Clair: when Clair 1.0 launches, what is planned, whether you need an account, how to import from another browser, why DRM-protected content currently doesn't play, how Clair keeps your browsing private, how to report bugs or vulnerabilities, what data Clair collects, and how it is developed.",
     "updated": "Updated December 2026",
     "release": {
       "question": "When does Clair 1.0 release?",
@@ -100,6 +100,15 @@
     "import": {
       "question": "Can I bring my data from another browser?",
       "answer": "Yes. Choose Clair › Import from Another Browser… to import from Arc, Dia, Google Chrome, or Safari. From Arc and Dia, Clair brings your Spaces, favorites, pinned tabs, bookmarks, history, and extensions; from Chrome, your pinned tabs, bookmarks, history, and extensions; and from Safari, your bookmarks and history."
+    },
+    "drm": {
+      "question": "Why can't I play DRM-protected content?",
+      "answer": "Clair does not include Widevine CDM by default, so DRM-protected audio and video do not play. This affects websites such as Netflix, Spotify, Disney+, Amazon Prime Video, Apple Music, and others. Advanced users can add Widevine CDM manually by copying it from a matching major version of Google Chrome for macOS."
+    },
+    "domainSubstitution": {
+      "question": "Why are there URLs with the {domain} domain in them?",
+      "answer": "{domain} is the top-level domain name used by ungoogled-chromium's domain substitution. It disables unwanted requests and notifies you if any of those URLs attempt to connect, without needing to track every change in Chromium. See {faq} for details.",
+      "faq": "ungoogled-chromium's FAQ"
     },
     "private": {
       "question": "How does Clair keep my browsing private?",

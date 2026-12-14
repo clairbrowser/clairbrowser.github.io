@@ -43,6 +43,23 @@ const planned = ["sync", "theme", "groups", "sendTo", "widevine", "languages"] a
           <p>{{ $t("faqs.import.answer") }}</p>
         </FaqItem>
 
+        <FaqItem :question="$t('faqs.drm.question')">
+          <p>{{ $t("faqs.drm.answer") }}</p>
+        </FaqItem>
+
+        <FaqItem :question="$t('faqs.domainSubstitution.question', { domain: 'qjz9zk' })">
+          <i18n-t keypath="faqs.domainSubstitution.answer" tag="p" scope="global">
+            <template #domain>
+              <code class="font-mono text-[0.9em]">qjz9zk</code>
+            </template>
+            <template #faq>
+              <a :href="clair.ungoogledChromiumDomainFaq" target="_blank" rel="noopener noreferrer" class="text-link">{{
+                $t("faqs.domainSubstitution.faq")
+              }}</a>
+            </template>
+          </i18n-t>
+        </FaqItem>
+
         <FaqItem :question="$t('faqs.bug.question')">
           <i18n-t keypath="faqs.bug.answer" tag="p" scope="global">
             <template #email>

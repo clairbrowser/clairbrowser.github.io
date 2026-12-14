@@ -76,7 +76,7 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Risposte su Clair: quando esce Clair 1.0, cosa è in programma, se serve un account, come importare da un altro browser, come Clair protegge la tua navigazione, come segnalare bug o vulnerabilità, quali dati raccoglie Clair e come viene sviluppato.",
+    "description": "Risposte su Clair: quando esce Clair 1.0, cosa è in programma, se serve un account, come importare da un altro browser, perché i contenuti protetti da DRM attualmente non vengono riprodotti, come Clair protegge la tua navigazione, come segnalare bug o vulnerabilità, quali dati raccoglie Clair e come viene sviluppato.",
     "updated": "Aggiornato a dicembre 2026",
     "release": {
       "question": "Quando esce Clair 1.0?",
@@ -100,6 +100,15 @@
     "import": {
       "question": "Posso portare i miei dati da un altro browser?",
       "answer": "Sì. Scegli Clair › Importa da un altro browser… per importare da Arc, Dia, Google Chrome o Safari. Da Arc e Dia, Clair porta i tuoi Spaces, scorciatoie, schede fissate, preferiti, cronologia ed estensioni; da Chrome, le tue schede fissate, preferiti, cronologia ed estensioni; e da Safari, i tuoi preferiti e la cronologia."
+    },
+    "drm": {
+      "question": "Perché non riesco a riprodurre contenuti protetti da DRM?",
+      "answer": "Clair non include Widevine CDM per impostazione predefinita, quindi audio e video protetti da DRM non vengono riprodotti. Questo riguarda siti web come Netflix, Spotify, Disney+, Amazon Prime Video, Apple Music e altri. Chi ha esperienza può aggiungere Widevine CDM manualmente copiandolo da una versione principale corrispondente di Google Chrome per macOS."
+    },
+    "domainSubstitution": {
+      "question": "Perché ci sono URL con il dominio {domain}?",
+      "answer": "{domain} è il nome di dominio di primo livello usato dalla sostituzione dei domini di ungoogled-chromium. Disattiva le richieste indesiderate e ti avvisa se uno di questi URL tenta di connettersi, senza dover controllare ogni modifica in Chromium. Consulta le {faq} per i dettagli.",
+      "faq": "FAQ di ungoogled-chromium"
     },
     "private": {
       "question": "Come protegge Clair la mia navigazione?",
