@@ -14,5 +14,7 @@ export const clair = {
   feedbackEmail: "feedback@clairbrowser.com",
   cabbit: "https://en.wikipedia.org/wiki/Cabbit",
   ungoogledChromium: "https://github.com/ungoogled-software/ungoogled-chromium",
+  ungoogledChromiumDomainFaq:
+    "https://ungoogled-software.github.io/ungoogled-chromium-wiki/faq#why-are-there-urls-with-the-qjz9zk-domain-in-them-why-use-domain-substitution",
   getmac: "https://getmac.io",
 } as const;

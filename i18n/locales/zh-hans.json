@@ -76,7 +76,7 @@
   },
   "faqs": {
     "title": "常见问题",
-    "description": "关于 Clair 的解答：Clair 1.0 何时发布、未来计划、是否需要账号、如何从其他浏览器导入、Clair 如何保护您的浏览隐私、如何报告错误或漏洞、Clair 收集哪些数据，以及它是如何开发的。",
+    "description": "关于 Clair 的解答：Clair 1.0 何时发布、未来计划、是否需要账号、如何从其他浏览器导入、为什么目前无法播放受 DRM 保护的内容、Clair 如何保护您的浏览隐私、如何报告错误或漏洞、Clair 收集哪些数据，以及它是如何开发的。",
     "updated": "更新于 2026 年 12 月",
     "release": {
       "question": "Clair 1.0 何时发布？",
@@ -100,6 +100,15 @@
     "import": {
       "question": "可以从其他浏览器导入数据吗？",
       "answer": "可以。选择“Clair”›“从其他浏览器导入…”，即可从 Arc、Dia、Google Chrome 或 Safari 导入。从 Arc 和 Dia 可导入 Spaces、个人收藏、固定的标签页、书签、历史记录和扩展程序；从 Chrome 可导入固定的标签页、书签、历史记录和扩展程序；从 Safari 可导入书签和历史记录。"
+    },
+    "drm": {
+      "question": "为什么无法播放受 DRM 保护的内容？",
+      "answer": "Clair 默认不包含 Widevine CDM，因此无法播放受 DRM 保护的音频和视频。这会影响 Netflix、Spotify、Disney+、Amazon Prime Video、Apple Music 等网站。高级用户可以手动从对应主版本的 macOS 版 Google Chrome 中复制 Widevine CDM 来启用。"
+    },
+    "domainSubstitution": {
+      "question": "为什么有些 URL 中包含 {domain} 域名？",
+      "answer": "{domain} 是 ungoogled-chromium 域名替换功能使用的顶级域名。无需追踪 Chromium 的每一次更改，它就能禁用不需要的请求，并在这些 URL 尝试连接时通知您。详情请参阅 {faq}。",
+      "faq": "ungoogled-chromium 常见问题"
     },
     "private": {
       "question": "Clair 如何保护我的浏览隐私？",

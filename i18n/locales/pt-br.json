@@ -76,7 +76,7 @@
   },
   "faqs": {
     "title": "Perguntas frequentes",
-    "description": "Respostas sobre o Clair: quando sai o Clair 1.0, o que está planejado, se você precisa de uma conta, como importar de outro navegador, como o Clair mantém sua navegação privada, como relatar bugs ou vulnerabilidades, quais dados o Clair coleta e como ele é desenvolvido.",
+    "description": "Respostas sobre o Clair: quando sai o Clair 1.0, o que está planejado, se você precisa de uma conta, como importar de outro navegador, por que conteúdos protegidos por DRM atualmente não reproduzem, como o Clair mantém sua navegação privada, como relatar bugs ou vulnerabilidades, quais dados o Clair coleta e como ele é desenvolvido.",
     "updated": "Atualizado em dezembro de 2026",
     "release": {
       "question": "Quando sai o Clair 1.0?",
@@ -100,6 +100,15 @@
     "import": {
       "question": "Posso trazer meus dados de outro navegador?",
       "answer": "Sim. Escolha Clair › Importar de outro navegador… para importar do Arc, do Dia, do Google Chrome ou do Safari. Do Arc e do Dia, o Clair traz seus Spaces, Preferidos, guias fixadas, favoritos, histórico e extensões; do Chrome, suas guias fixadas, favoritos, histórico e extensões; e do Safari, seus favoritos e histórico."
+    },
+    "drm": {
+      "question": "Por que não consigo reproduzir conteúdo protegido por DRM?",
+      "answer": "O Clair não inclui o Widevine CDM por padrão, portanto áudio e vídeo protegidos por DRM não são reproduzidos. Isso afeta sites como Netflix, Spotify, Disney+, Amazon Prime Video, Apple Music e outros. Usuários avançados podem adicionar o Widevine CDM manualmente copiando-o de uma versão principal correspondente do Google Chrome para macOS."
+    },
+    "domainSubstitution": {
+      "question": "Por que existem URLs com o domínio {domain}?",
+      "answer": "{domain} é o nome de domínio de nível superior usado pela substituição de domínio do ungoogled-chromium. Ele desativa solicitações indesejadas e avisa se alguma dessas URLs tentar se conectar, sem precisar acompanhar cada mudança no Chromium. Veja o {faq} para detalhes.",
+      "faq": "FAQ do ungoogled-chromium"
     },
     "private": {
       "question": "Como o Clair mantém minha navegação privada?",

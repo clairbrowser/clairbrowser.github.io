@@ -76,7 +76,7 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Réponses sur Clair : quand sort Clair 1.0, ce qui est prévu, s’il faut un compte, comment importer depuis un autre navigateur, comment Clair protège votre navigation, comment signaler des bugs ou des vulnérabilités, quelles données Clair collecte et comment il est développé.",
+    "description": "Réponses sur Clair : quand sort Clair 1.0, ce qui est prévu, s’il faut un compte, comment importer depuis un autre navigateur, pourquoi les contenus protégés par DRM ne sont actuellement pas lus, comment Clair protège votre navigation, comment signaler des bugs ou des vulnérabilités, quelles données Clair collecte et comment il est développé.",
     "updated": "Mis à jour en décembre 2026",
     "release": {
       "question": "Quand sort Clair 1.0 ?",
@@ -100,6 +100,15 @@
     "import": {
       "question": "Puis-je importer mes données depuis un autre navigateur ?",
       "answer": "Oui. Choisissez Clair › Importer depuis un autre navigateur… pour importer depuis Arc, Dia, Google Chrome ou Safari. Depuis Arc et Dia, Clair reprend vos Spaces, raccourcis, onglets épinglés, favoris, historique et extensions ; depuis Chrome, vos onglets épinglés, favoris, historique et extensions ; et depuis Safari, vos favoris et votre historique."
+    },
+    "drm": {
+      "question": "Pourquoi ne puis-je pas lire de contenu protégé par DRM ?",
+      "answer": "Clair n’inclut pas Widevine CDM par défaut ; l’audio et la vidéo protégés par DRM ne sont donc pas lus. Cela concerne des sites comme Netflix, Spotify, Disney+, Amazon Prime Video, Apple Music et d’autres. Les personnes averties peuvent ajouter Widevine CDM manuellement en le copiant depuis une version majeure correspondante de Google Chrome pour macOS."
+    },
+    "domainSubstitution": {
+      "question": "Pourquoi y a-t-il des URL avec le domaine {domain} ?",
+      "answer": "{domain} est le nom de domaine de premier niveau utilisé par la substitution de domaine d’ungoogled-chromium. Il désactive les requêtes indésirables et vous avertit si l’une de ces URL tente de se connecter, sans devoir suivre chaque changement dans Chromium. Consultez la {faq} pour en savoir plus.",
+      "faq": "FAQ d’ungoogled-chromium"
     },
     "private": {
       "question": "Comment Clair protège-t-il ma navigation ?",

@@ -76,7 +76,7 @@
   },
   "faqs": {
     "title": "よくある質問",
-    "description": "Clair についての回答：Clair 1.0 のリリース時期、今後の予定、アカウントの要否、ほかのブラウザからのインポート方法、Clair がブラウジングのプライバシーを守るしくみ、バグや脆弱性の報告方法、Clair が収集するデータ、開発の進め方。",
+    "description": "Clair についての回答：Clair 1.0 のリリース時期、今後の予定、アカウントの要否、ほかのブラウザからのインポート方法、DRM 保護コンテンツが現在再生できない理由、Clair がブラウジングのプライバシーを守るしくみ、バグや脆弱性の報告方法、Clair が収集するデータ、開発の進め方。",
     "updated": "2026 年 12 月更新",
     "release": {
       "question": "Clair 1.0 はいつリリースされますか？",
@@ -100,6 +100,15 @@
     "import": {
       "question": "ほかのブラウザからデータを移せますか？",
       "answer": "はい。「Clair」›「別のブラウザからインポート…」を選ぶと、Arc、Dia、Google Chrome、Safari からインポートできます。Arc と Dia からは Spaces、お気に入り、固定タブ、ブックマーク、履歴、拡張機能を、Chrome からは固定タブ、ブックマーク、履歴、拡張機能を、Safari からはブックマークと履歴をインポートします。"
+    },
+    "drm": {
+      "question": "DRM 保護されたコンテンツを再生できないのはなぜですか？",
+      "answer": "Clair には初期状態で Widevine CDM が含まれていないため、DRM で保護された音声や映像は再生されません。これは Netflix、Spotify、Disney+、Amazon Prime Video、Apple Music などのウェブサイトに影響します。上級者向けの手順として、同じメジャーバージョンの macOS 版 Google Chrome から Widevine CDM を手動でコピーして追加できます。"
+    },
+    "domainSubstitution": {
+      "question": "{domain} ドメインの URL があるのはなぜですか？",
+      "answer": "{domain} は、ungoogled-chromium のドメイン置換で使われるトップレベルドメイン名です。Chromium の変更をすべて追わなくても不要なリクエストを無効化し、その URL が接続を試みたときにユーザーへ通知します。詳しくは {faq} をご覧ください。",
+      "faq": "ungoogled-chromium の FAQ"
     },
     "private": {
       "question": "Clair はどのようにブラウジングのプライバシーを守っていますか？",

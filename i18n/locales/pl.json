@@ -76,7 +76,7 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Odpowiedzi na pytania o Clair: kiedy ukaże się Clair 1.0, co jest w planach, czy potrzebne jest konto, jak zaimportować dane z innej przeglądarki, jak Clair chroni prywatność przeglądania, jak zgłaszać błędy lub luki w zabezpieczeniach, jakie dane zbiera Clair i jak jest rozwijany.",
+    "description": "Odpowiedzi na pytania o Clair: kiedy ukaże się Clair 1.0, co jest w planach, czy potrzebne jest konto, jak zaimportować dane z innej przeglądarki, dlaczego treści chronione przez DRM obecnie nie działają, jak Clair chroni prywatność przeglądania, jak zgłaszać błędy lub luki w zabezpieczeniach, jakie dane zbiera Clair i jak jest rozwijany.",
     "updated": "Aktualizacja: grudzień 2026",
     "release": {
       "question": "Kiedy ukaże się Clair 1.0?",
@@ -100,6 +100,15 @@
     "import": {
       "question": "Czy mogę przenieść dane z innej przeglądarki?",
       "answer": "Tak. Wybierz Clair › Importuj z innej przeglądarki…, aby zaimportować dane z Arc, Dia, Google Chrome lub Safari. Z Arc i Dia Clair przenosi Twoje Spaces, ulubione, przypięte karty, zakładki, historię i rozszerzenia; z Chrome Twoje przypięte karty, zakładki, historię i rozszerzenia; a z Safari Twoje zakładki i historię."
+    },
+    "drm": {
+      "question": "Dlaczego nie mogę odtwarzać treści chronionych przez DRM?",
+      "answer": "Clair nie zawiera domyślnie Widevine CDM, więc dźwięk i wideo chronione przez DRM nie są odtwarzane. Dotyczy to stron takich jak Netflix, Spotify, Disney+, Amazon Prime Video, Apple Music i innych. Zaawansowani użytkownicy mogą dodać Widevine CDM ręcznie, kopiując go z pasującej głównej wersji Google Chrome dla macOS."
+    },
+    "domainSubstitution": {
+      "question": "Dlaczego w adresach URL pojawia się domena {domain}?",
+      "answer": "{domain} to nazwa domeny najwyższego poziomu używana przez mechanizm podstawiania domen w ungoogled-chromium. Blokuje on niechciane żądania i powiadamia użytkownika, jeśli którykolwiek z tych adresów spróbuje nawiązać połączenie, bez konieczności śledzenia każdej zmiany w Chromium. Szczegóły znajdziesz w {faq}.",
+      "faq": "FAQ ungoogled-chromium"
     },
     "private": {
       "question": "Jak Clair chroni prywatność mojego przeglądania?",

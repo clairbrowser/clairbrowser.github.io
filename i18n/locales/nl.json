@@ -76,7 +76,7 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Antwoorden over Clair: wanneer Clair 1.0 verschijnt, wat er gepland is, of je een account nodig hebt, hoe je importeert uit een andere browser, hoe Clair je surfgedrag privé houdt, hoe je bugs of kwetsbaarheden meldt, welke gegevens Clair verzamelt en hoe het wordt ontwikkeld.",
+    "description": "Antwoorden over Clair: wanneer Clair 1.0 verschijnt, wat er gepland is, of je een account nodig hebt, hoe je importeert uit een andere browser, waarom met DRM beveiligde content momenteel niet afspeelt, hoe Clair je surfgedrag privé houdt, hoe je bugs of kwetsbaarheden meldt, welke gegevens Clair verzamelt en hoe het wordt ontwikkeld.",
     "updated": "Bijgewerkt in december 2026",
     "release": {
       "question": "Wanneer verschijnt Clair 1.0?",
@@ -100,6 +100,15 @@
     "import": {
       "question": "Kan ik mijn gegevens uit een andere browser meenemen?",
       "answer": "Ja. Kies ‘Clair’ › ‘Importeren uit andere browser…’ om te importeren uit Arc, Dia, Google Chrome of Safari. Uit Arc en Dia neemt Clair je Spaces, favorieten, vastgezette tabbladen, bookmarks, geschiedenis en extensies mee; uit Chrome je vastgezette tabbladen, bookmarks, geschiedenis en extensies; en uit Safari je bookmarks en geschiedenis."
+    },
+    "drm": {
+      "question": "Waarom kan ik geen met DRM beveiligde content afspelen?",
+      "answer": "Clair bevat standaard geen Widevine CDM, waardoor met DRM beveiligde audio en video niet worden afgespeeld. Dit geldt voor websites zoals Netflix, Spotify, Disney+, Amazon Prime Video, Apple Music en andere. Gevorderde gebruikers kunnen Widevine CDM handmatig toevoegen door het te kopiëren uit een overeenkomende hoofdversie van Google Chrome voor macOS."
+    },
+    "domainSubstitution": {
+      "question": "Waarom staan er URL’s met het domein {domain} in?",
+      "answer": "{domain} is het topleveldomein dat wordt gebruikt door de domeinvervanging van ungoogled-chromium. Het schakelt ongewenste verzoeken uit en waarschuwt je als een van die URL’s probeert verbinding te maken, zonder dat elke wijziging in Chromium hoeft te worden gevolgd. Zie de {faq} voor details.",
+      "faq": "FAQ van ungoogled-chromium"
     },
     "private": {
       "question": "Hoe houdt Clair mijn surfgedrag privé?",
