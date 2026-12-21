@@ -36,7 +36,7 @@ The package manager is pnpm, pinned in `package.json`. The Node version is pinne
 | `pnpm format:check` | Verify formatting with Oxfmt (read-only)            |
 | `pnpm typecheck`    | Type check with `vue-tsc`                           |
 
-`pnpm lint`, `pnpm format:check`, `pnpm typecheck`, and `pnpm generate` are exactly what CI runs. Run them before pushing.
+CI runs `pnpm lint`, `pnpm format:check`, `pnpm typecheck`, and `pnpm generate`. Run them before pushing. It also runs [actionlint](https://github.com/rhysd/actionlint) on the workflows, so run `actionlint` too after changing a file in `.github/workflows/` (`brew install actionlint shellcheck`).
 
 ## Code style
 

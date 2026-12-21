@@ -1,5 +1,5 @@
 # The checks for every pull request and every push to main: lint, formatting,
-# type check, and a full static build.
+# type check, a full static build, and a lint of the workflows themselves.
 name: CI
 
 on:
@@ -57,3 +57,33 @@ jobs:
       - name: Build
         if: ${{ !cancelled() }}
         run: pnpm generate
+
+      # Pinned, with their checksums, so a new release can't change what this
+      # check reports. actionlint runs the shellcheck it finds on PATH over each
+      # workflow's run steps. The clair repository's ci.yml pins the same versions.
+      - name: Install shellcheck and actionlint
+        if: ${{ !cancelled() }}
+        env:
+          SHELLCHECK_VERSION: v0.12.0
+          SHELLCHECK_SHA256: 28827970d4166f58329182a0593f506ea54b40e34f18414ff43392baff9dc754
+          ACTIONLINT_VERSION: 1.7.12
+          ACTIONLINT_SHA256: 8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8
+        run: |
+          set -euo pipefail
+          bin="$RUNNER_TEMP/bin"
+          mkdir -p "$bin"
+          cd "$RUNNER_TEMP"
+          curl -fsSLo shellcheck.tar.xz "https://github.com/koalaman/shellcheck/releases/download/$SHELLCHECK_VERSION/shellcheck-$SHELLCHECK_VERSION.linux.x86_64.tar.xz"
+          echo "$SHELLCHECK_SHA256  shellcheck.tar.xz" | sha256sum -c -
+          tar -xJf shellcheck.tar.xz
+          mv "shellcheck-$SHELLCHECK_VERSION/shellcheck" "$bin/"
+          curl -fsSLo actionlint.tar.gz "https://github.com/rhysd/actionlint/releases/download/v$ACTIONLINT_VERSION/actionlint_${ACTIONLINT_VERSION}_linux_amd64.tar.gz"
+          echo "$ACTIONLINT_SHA256  actionlint.tar.gz" | sha256sum -c -
+          tar -xzf actionlint.tar.gz -C "$bin" actionlint
+          echo "$bin" >> "$GITHUB_PATH"
+
+      - name: Lint workflows
+        if: ${{ !cancelled() }}
+        run: |
+          actionlint --version
+          actionlint

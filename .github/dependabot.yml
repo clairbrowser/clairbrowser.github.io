@@ -1,13 +1,27 @@
 # Weekly dependency updates. Minor and patch updates arrive as one pull request
 # per ecosystem; each major update gets its own. Titles follow Conventional
-# Commits: "chore(deps): ..." for packages and "ci(deps): ..." for actions.
+# Commits: "ci(deps): ..." for actions and "chore(deps): ..." for packages.
 version: 2
-
 updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: ci
+      include: scope
+    groups:
+      actions-minor-and-patch:
+        update-types: [minor, patch]
+
   - package-ecosystem: npm
     directory: /
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 7
     commit-message:
       prefix: chore
       include: scope
@@ -19,14 +33,3 @@ updates:
       # Remove this once `pnpm peers check` passes with the newer version.
       - dependency-name: typescript
         versions: [">=6.1"]
-
-  - package-ecosystem: github-actions
-    directory: /
-    schedule:
-      interval: weekly
-    commit-message:
-      prefix: ci
-      include: scope
-    groups:
-      actions:
-        patterns: ["*"]
