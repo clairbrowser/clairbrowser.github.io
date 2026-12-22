@@ -19,11 +19,12 @@
 <script setup lang="ts">
 import apnews from "~/assets/images/demo/apnews.png";
 import calendar from "~/assets/images/demo/calendar.png";
+import github from "~/assets/images/demo/github.png";
+import githubDark from "~/assets/images/demo/github-dark.png";
 import gmail from "~/assets/images/demo/gmail.png";
 import slack from "~/assets/images/demo/slack.png";
-import spotify from "~/assets/images/demo/spotify.png";
 import wikipedia from "~/assets/images/demo/wikipedia.png";
-import youtube from "~/assets/images/demo/youtube.png";
+import youtubeMusic from "~/assets/images/demo/youtube-music.png";
 import type { DemoPoint } from "~/composables/useDemoPlayer";
 
 const props = defineProps<{ playing: boolean; label: string }>();
@@ -61,12 +62,17 @@ const tabs = computed<Record<TabId, { title: string; host: string; icon: string 
   faqs: { title: `${t("site.title")} · ${t("faqs.title")}`, host: "clairbrowser.com", icon: "/favicon.png" },
 }));
 
+interface Favorite {
+  icon: string;
+  // The site's own favicon for a dark appearance, if it has one
+  dark?: string;
+}
 // A split is one row in the sidebar, in the place of the tab it was made on.
 interface Space {
   id: "home" | "work";
   icon: string;
   name: string;
-  favorites: string[];
+  favorites: Favorite[];
   rows: Row[];
   selected: string;
 }
@@ -75,7 +81,7 @@ const spaces = computed<Space[]>(() => [
     id: "home",
     icon: "🏠",
     name: t("home.demo.home"),
-    favorites: [apnews, spotify, youtube],
+    favorites: [{ icon: apnews }, { icon: github, dark: githubDark }, { icon: youtubeMusic }],
     rows: state.split
       ? [
           { kind: "split", ids: ["cat", "rabbit"] },
@@ -92,7 +98,7 @@ const spaces = computed<Space[]>(() => [
     id: "work",
     icon: "💼",
     name: t("home.demo.work"),
-    favorites: [gmail, calendar, slack],
+    favorites: [{ icon: gmail }, { icon: calendar }, { icon: slack }],
     rows: [
       { kind: "tab", id: "clair" },
       { kind: "tab", id: "faqs" },
@@ -455,10 +461,13 @@ const toolButton = "grid h-[24px] w-[32px] shrink-0 place-items-center rounded-[
           <div class="absolute top-[82px] right-0 left-0 flex gap-[8px] p-[8px]">
             <div
               v-for="favorite in favorites"
-              :key="favorite"
+              :key="favorite.icon"
               class="grid h-[47px] flex-1 place-items-center rounded-[10px] bg-black/7 dark:bg-white/8"
             >
-              <img :src="favorite" alt="" class="size-[16px] rounded-[3px]" />
+              <picture>
+                <source v-if="favorite.dark" :srcset="favorite.dark" media="(prefers-color-scheme: dark)" />
+                <img :src="favorite.icon" alt="" class="size-[16px] rounded-[3px]" />
+              </picture>
             </div>
           </div>
 
