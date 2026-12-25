@@ -76,7 +76,7 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Antworten rund um Clair: wann Clair 1.0 erscheint, ob du ein Konto brauchst, wie du Daten aus einem anderen Browser importierst, warum DRM-geschützte Inhalte derzeit nicht abgespielt werden, wie Clair dein Surfen privat hält, wie du Fehler oder Sicherheitslücken meldest, welche Daten Clair erfasst und wie es entwickelt wird.",
+    "description": "Antworten rund um Clair: wann Clair 1.0 erscheint, wie du aus einem anderen Browser importierst, wie Clair dein Surfen privat hält und wie du Fehler meldest.",
     "updated": "Aktualisiert im Dezember 2026",
     "release": {
       "question": "Wann erscheint Clair 1.0?",
@@ -139,7 +139,7 @@
   },
   "privacy": {
     "title": "Datenschutzerklärung",
-    "description": "Clair erfasst keine Daten und keine persönlichen Informationen.",
+    "description": "Clair erfasst keine Daten und keine persönlichen Informationen. Clair hat keine Telemetrie, keine Analysen, keine Konten und keine KI-Funktionen.",
     "updated": "Aktualisiert im Dezember 2026",
     "lead": "Clair erfasst keine Daten und keine persönlichen Informationen.",
     "detail": "Clair hat keine Telemetrie, keine Analysen, keine Konten und keine KI-Funktionen. Nichts über dich oder dein Surfen wird an uns gesendet.",

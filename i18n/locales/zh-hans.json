@@ -76,7 +76,7 @@
   },
   "faqs": {
     "title": "常见问题",
-    "description": "关于 Clair 的解答：Clair 1.0 何时发布、是否需要账号、如何从其他浏览器导入、为什么目前无法播放受 DRM 保护的内容、Clair 如何保护您的浏览隐私、如何报告错误或漏洞、Clair 收集哪些数据，以及它是如何开发的。",
+    "description": "关于 Clair 的解答：Clair 1.0 何时发布、如何从其他浏览器导入、Clair 如何保护您的浏览隐私，以及如何报告错误。",
     "updated": "更新于 2026 年 12 月",
     "release": {
       "question": "Clair 1.0 何时发布？",
@@ -139,7 +139,7 @@
   },
   "privacy": {
     "title": "隐私政策",
-    "description": "Clair 不收集任何数据，也不收集任何个人信息。",
+    "description": "Clair 不收集任何数据，也不收集任何个人信息。Clair 没有遥测、没有分析、没有账号，也没有 AI 功能。",
     "updated": "更新于 2026 年 12 月",
     "lead": "Clair 不收集任何数据，也不收集任何个人信息。",
     "detail": "Clair 没有遥测、没有分析、没有账号，也没有 AI 功能。关于您或您浏览内容的任何信息都不会发送给我们。",

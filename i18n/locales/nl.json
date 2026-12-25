@@ -76,7 +76,7 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Antwoorden over Clair: wanneer Clair 1.0 verschijnt, of je een account nodig hebt, hoe je importeert uit een andere browser, waarom met DRM beveiligde content momenteel niet afspeelt, hoe Clair je surfgedrag privé houdt, hoe je bugs of kwetsbaarheden meldt, welke gegevens Clair verzamelt en hoe het wordt ontwikkeld.",
+    "description": "Antwoorden over Clair: wanneer Clair 1.0 verschijnt, hoe je importeert uit een andere browser, hoe Clair je surfgedrag privé houdt en hoe je bugs meldt.",
     "updated": "Bijgewerkt in december 2026",
     "release": {
       "question": "Wanneer verschijnt Clair 1.0?",
@@ -139,7 +139,7 @@
   },
   "privacy": {
     "title": "Privacybeleid",
-    "description": "Clair verzamelt geen gegevens en geen persoonsgegevens.",
+    "description": "Clair verzamelt geen gegevens en geen persoonsgegevens. Clair heeft geen telemetrie, geen analyses, geen accounts en geen AI-functies.",
     "updated": "Bijgewerkt in december 2026",
     "lead": "Clair verzamelt geen gegevens en geen persoonsgegevens.",
     "detail": "Clair heeft geen telemetrie, geen analyses, geen accounts en geen AI-functies. Er wordt niets over jou of je surfgedrag naar ons gestuurd.",
