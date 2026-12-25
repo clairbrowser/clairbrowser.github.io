@@ -9,8 +9,6 @@ useSeoMeta({
   ogTitle: title,
   ogDescription: () => t("faqs.description"),
 });
-
-const planned = ["sync", "theme", "groups", "sendTo", "widevine", "languages"] as const;
 </script>
 
 <template>
@@ -27,12 +25,6 @@ const planned = ["sync", "theme", "groups", "sendTo", "widevine", "languages"] a
       <div class="mt-12">
         <FaqItem :question="$t('faqs.release.question')">
           <p>{{ $t("faqs.release.answer") }}</p>
-        </FaqItem>
-
-        <FaqItem :question="$t('faqs.planned.question')">
-          <ul class="list-disc space-y-1 pl-6 marker:text-ink-faint">
-            <li v-for="item in planned" :key="item">{{ $t(`faqs.planned.items.${item}`) }}</li>
-          </ul>
         </FaqItem>
 
         <FaqItem :question="$t('faqs.account.question')">

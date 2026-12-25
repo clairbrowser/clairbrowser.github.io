@@ -8,7 +8,7 @@
 <script setup lang="ts">
 defineProps<{ name: "home" | "faqs" }>();
 
-const questions = ["release", "planned", "account", "import", "private", "bug", "security", "developed"] as const;
+const questions = ["release", "account", "import", "private", "bug", "security", "developed"] as const;
 </script>
 
 <template>

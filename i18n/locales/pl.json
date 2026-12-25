@@ -76,22 +76,11 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Odpowiedzi na pytania o Clair: kiedy ukaże się Clair 1.0, co jest w planach, czy potrzebne jest konto, jak zaimportować dane z innej przeglądarki, dlaczego treści chronione przez DRM obecnie nie działają, jak Clair chroni prywatność przeglądania, jak zgłaszać błędy lub luki w zabezpieczeniach, jakie dane zbiera Clair i jak jest rozwijany.",
+    "description": "Odpowiedzi na pytania o Clair: kiedy ukaże się Clair 1.0, czy potrzebne jest konto, jak zaimportować dane z innej przeglądarki, dlaczego treści chronione przez DRM obecnie nie działają, jak Clair chroni prywatność przeglądania, jak zgłaszać błędy lub luki w zabezpieczeniach, jakie dane zbiera Clair i jak jest rozwijany.",
     "updated": "Aktualizacja: grudzień 2026",
     "release": {
       "question": "Kiedy ukaże się Clair 1.0?",
       "answer": "Clair 1.0 ukaże się w styczniu 2027 roku. Większość funkcji jest już gotowa, a teraz skupiamy się na dopracowaniu szczegółów i poprawianiu błędów."
-    },
-    "planned": {
-      "question": "Jakie inne funkcje są w planach?",
-      "items": {
-        "sync": "Synchronizacja kart przez iCloud",
-        "theme": "Własny kolor motywu dla każdego Space",
-        "groups": "Automatyczne grupy kart",
-        "sendTo": "Aplikacja „Wyślij do Clair” na telefon",
-        "widevine": "Obsługa Widevine DRM",
-        "languages": "Więcej języków"
-      }
     },
     "account": {
       "question": "Czy potrzebuję konta, aby korzystać z Clair?",
@@ -103,7 +92,7 @@
     },
     "drm": {
       "question": "Dlaczego nie mogę odtwarzać treści chronionych przez DRM?",
-      "answer": "Clair nie zawiera domyślnie Widevine CDM, więc dźwięk i wideo chronione przez DRM nie są odtwarzane. Dotyczy to stron takich jak Netflix, Spotify, Disney+, Amazon Prime Video, Apple Music i innych. Zaawansowani użytkownicy mogą dodać Widevine CDM ręcznie, kopiując go z pasującej głównej wersji Google Chrome dla macOS."
+      "answer": "Serwisy takie jak Netflix, Spotify, Disney+, Amazon Prime Video i Apple Music używają Widevine DRM do ochrony swoich multimediów. Niestety uzyskanie licencji na Widevine jest trudne i kosztowne dla mniejszych lub niezależnych przeglądarek. Gdy strona spróbuje odtworzyć chronione multimedia, Clair zaproponuje otwarcie jej w Safari."
     },
     "domainSubstitution": {
       "question": "Dlaczego w adresach URL pojawia się domena {domain}?",
