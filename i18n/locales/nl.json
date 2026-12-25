@@ -76,22 +76,11 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Antwoorden over Clair: wanneer Clair 1.0 verschijnt, wat er gepland is, of je een account nodig hebt, hoe je importeert uit een andere browser, waarom met DRM beveiligde content momenteel niet afspeelt, hoe Clair je surfgedrag privé houdt, hoe je bugs of kwetsbaarheden meldt, welke gegevens Clair verzamelt en hoe het wordt ontwikkeld.",
+    "description": "Antwoorden over Clair: wanneer Clair 1.0 verschijnt, of je een account nodig hebt, hoe je importeert uit een andere browser, waarom met DRM beveiligde content momenteel niet afspeelt, hoe Clair je surfgedrag privé houdt, hoe je bugs of kwetsbaarheden meldt, welke gegevens Clair verzamelt en hoe het wordt ontwikkeld.",
     "updated": "Bijgewerkt in december 2026",
     "release": {
       "question": "Wanneer verschijnt Clair 1.0?",
       "answer": "Clair 1.0 verschijnt in januari 2027. De meeste functies zijn al klaar, en de focus ligt nu op afwerking en het oplossen van bugs."
-    },
-    "planned": {
-      "question": "Welke andere functies zijn gepland?",
-      "items": {
-        "sync": "Tabbladen synchroniseren via iCloud",
-        "theme": "Een eigen themakleur voor elke Space",
-        "groups": "Automatische tabbladgroepen",
-        "sendTo": "Een app ‘Stuur naar Clair’ voor je telefoon",
-        "widevine": "Ondersteuning voor Widevine-DRM",
-        "languages": "Meer talen"
-      }
     },
     "account": {
       "question": "Heb ik een account nodig om Clair te gebruiken?",
@@ -103,7 +92,7 @@
     },
     "drm": {
       "question": "Waarom kan ik geen met DRM beveiligde content afspelen?",
-      "answer": "Clair bevat standaard geen Widevine CDM, waardoor met DRM beveiligde audio en video niet worden afgespeeld. Dit geldt voor websites zoals Netflix, Spotify, Disney+, Amazon Prime Video, Apple Music en andere. Gevorderde gebruikers kunnen Widevine CDM handmatig toevoegen door het te kopiëren uit een overeenkomende hoofdversie van Google Chrome voor macOS."
+      "answer": "Diensten zoals Netflix, Spotify, Disney+, Amazon Prime Video en Apple Music gebruiken Widevine-DRM om hun media te beveiligen. Helaas is een licentie voor Widevine moeilijk te krijgen en kostbaar voor kleinere of onafhankelijke browsers. Wanneer een site beveiligde media probeert af te spelen, zal Clair aanbieden om de site in plaats daarvan in Safari te openen."
     },
     "domainSubstitution": {
       "question": "Waarom staan er URL’s met het domein {domain} in?",

@@ -76,22 +76,11 @@
   },
   "faqs": {
     "title": "FAQs",
-    "description": "Answers about Clair: when Clair 1.0 launches, what is planned, whether you need an account, how to import from another browser, why DRM-protected content currently doesn't play, how Clair keeps your browsing private, how to report bugs or vulnerabilities, what data Clair collects, and how it is developed.",
+    "description": "Answers about Clair: when Clair 1.0 launches, whether you need an account, how to import from another browser, why DRM-protected content currently doesn't play, how Clair keeps your browsing private, how to report bugs or vulnerabilities, what data Clair collects, and how it is developed.",
     "updated": "Updated December 2026",
     "release": {
       "question": "When does Clair 1.0 release?",
       "answer": "Clair 1.0 launches in January 2027. Most features are already built, and the focus is now on polish and bug fixes."
-    },
-    "planned": {
-      "question": "What other features are planned?",
-      "items": {
-        "sync": "Tab sync over iCloud",
-        "theme": "A custom theme color for each Space",
-        "groups": "Automatic tab groups",
-        "sendTo": "A Send to Clair app for your phone",
-        "widevine": "Widevine DRM support",
-        "languages": "More languages"
-      }
     },
     "account": {
       "question": "Do I need an account to use Clair?",
@@ -103,7 +92,7 @@
     },
     "drm": {
       "question": "Why can't I play DRM-protected content?",
-      "answer": "Clair does not include Widevine CDM by default, so DRM-protected audio and video do not play. This affects websites such as Netflix, Spotify, Disney+, Amazon Prime Video, Apple Music, and others. Advanced users can add Widevine CDM manually by copying it from a matching major version of Google Chrome for macOS."
+      "answer": "Services like Netflix, Spotify, Disney+, Amazon Prime Video, and Apple Music use Widevine DRM to protect their media. Unfortunately, licensing Widevine is difficult and costly for smaller or independent browsers. When a site tries to play protected media, Clair will offer to open it in Safari instead."
     },
     "domainSubstitution": {
       "question": "Why are there URLs with the {domain} domain in them?",

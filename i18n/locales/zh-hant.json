@@ -76,22 +76,11 @@
   },
   "faqs": {
     "title": "常見問題",
-    "description": "關於 Clair 的解答：Clair 1.0 何時發布、未來計畫、是否需要帳戶、如何從其他瀏覽器匯入、為何目前無法播放受 DRM 保護的內容、Clair 如何保護你的瀏覽隱私、如何回報錯誤或漏洞、Clair 收集哪些資料，以及它是如何開發的。",
+    "description": "關於 Clair 的解答：Clair 1.0 何時發布、是否需要帳戶、如何從其他瀏覽器匯入、為何目前無法播放受 DRM 保護的內容、Clair 如何保護你的瀏覽隱私、如何回報錯誤或漏洞、Clair 收集哪些資料，以及它是如何開發的。",
     "updated": "更新於 2026 年 12 月",
     "release": {
       "question": "Clair 1.0 何時發布？",
       "answer": "Clair 1.0 於 2027 年 1 月發布。大部分功能已經完成，目前的重點是打磨細節和修正錯誤。"
-    },
-    "planned": {
-      "question": "還計畫推出哪些功能？",
-      "items": {
-        "sync": "透過 iCloud 同步分頁",
-        "theme": "為每個 Space 自訂主題顏色",
-        "groups": "自動分頁群組",
-        "sendTo": "手機上的「傳送到 Clair」應用程式",
-        "widevine": "支援 Widevine DRM",
-        "languages": "更多語言"
-      }
     },
     "account": {
       "question": "使用 Clair 需要帳戶嗎？",
@@ -103,7 +92,7 @@
     },
     "drm": {
       "question": "為何無法播放受 DRM 保護的內容？",
-      "answer": "Clair 預設不包含 Widevine CDM，因此無法播放受 DRM 保護的音訊和視訊。這會影響 Netflix、Spotify、Disney+、Amazon Prime Video、Apple Music 等網站。進階使用者可以手動從對應主版本的 macOS 版 Google Chrome 中複製 Widevine CDM 來啟用。"
+      "answer": "Netflix、Spotify、Disney+、Amazon Prime Video 和 Apple Music 等服務使用 Widevine DRM 來保護其媒體內容。遺憾的是，對於規模較小或獨立的瀏覽器來說，取得 Widevine 授權既困難又昂貴。當網站嘗試播放受保護的媒體內容時，Clair 將會提議改用 Safari 開啟。"
     },
     "domainSubstitution": {
       "question": "為何有些 URL 中包含 {domain} 網域？",
