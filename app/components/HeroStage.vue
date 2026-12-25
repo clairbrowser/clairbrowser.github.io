@@ -6,7 +6,10 @@
      when it ends the button comes back to play it again. A press anywhere on
      the window does what the button does, and pauses the scene while it plays.
      A small bar under the window shows how far the scene has come. It is
-     only a picture of the time, and takes no press. -->
+     only a picture of the time, and takes no press.
+
+     data-nosnippet keeps the window's text, much of it a Wikipedia article, out
+     of the description that a search engine shows for the home page. -->
 <script setup lang="ts">
 const status = ref<"waiting" | "playing" | "paused" | "ended">("waiting");
 
@@ -28,6 +31,7 @@ const label = computed(() => {
 
 <template>
   <div
+    data-nosnippet
     class="wallpaper relative w-full overflow-hidden rounded-3xl p-[4%] select-none sm:rounded-4xl sm:p-[6%] lg:rounded-5xl"
   >
     <DemoWindow

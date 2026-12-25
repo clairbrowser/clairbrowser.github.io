@@ -12,6 +12,10 @@
 // are written once Nitro has copied the public assets: under the "prefix"
 // strategy the i18n module leaves / out of prerendering, so nothing else
 // writes them.
+//
+// The module also writes /sitemap.xml, which public/robots.txt names, because it
+// knows every page and every language. It lists the pages in each language, and
+// not the ones above, which only send a visitor on.
 import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { defineNuxtModule } from "nuxt/kit";
@@ -98,6 +102,19 @@ function entryPage(path: string, locales: EntryLocale[], baseUrl: string) {
 `;
 }
 
+// Every page in every language, by its canonical URL. The pages name each
+// other's languages themselves (hreflang), so the sitemap doesn't repeat them.
+function sitemap(paths: Iterable<string>, locales: EntryLocale[], baseUrl: string) {
+  const urls = [...paths].flatMap((path) =>
+    locales.map((locale) => `  <url><loc>${baseUrl}${localized(locale.code, path)}</loc></url>`),
+  );
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.join("\n")}
+</urlset>
+`;
+}
+
 export default defineNuxtModule({
   meta: { name: "language-entry" },
   setup(_, nuxt) {
@@ -123,11 +140,13 @@ export default defineNuxtModule({
     nuxt.hook("pages:resolved", collect);
 
     nuxt.hook("nitro:build:public-assets", async (nitro) => {
+      const { publicDir } = nitro.options.output;
       for (const path of paths) {
-        const dir = join(nitro.options.output.publicDir, path);
+        const dir = join(publicDir, path);
         await mkdir(dir, { recursive: true });
         await writeFile(join(dir, "index.html"), entryPage(path, locales, baseUrl));
       }
+      await writeFile(join(publicDir, "sitemap.xml"), sitemap(paths, locales, baseUrl));
     });
   },
 });

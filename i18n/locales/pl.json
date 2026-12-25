@@ -76,7 +76,7 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Odpowiedzi na pytania o Clair: kiedy ukaże się Clair 1.0, czy potrzebne jest konto, jak zaimportować dane z innej przeglądarki, dlaczego treści chronione przez DRM obecnie nie działają, jak Clair chroni prywatność przeglądania, jak zgłaszać błędy lub luki w zabezpieczeniach, jakie dane zbiera Clair i jak jest rozwijany.",
+    "description": "Odpowiedzi na pytania o Clair: kiedy ukaże się Clair 1.0, jak zaimportować dane z innej przeglądarki, jak Clair chroni prywatność i jak zgłaszać błędy.",
     "updated": "Aktualizacja: grudzień 2026",
     "release": {
       "question": "Kiedy ukaże się Clair 1.0?",
@@ -139,7 +139,7 @@
   },
   "privacy": {
     "title": "Polityka prywatności",
-    "description": "Clair nie zbiera żadnych danych ani żadnych informacji osobistych.",
+    "description": "Clair nie zbiera żadnych danych ani żadnych informacji osobistych. Clair nie ma telemetrii, analityki, kont ani funkcji AI.",
     "updated": "Aktualizacja: grudzień 2026",
     "lead": "Clair nie zbiera żadnych danych ani żadnych informacji osobistych.",
     "detail": "Clair nie ma telemetrii, analityki, kont ani funkcji AI. Nic o Tobie ani o tym, co przeglądasz, nie trafia do nas.",
