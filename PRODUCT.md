@@ -25,7 +25,7 @@ The site also answers common questions on `/faqs` and carries the privacy policy
 
 ## Positioning
 
-The site's one-line description is "Clair is an open-source browser for Mac." Beside it, the home page makes eight claims:
+The site's tagline, under the headline, is "Arc's core browsing experience, powered by Chromium. Built for stability and security." (owner, 2026-12-26). Beside it, the home page makes eight claims:
 
 - **Chromium.** Powered by Chromium, hardened for privacy.
 - **Fast.** Built for macOS using Swift and AppKit.
@@ -62,7 +62,7 @@ The FAQs add that Clair does not collect or transfer personal information off th
 ## Brand Commitments
 
 - The product's name is Clair, and the site's title is "Clair Browser".
-- The description is "Clair is an open-source browser for Mac."
+- The tagline is "Arc's core browsing experience, powered by Chromium. Built for stability and security." The description in search results still opens with "Clair is an open-source browser for Mac".
 - A version is written "Clair 1.0", never "v1.0", "version 1.0", or a bare "1.0".
 - The mark already exists and is the owner's: Clair the cabbit, a cat with a rabbit's ears, on a colourful tile. It is generated from one geometry, so use the shipped files rather than redrawing them.
 - Clair has no wordmark to follow (owner, 2026-12-05). The site sets the name in the system font.

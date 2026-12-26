@@ -19,7 +19,7 @@
   "home": {
     "headline": "欢迎来到您的{break}新{mark}。",
     "headlineMark": "家",
-    "lede": "Clair 是一款开源的 Mac 浏览器。",
+    "lede": "Arc 的核心浏览体验，基于 Chromium。为稳定与安全而打造。",
     "source": "查看源代码",
     "license": "GPLv3",
     "requirements": "macOS 15.6 或更高版本（Apple 芯片）",

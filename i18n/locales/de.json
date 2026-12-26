@@ -19,7 +19,7 @@
   "home": {
     "headline": "Willkommen in deinem{break}neuen {mark}.",
     "headlineMark": "Zuhause",
-    "lede": "Clair ist ein Open-Source-Browser für den Mac.",
+    "lede": "Das zentrale Browsing-Erlebnis von Arc, basierend auf Chromium. Entwickelt für Stabilität und Sicherheit.",
     "source": "Quellcode ansehen",
     "license": "GPLv3",
     "requirements": "macOS 15.6 oder neuer (Apple Silicon)",

@@ -19,7 +19,7 @@
   "home": {
     "headline": "새로운 나만의 {mark}에{break}오신 걸 환영합니다.",
     "headlineMark": "공간",
-    "lede": "Clair는 Mac용 오픈 소스 브라우저입니다.",
+    "lede": "Arc의 핵심 브라우징 경험을 Chromium 기반으로. 안정성과 보안을 위해 만들었습니다.",
     "source": "소스 보기",
     "license": "GPLv3",
     "requirements": "macOS 15.6 이상 (Apple 실리콘)",

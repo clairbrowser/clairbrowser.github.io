@@ -19,7 +19,7 @@
   "home": {
     "headline": "Boas-vindas ao seu{break}novo {mark}.",
     "headlineMark": "lar",
-    "lede": "Clair é um navegador de código aberto para Mac.",
+    "lede": "A experiência de navegação essencial do Arc, baseada no Chromium. Feito para oferecer estabilidade e segurança.",
     "source": "Ver código",
     "license": "GPLv3",
     "requirements": "macOS 15.6 ou posterior (Apple Silicon)",
