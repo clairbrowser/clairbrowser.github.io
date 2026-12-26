@@ -479,10 +479,11 @@ const toolButton = "grid h-[24px] w-[32px] shrink-0 place-items-center rounded-[
             >
               <div v-for="space in spaces" :key="space.id" class="w-1/2 pt-[2.5px]">
                 <div class="mb-[4.5px] flex h-[32px] items-center pl-[16px] text-[13px] font-semibold" :class="dim">
-                  <span class="grid size-[26px] place-items-center text-[17px] text-black dark:text-white">
-                    {{ space.icon }}
+                  <!-- 14 pt in Clair, which macOS draws 16.5 pt across -->
+                  <span class="grid h-[26px] w-[20px] shrink-0 place-items-center text-black dark:text-white">
+                    <DemoEmoji :emoji="space.icon" :size="17.5" />
                   </span>
-                  <span class="ml-[2px] truncate">{{ space.name }}</span>
+                  <span class="ml-[8px] truncate">{{ space.name }}</span>
                 </div>
 
                 <div class="relative flex h-[17px] items-start gap-[7px] px-[10px]">
@@ -561,18 +562,19 @@ const toolButton = "grid h-[24px] w-[32px] shrink-0 place-items-center rounded-[
           <!-- The footer: downloads, the Space switcher, and the New button -->
           <div class="absolute right-0 bottom-0 left-0 flex h-[50px] items-start justify-between px-[8px] pt-[9px]">
             <div :class="[button, dim]"><DemoGlyph name="downloads" class="size-[19px]" /></div>
-            <div class="flex -space-x-[2px] pt-[1px]">
+            <!-- 12.5 pt icons in Clair, which macOS draws 15 pt across -->
+            <div class="flex">
               <div
                 v-for="space in spaces"
                 :key="space.id"
                 :data-demo="`space:${space.id}`"
-                class="grid h-[34px] w-[36px] place-items-center rounded-[8px] text-[15px] text-black transition-[background-color,opacity,filter] duration-150 dark:text-white"
+                class="grid h-[32px] w-[34px] place-items-center rounded-[6px] text-black transition-[background-color,opacity,filter] duration-150 dark:text-white"
                 :class="[
                   state.hover === `space:${space.id}` && hoverFill,
                   space.id === state.space ? '' : 'opacity-45 saturate-[0.2]',
                 ]"
               >
-                {{ space.icon }}
+                <DemoEmoji :emoji="space.icon" :size="15.6" />
               </div>
             </div>
             <div :class="[button, dim]"><DemoGlyph name="plus" class="size-[19px]" /></div>

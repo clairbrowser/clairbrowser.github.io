@@ -30,7 +30,7 @@ const features: FeatureName[] = [
         </i18n-t>
       </h1>
       <p
-        class="mt-6 text-xl font-medium text-ink-soft motion-safe:animate-rise motion-safe:[animation-delay:120ms] sm:mt-8 sm:text-2xl"
+        class="mt-6 text-xl font-medium text-balance text-ink-soft motion-safe:animate-rise motion-safe:[animation-delay:120ms] sm:mt-8 sm:text-2xl"
       >
         {{ $t("home.lede") }}
       </p>

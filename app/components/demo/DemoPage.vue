@@ -41,7 +41,7 @@ const questions = ["release", "account", "import", "private", "bug", "security",
           </template>
         </i18n-t>
       </div>
-      <div class="mt-[13px] text-[12px] font-medium text-ink-soft">{{ $t("home.lede") }}</div>
+      <div class="mt-[13px] text-[12px] font-medium text-balance text-ink-soft">{{ $t("home.lede") }}</div>
       <div class="mt-[15px] flex items-center gap-[10px] text-[9.5px] font-bold whitespace-nowrap">
         <span class="flex h-[30px] items-center gap-[5px] rounded-[8px] bg-ink pr-[11px] pl-[9px] text-ground">
           <DemoGlyph name="tray" class="size-[12px]" />
