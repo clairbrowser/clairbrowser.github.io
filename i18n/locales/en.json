@@ -19,7 +19,8 @@
   "home": {
     "headline": "Welcome to your{break}new {mark}.",
     "headlineMark": "home",
-    "lede": "Arc's core browsing experience, powered by Chromium. Built for stability and security.",
+    "lede": "Arc's core browsing experience, powered by Chromium. {stability}",
+    "ledeStability": "Built for stability and security.",
     "source": "View source",
     "license": "GPLv3",
     "requirements": "macOS 15.6 or later (Apple Silicon)",
@@ -76,8 +77,12 @@
   },
   "faqs": {
     "title": "FAQs",
-    "description": "Answers about Clair: when Clair 1.0 launches, how to import from another browser, how Clair keeps your browsing private, and how to report bugs.",
+    "description": "Answers about Clair: why it exists, switching from Arc or Chrome, privacy and data collection, and how it is built.",
     "updated": "Updated December 2026",
+    "why": {
+      "question": "Why does Clair exist?",
+      "answer": "Using AI to build a browser has never been easier. Maintaining one is still hard. Feature bloat makes it difficult to keep a browser stable and stay current with Chromium's frequent security updates. Clair stays focused on refining Arc's core browsing experience so it remains stable, secure, and maintainable over the long run."
+    },
     "release": {
       "question": "When does Clair 1.0 release?",
       "answer": "Clair 1.0 launches in January 2027. Most features are already built, and the focus is now on polish and bug fixes."

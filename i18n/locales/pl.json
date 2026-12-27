@@ -19,7 +19,8 @@
   "home": {
     "headline": "Witaj w swoim{break}nowym {mark}.",
     "headlineMark": "domu",
-    "lede": "Najważniejsze elementy przeglądania znane z Arc, oparte na Chromium. Stworzone z myślą o stabilności i bezpieczeństwie.",
+    "lede": "Najważniejsze elementy przeglądania znane z Arc, oparte na Chromium. {stability}",
+    "ledeStability": "Stworzone z myślą o stabilności i bezpieczeństwie.",
     "source": "Zobacz kod",
     "license": "GPLv3",
     "requirements": "macOS 15.6 lub nowszy (Apple Silicon)",
@@ -76,8 +77,12 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Odpowiedzi na pytania o Clair: kiedy ukaże się Clair 1.0, jak zaimportować dane z innej przeglądarki, jak Clair chroni prywatność i jak zgłaszać błędy.",
+    "description": "Odpowiedzi na pytania o Clair: dlaczego powstał, jak przejść z Arc lub Chrome, prywatność i zbieranie danych oraz jak powstaje Clair.",
     "updated": "Aktualizacja: grudzień 2026",
+    "why": {
+      "question": "Dlaczego powstał Clair?",
+      "answer": "Stworzenie przeglądarki z pomocą AI nigdy nie było łatwiejsze. Jej utrzymanie wciąż jest trudne. Nadmiar funkcji utrudnia zachowanie stabilności przeglądarki i nadążanie za częstymi aktualizacjami zabezpieczeń Chromium. Clair skupia się na dopracowywaniu najważniejszych elementów przeglądania znanych z Arc, aby na dłuższą metę pozostać stabilnym, bezpiecznym i łatwym w utrzymaniu."
+    },
     "release": {
       "question": "Kiedy ukaże się Clair 1.0?",
       "answer": "Clair 1.0 ukaże się w styczniu 2027 roku. Większość funkcji jest już gotowa, a teraz skupiamy się na dopracowaniu szczegółów i poprawianiu błędów."

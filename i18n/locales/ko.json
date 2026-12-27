@@ -19,7 +19,8 @@
   "home": {
     "headline": "새로운 나만의 {mark}에{break}오신 걸 환영합니다.",
     "headlineMark": "공간",
-    "lede": "Arc의 핵심 브라우징 경험을 Chromium 기반으로. 안정성과 보안을 위해 만들었습니다.",
+    "lede": "Arc의 핵심 브라우징 경험을 Chromium 기반으로. {stability}",
+    "ledeStability": "안정성과 보안을 위해 만들었습니다.",
     "source": "소스 보기",
     "license": "GPLv3",
     "requirements": "macOS 15.6 이상 (Apple 실리콘)",
@@ -76,8 +77,12 @@
   },
   "faqs": {
     "title": "자주 묻는 질문",
-    "description": "Clair에 관한 답변: Clair 1.0 출시 시기, 다른 브라우저에서 가져오는 방법, Clair가 브라우징 개인 정보를 보호하는 방식, 그리고 버그를 신고하는 방법.",
+    "description": "Clair에 관한 답변: Clair가 존재하는 이유, Arc나 Chrome에서 옮겨 오는 방법, 개인 정보 보호와 데이터 수집, 그리고 개발 방식.",
     "updated": "2026년 12월 업데이트",
+    "why": {
+      "question": "Clair는 왜 존재하나요?",
+      "answer": "AI로 브라우저를 만드는 일은 그 어느 때보다 쉬워졌습니다. 하지만 유지 관리는 여전히 어렵습니다. 기능이 비대해지면 브라우저를 안정적으로 유지하면서 Chromium의 잦은 보안 업데이트를 따라가기 어려워집니다. Clair는 Arc의 핵심 브라우징 경험을 다듬는 데 집중해, 오랫동안 안정적이고 안전하며 유지 관리하기 쉬운 브라우저로 남고자 합니다."
+    },
     "release": {
       "question": "Clair 1.0은 언제 출시되나요?",
       "answer": "Clair 1.0은 2027년 1월에 출시됩니다. 대부분의 기능은 이미 완성되었고, 지금은 다듬기와 버그 수정에 집중하고 있습니다."

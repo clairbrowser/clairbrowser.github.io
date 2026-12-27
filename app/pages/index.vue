@@ -3,6 +3,8 @@ import getmacDark from "~/assets/images/sponsors/getmac-dark.svg";
 import getmacWhite from "~/assets/images/sponsors/getmac-white.svg";
 import type { FeatureName } from "~/components/FeatureIcon.vue";
 
+const localePath = useLocalePath();
+
 // What Clair is, then how you browse with it: one row each on a wide screen.
 const features: FeatureName[] = [
   "chromium",
@@ -29,11 +31,20 @@ const features: FeatureName[] = [
           </template>
         </i18n-t>
       </h1>
-      <p
+      <i18n-t
+        keypath="home.lede"
+        tag="p"
+        scope="global"
         class="mt-6 text-xl font-medium text-balance text-ink-soft motion-safe:animate-rise motion-safe:[animation-delay:120ms] sm:mt-8 sm:text-2xl"
       >
-        {{ $t("home.lede") }}
-      </p>
+        <template #stability>
+          <NuxtLink
+            :to="{ path: localePath('/faqs'), hash: '#why' }"
+            class="rounded-sm underline decoration-ink/30 decoration-[0.1em] underline-offset-[0.2em] transition-[text-decoration-color] duration-200 hover:decoration-ink"
+            >{{ $t("home.ledeStability") }}</NuxtLink
+          >
+        </template>
+      </i18n-t>
       <div class="mt-9 flex flex-col items-center motion-safe:animate-rise motion-safe:[animation-delay:240ms] sm:mt-9">
         <div class="flex items-center gap-7">
           <DownloadButton id="download" />

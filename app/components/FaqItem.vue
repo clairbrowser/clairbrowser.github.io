@@ -5,15 +5,19 @@
      With JavaScript, the answer's height eases open and shut:
      the answer fades in once the height is under way, and
      fades out quickly as it closes. The script then keeps one question open
-     itself, so a question that is closing can finish its animation. -->
+     itself, so a question that is closing can finish its animation.
+
+     Each question has an `id`, so a link can point at it: the page opens the
+     question its address names, and opening one puts it in the address. -->
 <script lang="ts">
 // Every mounted question's close(), so opening one can close the others.
 const items = new Set<() => void>();
 </script>
 
 <script setup lang="ts">
-// `icon` names an icon shown at the far end of the question.
-defineProps<{ question: string; icon?: "lock" }>();
+// `id` is the question's fragment in the page's address, the same in every
+// language. `icon` names an icon shown at the far end of the question.
+const props = defineProps<{ id: string; question: string; icon?: "lock" }>();
 
 const DURATION = 300;
 const EASING = "cubic-bezier(0.4, 0, 0.2, 1)";
@@ -105,15 +109,52 @@ function close() {
   };
 }
 
+// Whether the page's address names this question.
+function addressed() {
+  return location.hash === `#${props.id}`;
+}
+
+// Puts the open question in the address, or takes it out, without adding to
+// the history or scrolling. The router's state stays as it was.
+function setAddress(named: boolean) {
+  const url = named ? `#${props.id}` : location.pathname + location.search;
+  history.replaceState(history.state, "", url);
+}
+
 function onClick(event: MouseEvent) {
   event.preventDefault();
   if (expanded.value) {
+    if (addressed()) setAddress(false);
     close();
   } else {
     for (const other of items) if (other !== close) other();
     open();
+    setAddress(true);
   }
 }
+
+// The address comes to name this question, as it does on Back or when a
+// visitor edits it.
+function onAddressed() {
+  if (expanded.value) return;
+  for (const other of items) if (other !== close) other();
+  open();
+}
+
+function onHashChange() {
+  if (addressed()) onAddressed();
+}
+
+// A link on the page itself changes the router's fragment. The router's is
+// also the one to read on a page's first load, when it takes the fragment out
+// of the address for a moment, while the questions mount.
+const router = useRouter();
+watch(
+  () => router.currentRoute.value.hash,
+  (hash) => {
+    if (hash === `#${props.id}` && details.value) onAddressed();
+  },
+);
 
 // The browser can open it too, as find-in-page does, and then the open one
 // closes as it would on a click. open() and close() set `expanded` before
@@ -130,16 +171,23 @@ function onToggle() {
 onMounted(() => {
   items.add(close);
   enhanced.value = true;
+  // A link to this question arrives with it open.
+  if (addressed() || router.currentRoute.value.hash === `#${props.id}`) details.value!.open = true;
   expanded.value = details.value!.open;
+  addEventListener("hashchange", onHashChange);
 });
-onBeforeUnmount(() => items.delete(close));
+onBeforeUnmount(() => {
+  items.delete(close);
+  removeEventListener("hashchange", onHashChange);
+});
 </script>
 
 <template>
   <details
+    :id="id"
     ref="details"
     :name="enhanced ? undefined : 'faq'"
-    class="group border-b-2 border-ink/8 last:border-b-0"
+    class="group scroll-mt-24 border-b-2 border-ink/8 last:border-b-0"
     @toggle="onToggle"
   >
     <summary
