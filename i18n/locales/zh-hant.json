@@ -19,7 +19,8 @@
   "home": {
     "headline": "歡迎來到你的{break}新{mark}。",
     "headlineMark": "家",
-    "lede": "Arc 的核心瀏覽體驗，以 Chromium 為基礎。為穩定與安全而打造。",
+    "lede": "Arc 的核心瀏覽體驗，以 Chromium 為基礎。{stability}",
+    "ledeStability": "為穩定與安全而打造。",
     "source": "檢視原始碼",
     "license": "GPLv3",
     "requirements": "macOS 15.6 或以上版本（Apple 晶片）",
@@ -76,8 +77,12 @@
   },
   "faqs": {
     "title": "常見問題",
-    "description": "關於 Clair 的解答：Clair 1.0 何時發布、如何從其他瀏覽器匯入、Clair 如何保護你的瀏覽隱私，以及如何回報錯誤。",
+    "description": "關於 Clair 的解答：Clair 為什麼存在、從 Arc 或 Chrome 轉移、隱私與資料收集，以及 Clair 的開發方式。",
     "updated": "更新於 2026 年 12 月",
+    "why": {
+      "question": "Clair 為什麼存在？",
+      "answer": "借助 AI 開發瀏覽器從未如此容易，但維護一款瀏覽器依然很難。功能臃腫會讓瀏覽器難以保持穩定，也難以跟上 Chromium 頻繁的安全性更新。Clair 專注於打磨 Arc 的核心瀏覽體驗，從而長期保持穩定、安全、易於維護。"
+    },
     "release": {
       "question": "Clair 1.0 何時發布？",
       "answer": "Clair 1.0 於 2027 年 1 月發布。大部分功能已經完成，目前的重點是打磨細節和修正錯誤。"

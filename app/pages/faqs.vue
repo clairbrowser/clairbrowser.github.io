@@ -23,23 +23,27 @@ useSeoMeta({
       </p>
 
       <div class="mt-12">
-        <FaqItem :question="$t('faqs.release.question')">
+        <FaqItem id="why" :question="$t('faqs.why.question')">
+          <p>{{ $t("faqs.why.answer") }}</p>
+        </FaqItem>
+
+        <FaqItem id="release" :question="$t('faqs.release.question')">
           <p>{{ $t("faqs.release.answer") }}</p>
         </FaqItem>
 
-        <FaqItem :question="$t('faqs.account.question')">
+        <FaqItem id="account" :question="$t('faqs.account.question')">
           <p>{{ $t("faqs.account.answer") }}</p>
         </FaqItem>
 
-        <FaqItem :question="$t('faqs.import.question')">
+        <FaqItem id="import" :question="$t('faqs.import.question')">
           <p>{{ $t("faqs.import.answer") }}</p>
         </FaqItem>
 
-        <FaqItem :question="$t('faqs.drm.question')">
+        <FaqItem id="drm" :question="$t('faqs.drm.question')">
           <p>{{ $t("faqs.drm.answer") }}</p>
         </FaqItem>
 
-        <FaqItem :question="$t('faqs.domainSubstitution.question', { domain: 'qjz9zk' })">
+        <FaqItem id="domain-substitution" :question="$t('faqs.domainSubstitution.question', { domain: 'qjz9zk' })">
           <i18n-t keypath="faqs.domainSubstitution.answer" tag="p" scope="global">
             <template #domain>
               <code class="font-mono text-[0.9em]">qjz9zk</code>
@@ -52,7 +56,7 @@ useSeoMeta({
           </i18n-t>
         </FaqItem>
 
-        <FaqItem :question="$t('faqs.bug.question')">
+        <FaqItem id="bug" :question="$t('faqs.bug.question')">
           <i18n-t keypath="faqs.bug.answer" tag="p" scope="global">
             <template #email>
               <a :href="`mailto:${clair.feedbackEmail}`" class="text-link">{{ $t("faqs.bug.email") }}</a>
@@ -60,7 +64,7 @@ useSeoMeta({
           </i18n-t>
         </FaqItem>
 
-        <FaqItem :question="$t('faqs.security.question')">
+        <FaqItem id="security" :question="$t('faqs.security.question')">
           <i18n-t keypath="faqs.security.answer" tag="p" scope="global">
             <template #advisory>
               <a :href="clair.securityAdvisory" target="_blank" rel="noopener noreferrer" class="text-link">{{
@@ -75,7 +79,7 @@ useSeoMeta({
           </i18n-t>
         </FaqItem>
 
-        <FaqItem :question="$t('faqs.developed.question')">
+        <FaqItem id="developed" :question="$t('faqs.developed.question')">
           <i18n-t keypath="faqs.developed.answer" tag="p" scope="global">
             <template #openspec>
               <a :href="clair.specs" target="_blank" rel="noopener noreferrer" class="text-link">{{
@@ -90,7 +94,7 @@ useSeoMeta({
           </i18n-t>
         </FaqItem>
 
-        <FaqItem :question="$t('faqs.mascot.question')">
+        <FaqItem id="mascot" :question="$t('faqs.mascot.question')">
           <i18n-t keypath="faqs.mascot.answer" tag="p" scope="global">
             <template #cabbit>
               <a :href="clair.cabbit" target="_blank" rel="noopener noreferrer" class="text-link">{{
@@ -100,7 +104,7 @@ useSeoMeta({
           </i18n-t>
         </FaqItem>
 
-        <FaqItem :question="$t('faqs.private.question')" icon="lock">
+        <FaqItem id="private" :question="$t('faqs.private.question')" icon="lock">
           <i18n-t keypath="faqs.private.answer" tag="p" scope="global">
             <template #ungoogled>
               <a :href="clair.ungoogledChromium" target="_blank" rel="noopener noreferrer" class="text-link">{{
@@ -110,7 +114,7 @@ useSeoMeta({
           </i18n-t>
         </FaqItem>
 
-        <FaqItem :question="$t('faqs.data.question')" icon="lock">
+        <FaqItem id="data" :question="$t('faqs.data.question')" icon="lock">
           <i18n-t keypath="faqs.data.answer" tag="p" scope="global">
             <template #policy>
               <NuxtLink :to="localePath('/privacy')" class="text-link">{{ $t("faqs.data.policy") }}</NuxtLink>

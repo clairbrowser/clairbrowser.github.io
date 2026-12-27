@@ -8,7 +8,7 @@
 <script setup lang="ts">
 defineProps<{ name: "home" | "faqs" }>();
 
-const questions = ["release", "account", "import", "private", "bug", "security", "developed"] as const;
+const questions = ["why", "release", "account", "import", "private", "bug", "security", "developed"] as const;
 </script>
 
 <template>
@@ -41,7 +41,18 @@ const questions = ["release", "account", "import", "private", "bug", "security",
           </template>
         </i18n-t>
       </div>
-      <div class="mt-[13px] text-[12px] font-medium text-balance text-ink-soft">{{ $t("home.lede") }}</div>
+      <i18n-t
+        keypath="home.lede"
+        tag="div"
+        scope="global"
+        class="mt-[13px] text-[12px] font-medium text-balance text-ink-soft"
+      >
+        <template #stability>
+          <span class="underline decoration-ink/30 decoration-[0.1em] underline-offset-[0.2em]">{{
+            $t("home.ledeStability")
+          }}</span>
+        </template>
+      </i18n-t>
       <div class="mt-[15px] flex items-center gap-[10px] text-[9.5px] font-bold whitespace-nowrap">
         <span class="flex h-[30px] items-center gap-[5px] rounded-[8px] bg-ink pr-[11px] pl-[9px] text-ground">
           <DemoGlyph name="tray" class="size-[12px]" />

@@ -19,7 +19,8 @@
   "home": {
     "headline": "Welkom in je{break}nieuwe {mark}.",
     "headlineMark": "thuis",
-    "lede": "De kern van de browse-ervaring van Arc, gebouwd op Chromium. Gemaakt voor stabiliteit en veiligheid.",
+    "lede": "De kern van de browse-ervaring van Arc, gebouwd op Chromium. {stability}",
+    "ledeStability": "Gemaakt voor stabiliteit en veiligheid.",
     "source": "Bekijk de broncode",
     "license": "GPLv3",
     "requirements": "macOS 15.6 of nieuwer (Apple Silicon)",
@@ -76,8 +77,12 @@
   },
   "faqs": {
     "title": "FAQ",
-    "description": "Antwoorden over Clair: wanneer Clair 1.0 verschijnt, hoe je importeert uit een andere browser, hoe Clair je surfgedrag privé houdt en hoe je bugs meldt.",
+    "description": "Antwoorden over Clair: waarom Clair bestaat, overstappen van Arc of Chrome, privacy en gegevensverzameling, en hoe Clair wordt ontwikkeld.",
     "updated": "Bijgewerkt in december 2026",
+    "why": {
+      "question": "Waarom bestaat Clair?",
+      "answer": "Met AI een browser bouwen is nog nooit zo makkelijk geweest. Er een onderhouden is nog steeds moeilijk. Een overdaad aan functies maakt het lastig om een browser stabiel te houden en bij te blijven met de frequente beveiligingsupdates van Chromium. Clair blijft gericht op het verfijnen van de kern van de browse-ervaring van Arc, zodat die op de lange termijn stabiel, veilig en onderhoudbaar blijft."
+    },
     "release": {
       "question": "Wanneer verschijnt Clair 1.0?",
       "answer": "Clair 1.0 verschijnt in januari 2027. De meeste functies zijn al klaar, en de focus ligt nu op afwerking en het oplossen van bugs."
