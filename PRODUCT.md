@@ -36,7 +36,7 @@ The site's tagline, under the headline, is "Arc's core browsing experience, powe
 - **Peek.** Shift-click a link to preview it without leaving the page.
 - **Split view.** View two tabs side by side in the same window.
 
-Clair is in beta, and the header says so beside the name. The FAQs open with why Clair exists: maintaining a browser is hard, feature bloat makes it harder, and Clair stays focused on refining Arc's core browsing experience so it remains stable, secure, and maintainable (owner, 2026-12-27). The tagline's second sentence links to that answer. The FAQs then give its release: Clair 1.0 launches in January 2027, most features are already built, and the focus is now on polish and bug fixes (owner, 2026-12-06).
+Clair is in beta, and the header says so beside the name. The FAQs open with why Clair exists: maintaining a browser is hard, feature bloat makes it harder, and Clair stays focused on refining Arc's core browsing experience so it remains stable, secure, and maintainable (owner, 2026-12-27). The tagline's second sentence links to that answer. The FAQs then give its release: Clair 1.0 launches in early 2027, most features are already built, and the focus is now on polish and bug fixes (owner, 2026-12-28).
 
 Under the headline, the home page shows Clair's window, drawn in code, with a pointer that switches tabs, makes a split view, and switches Spaces (owner, 2026-12-08). The window shows the owner's sample pages, the Wikipedia articles on the cat and the rabbit, with Gmail, Google Calendar, and Slack as favorites, and Clair's own site in a second Space.
 
