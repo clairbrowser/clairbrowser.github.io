@@ -85,7 +85,7 @@
     },
     "release": {
       "question": "When does Clair 1.0 release?",
-      "answer": "Clair 1.0 launches in January 2027. Most features are already built, and the focus is now on polish and bug fixes."
+      "answer": "Clair 1.0 will launch in early 2027. Most features are already built, and the focus is now on polish and bug fixes."
     },
     "account": {
       "question": "Do I need an account to use Clair?",

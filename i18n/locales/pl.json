@@ -85,7 +85,7 @@
     },
     "release": {
       "question": "Kiedy ukaże się Clair 1.0?",
-      "answer": "Clair 1.0 ukaże się w styczniu 2027 roku. Większość funkcji jest już gotowa, a teraz skupiamy się na dopracowaniu szczegółów i poprawianiu błędów."
+      "answer": "Clair 1.0 ukaże się na początku 2027 roku. Większość funkcji jest już gotowa, a teraz skupiamy się na dopracowaniu szczegółów i poprawianiu błędów."
     },
     "account": {
       "question": "Czy potrzebuję konta, aby korzystać z Clair?",
