@@ -70,6 +70,7 @@ export default defineNuxtConfig({
     // as the language list in the footer shows it.
     locales: [
       { code: "en", language: "en", name: "English", file: "en.json" },
+      { code: "id", language: "id", name: "Bahasa Indonesia", file: "id.json" },
       { code: "de", language: "de", name: "Deutsch", file: "de.json" },
       { code: "es", language: "es", name: "Español", file: "es.json" },
       { code: "fr", language: "fr", name: "Français", file: "fr.json" },
@@ -77,7 +78,10 @@ export default defineNuxtConfig({
       { code: "nl", language: "nl", name: "Nederlands", file: "nl.json" },
       { code: "pl", language: "pl", name: "Polski", file: "pl.json" },
       { code: "pt-br", language: "pt-BR", name: "Português (Brasil)", file: "pt-br.json" },
+      { code: "vi", language: "vi", name: "Tiếng Việt", file: "vi.json" },
+      { code: "tr", language: "tr", name: "Türkçe", file: "tr.json" },
       { code: "ru", language: "ru", name: "Русский", file: "ru.json" },
+      { code: "uk", language: "uk", name: "Українська", file: "uk.json" },
       { code: "ja", language: "ja", name: "日本語", file: "ja.json" },
       { code: "ko", language: "ko", name: "한국어", file: "ko.json" },
       { code: "zh-hans", language: "zh-Hans", name: "简体中文", file: "zh-hans.json" },

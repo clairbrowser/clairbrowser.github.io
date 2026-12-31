@@ -219,7 +219,9 @@ onBeforeUnmount(() => {
           />
         </svg>
       </span>
-      <h2 class="grow text-2xl font-bold">{{ question }}</h2>
+      <!-- min-w-0 lets a word longer than the line break, as it must in Russian
+           and Dutch on the narrowest phones, which hyphenate it. -->
+      <h2 class="min-w-0 grow text-2xl font-bold max-[22.5rem]:hyphens-auto">{{ question }}</h2>
       <span v-if="icon" class="flex h-8 shrink-0 items-center pr-1.5 text-ink-faint">
         <UiIcon :name="icon" class="size-6" />
       </span>
