@@ -303,7 +303,7 @@ Big, soft, and lively: controls are large and rounded, sit flat or tinted at res
 - **Header:** the 40px app icon, the name, and the beta badge on the left; the language offer, FAQs, and the tinted download on the right. Header links are the height and shape of buttons, with no fill until hover (the ink at 6%).
 - **Home icon:** hovering or focusing the app icon and name swaps the icon for the home icon. Over 300ms on the ease-out-expo curve the app icon slides out to the left, narrowing and fading, while the home icon comes in from the right, growing as its blur clears.
 - **Language offer:** when the visitor's chosen language is not the page's, the header offers it with the globe icon and "Switch to …" in that language, fading in over 500ms as its blur clears. Below 1024px it shows the language's name, and below 360px the globe alone.
-- **Footer languages:** each of the 13 languages as a link named in its own language, in Link type, 0.75rem corners. The current one has the ink at 6% and Plum Ink; the others are Soft Ink and take the tint and Plum Ink on hover.
+- **Footer languages:** each of the 17 languages as a link named in its own language, in Link type, 0.75rem corners. The current one has the ink at 6% and Plum Ink; the others are Soft Ink and take the tint and Plum Ink on hover.
 - **Text link:** inside running copy, weight 600 with a 0.1em underline in the ink at 30%, offset 0.2em. The underline turns full ink on hover.
 - **Links that leave the site:** links to GitHub, Wikipedia, and sponsors open in a new tab. Links between the site's pages, email links, and the download button stay in the same tab. An outgoing link carries no extra icon or styling.
 
