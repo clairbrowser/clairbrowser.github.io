@@ -30,7 +30,7 @@ The site's tagline, under the headline, is "Arc's core browsing experience, powe
 - **Chromium.** Powered by Chromium, hardened for privacy.
 - **Fast.** Built for macOS using Swift and AppKit.
 - **Private.** Zero tracking, no signups, and no built-in AI.
-- **Multilingual.** Available in 12 languages, with more coming.
+- **Multilingual.** Available in 13 languages.
 - **Vertical tabs.** Keep tabs in a sidebar that hides when you need space.
 - **Spaces.** Separate work and personal browsing, each with its own tabs and logins.
 - **Peek.** Shift-click a link to preview it without leaving the page.
