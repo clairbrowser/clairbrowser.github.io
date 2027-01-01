@@ -1,2 +1,12 @@
 allowBuilds:
   esbuild: true
+
+# Patched versions of transitive dependencies whose parents still ask for a
+# vulnerable major version. Remove an entry once its parent asks for the version
+# here or a later one.
+overrides:
+  # Only node-pre-gyp's own commands load tar, and nothing here runs them. They
+  # call the API that tar 8 removed, so they fail with this version.
+  "@mapbox/node-pre-gyp>tar": ^8.2.1
+  "@vercel/nft>glob": ^15.0.14
+  "readdir-glob>minimatch": ^11.0.25
