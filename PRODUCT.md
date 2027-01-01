@@ -30,7 +30,7 @@ The site's tagline, under the headline, is "Arc's core browsing experience, powe
 - **Chromium.** Powered by Chromium, hardened for privacy.
 - **Fast.** Built for macOS using Swift and AppKit.
 - **Private.** Zero tracking, no signups, and no built-in AI.
-- **Multilingual.** Available in 16 languages, with more coming.
+- **Multilingual.** Available in 12 languages, with more coming.
 - **Vertical tabs.** Keep tabs in a sidebar that hides when you need space.
 - **Spaces.** Separate work and personal browsing, each with its own tabs and logins.
 - **Peek.** Shift-click a link to preview it without leaving the page.
@@ -53,7 +53,7 @@ The FAQs add that Clair does not collect or transfer personal information off th
 
 **Requirements to state at the download:** Apple Silicon only, macOS 15.6 or later.
 
-**Languages:** English and Clair's 16 other languages (French, Spanish, German, Italian, Japanese, Korean, Dutch, Polish, Russian, Simplified Chinese, Traditional Chinese, Brazilian Portuguese, Turkish, Vietnamese, Indonesian, and Ukrainian), each at its own URL. Adding one must not mean restructuring.
+**Languages:** English and Clair's 12 other languages (French, Spanish, German, Italian, Japanese, Korean, Dutch, Polish, Russian, Simplified Chinese, Traditional Chinese, Brazilian Portuguese), each at its own URL. Adding one must not mean restructuring.
 
 **No analytics or tracking on the site:** the site itself loads no analytics and no tracking of any kind.
 
